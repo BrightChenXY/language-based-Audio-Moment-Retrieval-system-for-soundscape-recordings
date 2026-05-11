@@ -5,6 +5,7 @@ env/
 __pycache__/
 *.py[cod]
 *$py.class
+uv.lock
 
 # cache
 .pytest_cache/
