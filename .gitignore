@@ -12,5 +12,9 @@ uv.lock
 .ipynb_checkpoints/
 .mypy_cache
 
+# vim
+.un~
+.swp
+
 # 
 .npz
