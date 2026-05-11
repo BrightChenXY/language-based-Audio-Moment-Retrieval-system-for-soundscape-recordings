@@ -1,0 +1,15 @@
+# env
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# cache
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache
+
+# 
+.npz
