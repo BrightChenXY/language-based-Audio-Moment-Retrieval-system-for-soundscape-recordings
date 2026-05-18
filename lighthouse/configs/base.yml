@@ -2,8 +2,8 @@ seed: 2023
 device: 'cuda'
 num_workers: 4
 
-lr: 0.00001
-lr_drop: 50 # 400
+lr: 0.0001
+lr_drop: 25 # 400
 wd: 0.0001
 n_epoch: 50 # 200
 max_es_cnt: 200
