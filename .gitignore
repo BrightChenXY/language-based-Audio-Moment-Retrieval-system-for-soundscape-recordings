@@ -13,6 +13,7 @@ uv.lock
 *.mypy_cache
 
 # vim
+*~
 *.un~
 *.swp
 
