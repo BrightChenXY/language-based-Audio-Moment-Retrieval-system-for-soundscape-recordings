@@ -10,12 +10,16 @@ uv.lock
 # cache
 .pytest_cache/
 .ipynb_checkpoints/
-.mypy_cache
+*.mypy_cache
 
 # vim
-.un~
-.swp
+*.un~
+*.swp
 
 # 
-.npz
-.flac
+*.npz
+*.flac
+*.wav
+Preprocess/local_dataset_pp_output/audio_chunks
+
+
