@@ -58,6 +58,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')
 from config import BaseOptions
 from dataset import StartEndDataset, start_end_collate, prepare_batch_inputs
 from cg_detr_dataset import CGDETR_StartEndDataset, cg_detr_start_end_collate, cg_detr_prepare_batch_inputs
+from audio_on_the_fly import cfg_get
 from evaluate import eval_epoch, start_inference, setup_model
 
 from lighthouse.common.utils.basic_utils import AverageMeter, dict_to_markdown, write_log, save_checkpoint, rename_latest_to_best, create_tensorboard_writer
@@ -226,6 +227,25 @@ def main(opt, resume=None, domain=None):
     if opt.tensorboard_writer is not None:
         logger.info("TensorBoard logging enabled: {}".format(opt.tensorboard_log_dir))
 
+    audio_on_the_fly_cfg = getattr(opt, "audio_on_the_fly", None)
+    if bool(cfg_get(audio_on_the_fly_cfg, "enabled", False)):
+        if cfg_get(audio_on_the_fly_cfg, "device", None) is None:
+            if isinstance(audio_on_the_fly_cfg, dict):
+                audio_on_the_fly_cfg["device"] = opt.device
+            else:
+                audio_on_the_fly_cfg.device = opt.device
+        if opt.num_workers > 0 and audio_on_the_fly_cfg.device == "cuda":
+            logger.warning(
+                "audio_on_the_fly is using CUDA inside the Dataset. If CUDA "
+                "DataLoader workers fail, set num_workers: 0 or set "
+                "audio_on_the_fly.device: cpu."
+            )
+        if opt.num_workers > 0 and cfg_get(audio_on_the_fly_cfg, "augmentation_device", "cpu") == "cuda":
+            logger.warning(
+                "audio_on_the_fly augmentation is using CUDA inside DataLoader "
+                "workers. Prefer audio_on_the_fly.augmentation_device: cpu."
+            )
+
     # dataset & data loader
     dataset_config = EasyDict(
         dset_name=opt.dset_name,
@@ -245,12 +265,16 @@ def main(opt, resume=None, domain=None):
         max_windows=opt.max_windows,
         span_loss_type=opt.span_loss_type,
         load_labels=True,
+        audio_on_the_fly=audio_on_the_fly_cfg,
+        is_training=True,
     )
 
     train_dataset = CGDETR_StartEndDataset(**dataset_config) if opt.model_name == 'cg_detr' else StartEndDataset(**dataset_config)    
     copied_eval_config = copy.deepcopy(dataset_config)
     copied_eval_config.data_path = opt.eval_path
     copied_eval_config.q_feat_dir = opt.t_feat_dir_pretrain_eval if opt.t_feat_dir_pretrain_eval is not None else opt.t_feat_dir
+    copied_eval_config.audio_on_the_fly = None
+    copied_eval_config.is_training = False
     eval_dataset = CGDETR_StartEndDataset(**copied_eval_config) if opt.model_name == 'cg_detr' else StartEndDataset(**copied_eval_config)
     
     # prepare model

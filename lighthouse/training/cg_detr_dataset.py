@@ -47,6 +47,11 @@ from lighthouse.common.utils.tensor_utils import pad_sequences_1d
 from lighthouse.common.utils.span_utils import span_xx_to_cxw
 import torch.nn as nn
 
+try:
+    from audio_on_the_fly import OnTheFlyClapExtractor, cfg_get
+except ImportError:
+    from .audio_on_the_fly import OnTheFlyClapExtractor, cfg_get
+
 logger = logging.getLogger(__name__)
 
 
@@ -67,7 +72,8 @@ class CGDETR_StartEndDataset(Dataset):
                  q_feat_dir, q_feat_type="last_hidden_state", v_feat_types="clip",
                  a_feat_types="pann", max_q_l=32, max_v_l=75, max_a_l=75,
                  ctx_mode="video", normalize_v=True, normalize_t=True, clip_len=2, max_windows=5, 
-                 span_loss_type="l1", dset_domain=None, load_labels=True):
+                 span_loss_type="l1", dset_domain=None, load_labels=True,
+                 audio_on_the_fly=None, is_training=False):
         self.dset_name = dset_name
         self.data_path = data_path
         self.domain = domain
@@ -101,6 +107,18 @@ class CGDETR_StartEndDataset(Dataset):
         self.max_windows = max_windows  # maximum number of windows to use as labels
         self.span_loss_type = span_loss_type
         self.load_labels = load_labels
+        self.audio_on_the_fly_cfg = audio_on_the_fly
+        self.is_training = is_training
+        self.use_audio_on_the_fly = bool(cfg_get(audio_on_the_fly, "enabled", False))
+        self.audio_on_the_fly_probability = float(
+            cfg_get(audio_on_the_fly, "probability", 1.0)
+        )
+        self.audio_on_the_fly_repeat_factor = (
+            max(1, int(cfg_get(audio_on_the_fly, "repeat_factor", 1)))
+            if self.use_audio_on_the_fly and is_training
+            else 1
+        )
+        self._audio_on_the_fly_extractor = None
 
         # checks
         assert q_feat_type in self.Q_FEAT_TYPES
@@ -130,10 +148,10 @@ class CGDETR_StartEndDataset(Dataset):
         return datalist
 
     def __len__(self):
-        return len(self.data)
+        return len(self.data) * self.audio_on_the_fly_repeat_factor
 
     def __getitem__(self, index):
-        meta = self.data[index]
+        meta = self.data[index % len(self.data)]
 
         model_inputs = dict()
 
@@ -150,7 +168,7 @@ class CGDETR_StartEndDataset(Dataset):
 
         if self.use_audio:
             assert self.a_feat_types is not None, f"use_audio is {self.use_audio}, but a_feat_types is {self.a_feat_types}."
-            model_inputs["audio_feat"] = self._get_audio_feat_by_vid(meta["vid"])
+            model_inputs["audio_feat"] = self._get_audio_feat_by_vid(meta["vid"], meta)
             ctx_l_a = len(model_inputs["audio_feat"])
             # Sometimes, audio features is longer than video features because the length of video is not necessarily 2:30.
             if ctx_l < ctx_l_a:
@@ -447,7 +465,30 @@ class CGDETR_StartEndDataset(Dataset):
         v_feat = np.concatenate(v_feat_list, axis=1)
         return torch.from_numpy(v_feat)  # (Lv, D)
 
-    def _get_audio_feat_by_vid(self, vid):
+    def _get_audio_on_the_fly_extractor(self):
+        if self._audio_on_the_fly_extractor is None:
+            self._audio_on_the_fly_extractor = OnTheFlyClapExtractor(
+                self.audio_on_the_fly_cfg,
+                max_audio_len=self.max_a_l,
+                device=cfg_get(self.audio_on_the_fly_cfg, "device", "cpu"),
+                is_training=self.is_training,
+            )
+        return self._audio_on_the_fly_extractor
+
+    def _get_audio_feat_by_vid(self, vid, meta=None):
+        use_on_the_fly_for_sample = (
+            self.use_audio_on_the_fly
+            and self.is_training
+            and random.random() < self.audio_on_the_fly_probability
+        )
+        if use_on_the_fly_for_sample:
+            if self.a_feat_types != "clap":
+                raise NotImplementedError(
+                    "audio_on_the_fly currently supports a_feat_types='clap'."
+                )
+            _feat = self._get_audio_on_the_fly_extractor().extract(meta)
+            return torch.from_numpy(_feat)
+
         a_feat_list = []
         for _feat_dir in self.a_feat_dirs:
             if self.dset_name == 'qvhighlight' or self.dset_name == 'qvhighlight_pretrain':
