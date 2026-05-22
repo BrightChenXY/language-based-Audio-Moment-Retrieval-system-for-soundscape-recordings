@@ -3,9 +3,9 @@ device: 'cuda'
 num_workers: 0
 
 lr: 0.0001
-lr_drop: 25 # 400
+lr_drop: 40 # 400
 wd: 0.0001
-n_epoch: 50 # 200
+n_epoch: 80 # 200
 max_es_cnt: 200
 bsz: 16 # 32
 eval_bsz: 64 # 100

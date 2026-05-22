@@ -292,6 +292,7 @@ class StartEndDataset(Dataset):
                     "unav100-subset",
                     "tut2017",
                     "castella",
+                    "vogelinsel",
                 ]:
                     (
                         model_inputs["saliency_pos_labels"],
@@ -349,6 +350,8 @@ class StartEndDataset(Dataset):
             "clotho-moment",
             "unav100-subset",
             "tut2017",
+            "castella",
+            "vogelinsel",
         ]:
             mask = mask[:ctx_l]
 
@@ -654,6 +657,7 @@ class StartEndDataset(Dataset):
                 "unav100-subset",
                 "tut2017",
                 "castella",
+                "vogelinsel",
             ]:
                 if self.a_feat_types == "clap":
                     _feat_path = join(_feat_dir, f"{vid}.npz")

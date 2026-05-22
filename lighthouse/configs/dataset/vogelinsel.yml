@@ -1,0 +1,97 @@
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/vogelinsel_val_release.jsonl
+
+max_a_l: 300
+max_v_l: 300
+
+# Optional: train from raw audio instead of precomputed CLAP features.
+# Keep disabled unless audio_dir points to the original Vogelinsel audio.
+audio_on_the_fly:
+  enabled: false
+  audio_dir:
+    - "D:\\Study\\TCD Graduation Project\\Resources\\washed"
+    - "D:\\Study\\TCD Graduation Project\\Resources\\washed_augmented"
+  device: cuda
+  augmentation_device: cpu
+  clip_from_source_audio: true
+  recursive_audio_lookup: true
+  probability: 0.5
+  repeat_factor: 1
+  normalize_features: true
+  clap:
+    version: "2023"
+    sample_rate: 44100
+    win_sec: 1.0
+    hop_sec: 1.0
+    batch_size: 32
+  augmentation:
+    enabled: true
+    p: 1.0
+    shuffle: false
+    apply_on_eval: false
+    snr:
+      enabled: false
+      min_snr_in_db: 15.0
+      max_snr_in_db: 15.0
+      min_f_decay: 0.0
+      max_f_decay: 0.0
+      p: 0.5
+    pitch_up:
+      enabled: false
+      min_transpose_semitones: 2.0
+      max_transpose_semitones: 2.0
+      transpose_jitter_semitones: 0.1
+      p: 0.5
+    pitch_down:
+      enabled: false
+      min_transpose_semitones: -2.0
+      max_transpose_semitones: -2.0
+      transpose_jitter_semitones: 0.1
+      p: 0.5
+    gain:
+      enabled: true
+      min_gain_in_db: -6.0
+      max_gain_in_db: 6.0
+      p: 0.5
+    peak_normalization:
+      enabled: true
+      p: 0.5
+    add_colored_noise:
+      enabled: true
+      min_snr_in_db: 3.0
+      max_snr_in_db: 30.0
+      min_f_decay: -2.0
+      max_f_decay: 2.0
+      p: 0.5
+    add_background_noise:
+      enabled: false
+      background_paths: null
+      min_snr_in_db: 3.0
+      max_snr_in_db: 30.0
+      p: 0.5
+    high_pass_filter:
+      enabled: false
+      min_cutoff_freq: 20.0
+      max_cutoff_freq: 2400.0
+      p: 0.5
+    low_pass_filter:
+      enabled: false
+      min_cutoff_freq: 150.0
+      max_cutoff_freq: 7500.0
+      p: 0.5
+    band_pass_filter:
+      enabled: false
+      min_center_frequency: 200.0
+      max_center_frequency: 4000.0
+      min_bandwidth_fraction: 0.5
+      max_bandwidth_fraction: 1.99
+      p: 0.5
+    band_stop_filter:
+      enabled: false
+      min_center_frequency: 200.0
+      max_center_frequency: 4000.0
+      min_bandwidth_fraction: 0.5
+      max_bandwidth_fraction: 1.99
+      p: 0.5

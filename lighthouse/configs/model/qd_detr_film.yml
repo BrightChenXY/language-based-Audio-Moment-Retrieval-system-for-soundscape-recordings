@@ -1,0 +1,3 @@
+model_name: qd_detr
+use_query_film: true
+resume_strict: false

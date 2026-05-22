@@ -284,8 +284,15 @@ def main(opt, resume=None, domain=None):
     # load checkpoint for QVHighlight pretrain -> finetune
     if resume is not None:
         checkpoint = torch.load(resume, weights_only=False)
-        model.load_state_dict(checkpoint["model"])
+        resume_strict = bool(getattr(opt, "resume_strict", True))
+        incompatible = model.load_state_dict(checkpoint["model"], strict=resume_strict)
         logger.info("Loaded model checkpoint: {}".format(resume))
+        if not resume_strict:
+            logger.info(
+                "Checkpoint loaded with strict=False. Missing keys: {}. Unexpected keys: {}.".format(
+                    incompatible.missing_keys, incompatible.unexpected_keys
+                )
+            )
     
     count_parameters(model)
     logger.info("Start Training...")
@@ -309,6 +316,7 @@ def check_valid_combination(dataset, feature, domain):
         'youtube_highlight': ['clip', 'clip_slowfast'],
         'clotho-moment': ['clap'],
         'castella': ['clap'],
+        'vogelinsel': ['clap'],
     }
 
     domain_map = {
@@ -325,11 +333,11 @@ def check_valid_combination(dataset, feature, domain):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--model', '-m', type=str, required=True, 
-                        choices=['moment_detr', 'qd_detr', 'eatr', 'cg_detr', 'uvcom', 'tr_detr', 'taskweave_hd2mr', 'taskweave_mr2hd'],
-                        help='model name. select from [moment_detr, qd_detr, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]')
+                        choices=['moment_detr', 'qd_detr', 'qd_detr_film', 'eatr', 'cg_detr', 'uvcom', 'tr_detr', 'taskweave_hd2mr', 'taskweave_mr2hd'],
+                        help='model name. select from [moment_detr, qd_detr, qd_detr_film, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]')
     parser.add_argument('--dataset', '-d', type=str, required=True,
-                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella'],
-                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella]')
+                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel'],
+                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel]')
     parser.add_argument('--feature', '-f', type=str, required=True,
                         choices=['resnet_glove', 'clip', 'clip_slowfast', 'clip_slowfast_pann', 'i3d_clip', 'clap'],
                         help='feature name. select from [resnet_glove, clip, clip_slowfast, clip_slowfast_pann, i3d_clip, clap].'

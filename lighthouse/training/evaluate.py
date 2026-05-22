@@ -300,7 +300,7 @@ def compute_mr_results(epoch_i, model, eval_loader, opt, criterion=None):
             move_window_method="left",
             process_func_names=("clip_ts", "round_multiple"),
         )
-    elif opt.dset_name in ["castella"]:
+    elif opt.dset_name in ["castella", "vogelinsel"]:
         post_processor = PostProcessorDETR(
             clip_length=opt.clip_length,
             min_ts_val=0,
@@ -452,8 +452,15 @@ def start_inference(opt , domain=None):
     )
     model, criterion, _, _ = setup_model(opt)
     checkpoint = torch.load(opt.model_path, weights_only=False)
-    model.load_state_dict(checkpoint["model"])
+    resume_strict = bool(getattr(opt, "resume_strict", True))
+    incompatible = model.load_state_dict(checkpoint["model"], strict=resume_strict)
     logger.info("Model checkpoint: {}".format(opt.model_path))
+    if not resume_strict:
+        logger.info(
+            "Checkpoint loaded with strict=False. Missing keys: {}. Unexpected keys: {}.".format(
+                incompatible.missing_keys, incompatible.unexpected_keys
+            )
+        )
     if not load_labels:
         criterion = None
 
@@ -489,6 +496,7 @@ def check_valid_combination(dataset, feature, domain):
         "unav100-subset": ["clap"],
         "tut2017": ["clap"],
         "castella": ["clap"],
+        "vogelinsel": ["clap"],
     }
 
     domain_map = {
@@ -519,6 +527,7 @@ if __name__ == "__main__":
         choices=[
             "moment_detr",
             "qd_detr",
+            "qd_detr_film",
             "eatr",
             "cg_detr",
             "uvcom",
@@ -526,7 +535,7 @@ if __name__ == "__main__":
             "taskweave_hd2mr",
             "taskweave_mr2hd",
         ],
-        help="model name. select from [moment_detr, qd_detr, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]",
+        help="model name. select from [moment_detr, qd_detr, qd_detr_film, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]",
     )
     parser.add_argument(
         "--dataset",
@@ -545,8 +554,9 @@ if __name__ == "__main__":
             "unav100-subset",
             "tut2017",
             "castella",
+            "vogelinsel",
         ],
-        help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella]",
+        help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella, vogelinsel]",
     )
     parser.add_argument(
         "--feature",

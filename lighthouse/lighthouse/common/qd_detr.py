@@ -81,7 +81,7 @@ class QDDETR(nn.Module):
 
     def __init__(self, transformer, position_embed, txt_position_embed, txt_dim, vid_dim,
                  num_queries, input_dropout, aux_loss=True, max_v_l=75, span_loss_type="l1", 
-                 use_txt_pos=False, n_input_proj=2, aud_dim=0):
+                 use_txt_pos=False, n_input_proj=2, aud_dim=0, use_query_film=False):
         """ Initializes the model.
         Parameters:
             transformer: torch module of the transformer architecture. See transformer.py
@@ -125,6 +125,16 @@ class QDDETR(nn.Module):
             LinearLayer(hidden_dim, hidden_dim, layer_norm=True, dropout=input_dropout, relu=relu_args[1]),
             LinearLayer(hidden_dim, hidden_dim, layer_norm=True, dropout=input_dropout, relu=relu_args[2])
         ][:n_input_proj])
+        self.use_query_film = use_query_film
+        if self.use_query_film:
+            self.query_film = nn.Sequential(
+                nn.LayerNorm(hidden_dim),
+                nn.Linear(hidden_dim, hidden_dim),
+                nn.ReLU(inplace=True),
+                nn.Linear(hidden_dim, hidden_dim * 2),
+            )
+            nn.init.zeros_(self.query_film[-1].weight)
+            nn.init.zeros_(self.query_film[-1].bias)
         self.aux_loss = aux_loss
 
         self.saliency_proj1 = nn.Linear(hidden_dim, hidden_dim)
@@ -133,6 +143,17 @@ class QDDETR(nn.Module):
         self.hidden_dim = hidden_dim
         self.global_rep_token = torch.nn.Parameter(torch.randn(hidden_dim))
         self.global_rep_pos = torch.nn.Parameter(torch.randn(hidden_dim))
+
+    def _masked_mean(self, x, mask):
+        mask = mask.to(dtype=x.dtype).unsqueeze(-1)
+        return (x * mask).sum(dim=1) / mask.sum(dim=1).clamp(min=1.0)
+
+    def _apply_query_film(self, src_vid, src_txt, src_txt_mask):
+        if not self.use_query_film:
+            return src_vid
+        query_context = self._masked_mean(src_txt, src_txt_mask)
+        gamma, beta = self.query_film(query_context).chunk(2, dim=-1)
+        return src_vid * (1 + gamma.unsqueeze(1)) + beta.unsqueeze(1)
 
     def forward(self, src_txt, src_txt_mask, src_vid, src_vid_mask, src_aud=None, src_aud_mask=None):
         """The forward expects two tensors:
@@ -156,6 +177,8 @@ class QDDETR(nn.Module):
 
         src_vid = self.input_vid_proj(src_vid)
         src_txt = self.input_txt_proj(src_txt)
+        src_vid_base = src_vid
+        src_vid = self._apply_query_film(src_vid_base, src_txt, src_txt_mask)
         src = torch.cat([src_vid, src_txt], dim=1)  # (bsz, L_vid+L_txt, d)
         mask = torch.cat([src_vid_mask, src_txt_mask], dim=1).bool()  # (bsz, L_vid+L_txt)
         pos_vid = self.position_embed(src_vid, src_vid_mask)  # (bsz, L_vid, d)
@@ -195,7 +218,8 @@ class QDDETR(nn.Module):
         ### Neg Pairs ###
         src_txt_neg = torch.cat([src_txt[1:], src_txt[0:1]], dim=0)
         src_txt_mask_neg = torch.cat([src_txt_mask[1:], src_txt_mask[0:1]], dim=0)
-        src_neg = torch.cat([src_vid, src_txt_neg], dim=1)
+        src_vid_neg = self._apply_query_film(src_vid_base, src_txt_neg, src_txt_mask_neg)
+        src_neg = torch.cat([src_vid_neg, src_txt_neg], dim=1)
         mask_neg = torch.cat([src_vid_mask, src_txt_mask_neg], dim=1).bool()
 
         mask_neg = torch.cat([mask_, mask_neg], dim=1)
@@ -486,6 +510,7 @@ def build_model(args):
         input_dropout=args.input_dropout,
         span_loss_type=args.span_loss_type,
         n_input_proj=args.n_input_proj,
+        use_query_film=getattr(args, "use_query_film", False),
     )
 
     matcher = build_matcher(args)
