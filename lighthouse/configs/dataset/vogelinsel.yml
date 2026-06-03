@@ -1,7 +1,9 @@
 dset_name: vogelinsel
 clip_length: 1
-train_path: data/vogelinsel/vogelinsel_train_release.jsonl
-eval_path: data/vogelinsel/vogelinsel_val_release.jsonl
+train_path: data/vogelinsel/variants/vogelinsel-aug-norm/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-aug-norm/vogelinsel_val_release.jsonl
+# These precomputed features match the current release JSONL vid/qid naming.
+feature_root: features/vogelinsel/vogelinsel-replaced-norm/
 
 max_a_l: 300
 max_v_l: 300
@@ -18,6 +20,11 @@ audio_on_the_fly:
   clip_from_source_audio: true
   recursive_audio_lookup: true
   probability: 0.5
+  skip_offline_augmented: true
+  offline_augmented_prefixes:
+    - "pitch_up__"
+    - "pitch_down__"
+    - "snr15__"
   repeat_factor: 1
   normalize_features: true
   clap:
@@ -25,12 +32,45 @@ audio_on_the_fly:
     sample_rate: 44100
     win_sec: 1.0
     hop_sec: 1.0
-    batch_size: 32
+    resample_backend: soxr
+    resample_quality: HQ
+    batch_size: 256
+    empty_cache_interval: 0
+  cache:
+    enabled: true
+    dir: features/vogelinsel/on_the_fly_cache/clap
+    id: "v1"
   augmentation:
     enabled: true
     p: 1.0
     shuffle: false
     apply_on_eval: false
+    spectrogram:
+      enabled: true
+      p: 1.0
+      # MS-CLAP/torchlibrosa log-mel tensors are usually (..., time, freq).
+      # Use "freq_time" if your selected hook output is (..., freq, time).
+      layout: time_freq
+      mask_value: 0.0
+      hook_module_name: null
+      hook_match_keywords:
+        - "logmel"
+        - "mel"
+        - "spectrogram"
+        - "spec"
+      frequency_masking:
+        enabled: true
+        freq_mask_param: 12
+        iid_masks: true
+        num_masks: 1
+        p: 0.5
+      time_masking:
+        enabled: true
+        time_mask_param: 24
+        iid_masks: true
+        num_masks: 1
+        p: 0.5
+        max_mask_proportion: 1.0
     snr:
       enabled: false
       min_snr_in_db: 15.0

@@ -62,6 +62,7 @@ import numpy as np
 from tqdm import tqdm
 import random
 import logging
+from pathlib import Path
 from os.path import join, exists
 from lighthouse.common import vocab
 from lighthouse.common.utils.basic_utils import load_jsonl, l2_normalize_np_array
@@ -148,6 +149,19 @@ class StartEndDataset(Dataset):
         self.use_audio_on_the_fly = bool(cfg_get(audio_on_the_fly, "enabled", False))
         self.audio_on_the_fly_probability = float(
             cfg_get(audio_on_the_fly, "probability", 1.0)
+        )
+        self.audio_on_the_fly_skip_offline_augmented = bool(
+            cfg_get(audio_on_the_fly, "skip_offline_augmented", False)
+        )
+        offline_augmented_prefixes = cfg_get(
+            audio_on_the_fly,
+            "offline_augmented_prefixes",
+            ["pitch_up__", "pitch_down__", "snr15__"],
+        )
+        if isinstance(offline_augmented_prefixes, str):
+            offline_augmented_prefixes = [offline_augmented_prefixes]
+        self.audio_on_the_fly_offline_augmented_prefixes = tuple(
+            str(prefix) for prefix in offline_augmented_prefixes
         )
         self.audio_on_the_fly_repeat_factor = (
             max(1, int(cfg_get(audio_on_the_fly, "repeat_factor", 1)))
@@ -625,10 +639,31 @@ class StartEndDataset(Dataset):
             )
         return self._audio_on_the_fly_extractor
 
+    def _is_offline_augmented_audio(self, vid, meta=None):
+        if (
+            not self.audio_on_the_fly_skip_offline_augmented
+            or not self.audio_on_the_fly_offline_augmented_prefixes
+        ):
+            return False
+
+        names = [str(vid)]
+        if meta is not None:
+            meta_info = meta.get("meta", {})
+            for key in ["source_audio", "audio_path", "path"]:
+                value = meta_info.get(key) or meta.get(key)
+                if value:
+                    names.append(Path(str(value)).name)
+
+        return any(
+            name.startswith(self.audio_on_the_fly_offline_augmented_prefixes)
+            for name in names
+        )
+
     def _get_audio_feat_by_vid(self, vid, meta=None):
         use_on_the_fly_for_sample = (
             self.use_audio_on_the_fly
             and self.is_training
+            and not self._is_offline_augmented_audio(vid, meta)
             and random.random() < self.audio_on_the_fly_probability
         )
         if use_on_the_fly_for_sample:
