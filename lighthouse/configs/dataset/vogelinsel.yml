@@ -1,9 +1,9 @@
 dset_name: vogelinsel
 clip_length: 1
-train_path: data/vogelinsel/variants/vogelinsel-aug-norm/vogelinsel_train_release.jsonl
-eval_path: data/vogelinsel/variants/vogelinsel-aug-norm/vogelinsel_val_release.jsonl
+train_path: data/vogelinsel/variants/vogelinsel-aug-normLglb/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-aug-normLglb/vogelinsel_val_release.jsonl
 # These precomputed features match the current release JSONL vid/qid naming.
-feature_root: features/vogelinsel/vogelinsel-replaced-norm/
+feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
 
 max_a_l: 300
 max_v_l: 300

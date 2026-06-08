@@ -329,32 +329,45 @@ def build_chunk_for_event_with_center_ratio(
 def build_overlap_chunks_for_long_event(
     event: Event, audio_duration: float, max_len: int = 300, stride: int = 150
 ) -> List[Tuple[float, float]]:
-    chunks = []
-    cur = event.start
+    if max_len <= 0:
+        raise ValueError(f"max_len must be positive, got {max_len}")
+    if stride <= 0:
+        raise ValueError(f"stride must be positive, got {stride}")
+    if audio_duration <= 0:
+        return []
 
-    while True:
+    effective_start = clamp(event.start, 0.0, audio_duration)
+    effective_end = clamp(event.end, 0.0, audio_duration)
+    if effective_end <= effective_start:
+        return []
+
+    chunk_len = min(float(max_len), audio_duration)
+    chunks = []
+    cur = effective_start
+
+    while cur < effective_end:
         chunk_start = cur
-        chunk_end = chunk_start + max_len
+        chunk_end = chunk_start + chunk_len
 
         if chunk_end > audio_duration:
             chunk_end = audio_duration
-            chunk_start = max(0.0, chunk_end - max_len)
+            chunk_start = max(0.0, chunk_end - chunk_len)
 
-        overlap_start = max(chunk_start, event.start)
-        overlap_end = min(chunk_end, event.end)
+        overlap_start = max(chunk_start, effective_start)
+        overlap_end = min(chunk_end, effective_end)
         if overlap_end > overlap_start:
             chunks.append((chunk_start, chunk_end))
 
-        if chunk_end >= event.end:
+        if chunk_end >= effective_end:
             break
 
         cur += stride
 
-    tail_start = max(0.0, min(event.end - max_len, audio_duration - max_len))
-    tail_chunk = (tail_start, min(audio_duration, tail_start + max_len))
+    tail_start = max(0.0, min(effective_end - chunk_len, audio_duration - chunk_len))
+    tail_chunk = (tail_start, min(audio_duration, tail_start + chunk_len))
     if tail_chunk not in chunks:
-        overlap_start = max(tail_chunk[0], event.start)
-        overlap_end = min(tail_chunk[1], event.end)
+        overlap_start = max(tail_chunk[0], effective_start)
+        overlap_end = min(tail_chunk[1], effective_end)
         if overlap_end > overlap_start:
             chunks.append(tail_chunk)
 
