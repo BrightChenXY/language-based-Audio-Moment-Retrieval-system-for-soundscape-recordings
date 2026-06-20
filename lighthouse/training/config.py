@@ -123,10 +123,16 @@ class BaseOptions(object):
             elif self.feature == 'clap':
                 feature_root = getattr(
                     self.opt, 'feature_root', f'features/{self.dataset}'
-                )
-                a_feat_dirs = [f'{feature_root}/clap']
+                ).rstrip('/\\')
+                audio_feature_root = getattr(
+                    self.opt, 'audio_feature_root', feature_root
+                ).rstrip('/\\')
+                text_feature_root = getattr(
+                    self.opt, 'text_feature_root', feature_root
+                ).rstrip('/\\')
+                a_feat_dirs = [f'{audio_feature_root}/clap']
                 a_feat_types = self.opt.a_feat_types
-                t_feat_dir = f'{feature_root}/clap_text'
+                t_feat_dir = f'{text_feature_root}/clap_text'
 
         self.opt.v_feat_dirs = v_feat_dirs
         self.opt.t_feat_dir = t_feat_dir

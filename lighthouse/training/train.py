@@ -115,7 +115,9 @@ def calculate_taskweave_losses(loss_dict, weight_dict, hd_log_var, mr_log_var):
 
 def train_epoch(model, criterion, train_loader, optimizer, opt, epoch_i):
     batch_input_fn = cg_detr_prepare_batch_inputs  if opt.model_name == 'cg_detr' else prepare_batch_inputs
-    logger.info(f"[Epoch {epoch_i+1}]")
+    logger.info(
+        f"[Epoch {epoch_i+1}] lr={optimizer.param_groups[0]['lr']:.6g}"
+    )
     model.train()
     criterion.train()
 
@@ -317,6 +319,7 @@ def check_valid_combination(dataset, feature, domain):
         'clotho-moment': ['clap'],
         'castella': ['clap'],
         'vogelinsel': ['clap'],
+        'vogelinsel_llmexp': ['clap'],
     }
 
     domain_map = {
@@ -336,8 +339,8 @@ if __name__ == '__main__':
                         choices=['moment_detr', 'qd_detr', 'qd_detr_film', 'eatr', 'cg_detr', 'uvcom', 'tr_detr', 'taskweave_hd2mr', 'taskweave_mr2hd'],
                         help='model name. select from [moment_detr, qd_detr, qd_detr_film, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]')
     parser.add_argument('--dataset', '-d', type=str, required=True,
-                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel'],
-                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel]')
+                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel', 'vogelinsel_llmexp'],
+                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel, vogelinsel_llmexp]')
     parser.add_argument('--feature', '-f', type=str, required=True,
                         choices=['resnet_glove', 'clip', 'clip_slowfast', 'clip_slowfast_pann', 'i3d_clip', 'clap'],
                         help='feature name. select from [resnet_glove, clip, clip_slowfast, clip_slowfast_pann, i3d_clip, clap].'

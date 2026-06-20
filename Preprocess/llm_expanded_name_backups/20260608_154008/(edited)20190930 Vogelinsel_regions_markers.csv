@@ -1,0 +1,604 @@
+#,Name,UnnormClapName,NormClapName,Start,End,Length
+M1,human voice,This is a sound of human voice.,This is a sound of a human voice.,0:01:48,0:05:16,0:03:28
+M2,footsteps human,This is a sound of footsteps human.,This is a sound of human footsteps.,0:05:16,0:05:26,0:00:10
+M3,birdcall distant continuous,This is a sound of birdcall distant continuous.,This is a sound of birdcall distant continuous.,0:05:32,0:06:24,0:00:52
+M4,metal clicking,This is a sound of metal clicking.,This is a sound of metal clicking.,0:06:27,0:06:39,0:00:12
+M5,engine noise distant,This is a sound of engine noise distant.,This is a sound of engine noise distant.,0:06:48.5,0:06:59.5,0:00:11
+M6,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:07:02,0:07:08,0:00:06
+M7,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,0:07:20,0:07:43,0:00:23
+M8,metal clicking,This is a sound of metal clicking.,This is a sound of metal clicking.,0:07:38,0:07:39,0:00:01
+M9,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:07:43.5,0:07:44,0:00:000.5
+M10,wind noise,This is a sound of wind noise.,This is a sound of wind noise.,0:07:47.5,0:07:56.5,0:00:09
+M11,birdcall contiuous distant,This is a sound of birdcall contiuous distant.,This is a sound of birdcall contiuous distant.,0:07:58,0:09:01,0:01:03
+M12,inorganic click,This is a sound of inorganic click.,This is a sound of inorganic click.,0:08:08,0:08:09,0:00:01
+M13,object bump,This is a sound of object bump.,This is a sound of object bump.,0:08:18.5,0:08:19,0:00:000.5
+M14,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:08:42.5,0:08:48.5,0:00:06
+M15,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:09:13,0:09:14,0:00:01
+M16,branch crack,This is a sound of branch crack.,This is a sound of branch crack.,0:09:19,0:09:19.5,0:00:000.5
+M17,branch crack,This is a sound of branch crack.,This is a sound of branch crack.,0:09:24.5,0:09:25,0:00:000.5
+M18,birdcall chirping distant continuous,This is a sound of birdcall chirping distant continuous.,This is a sound of birdcall chirping distant continuous.,0:09:32,0:10:44,0:01:12
+M19,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:09:35,0:09:38,0:00:03
+M20,inorganic beep,This is a sound of inorganic beep.,This is a sound of inorganic beep.,0:09:47,0:09:59,0:00:12
+M21,cranking distant,This is a sound of cranking distant.,This is a sound of cranking distant.,0:10:16,0:10:17,0:00:01
+M22,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:10:50,0:10:50.5,0:00:000.5
+M23,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:10:55.5,0:10:56,0:00:000.5
+M24,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:11:003.5,0:11:04,0:00:000.5
+M25,birdcall distant faint continuous,This is a sound of birdcall distant faint continuous.,This is a sound of birdcall distant faint continuous.,0:11:06,0:12:06,0:01:00
+M26,birdcall chirping distinct,This is a sound of birdcall chirping distinct.,This is a sound of birdcall chirping distinct.,0:12:08,0:12:26,0:00:18
+M27,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:12:11,0:12:13,0:00:02
+M28,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:12:16,0:12:17,0:00:01
+M29,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:12:27,0:12:28.5,0:00:001.5
+M30,birdcall distant faint contiuous,This is a sound of birdcall distant faint contiuous.,This is a sound of birdcall distant faint contiuous.,0:12:29,0:14:09,0:01:40
+M31,human voice faint,This is a sound of human voice faint.,This is a sound of human voice faint.,0:12:54.5,0:12:56.5,0:00:02
+M32,footsteps human,This is a sound of footsteps human.,This is a sound of human footsteps.,0:13:02,0:13:24,0:00:22
+M33,human voice,This is a sound of human voice.,This is a sound of a human voice.,0:13:13,0:13:15,0:00:02
+M34,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:13:19.5,0:13:21,0:00:001.5
+M35,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:13:46,0:13:47,0:00:01
+M36,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:14:006.5,0:14:007.5,0:00:01
+M37,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,0:14:10,0:15:26,0:01:16
+M38,bird chirping distinct,This is a sound of bird chirping distinct.,This is a sound of bird chirping distinct.,0:14:24,0:14:26,0:00:02
+M39,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:14:34,0:14:35.5,0:00:001.5
+M40,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:14:37,0:14:37.5,0:00:000.5
+M41,goose birdcall passing,This is a sound of goose birdcall passing.,This is a sound of goose birdcall passing.,0:14:39.5,0:14:44.5,0:00:05
+M42,water splash continuous,This is a sound of water splash continuous.,This is a sound of water splash continuous.,0:14:45,0:14:51.5,0:00:006.5
+M43,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,0:14:57.5,0:15:000.5,0:00:03
+M44,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:15:004.5,0:15:11,0:00:006.5
+M45,engine noise distant,This is a sound of engine noise distant.,This is a sound of engine noise distant.,0:15:14.5,0:15:50,0:00:35.5
+M46,birdcall chirping distinct,This is a sound of birdcall chirping distinct.,This is a sound of birdcall chirping distinct.,0:15:51,0:16:01,0:00:10
+M47,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:15:52,0:15:53,0:00:01
+M48,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:16:002.5,0:16:04,0:00:001.5
+M49,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:16:12,0:16:13,0:00:01
+M50,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:16:13,0:16:18.5,0:00:005.5
+M51,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:16:19,0:16:30.5,0:00:11.5
+M52,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:16:31.5,0:16:32.5,0:00:01
+M53,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,0:16:33,0:17:004.5,0:00:31.5
+M54,birdcall chirping group continuous distant,This is a sound of birdcall chirping group continuous distant.,This is a sound of birdcall chirping group continuous distant.,0:16:34,0:43:02,0:26:28
+M55,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:16:55.5,0:16:56,0:00:000.5
+M56,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:17:38.5,0:17:39,0:00:000.5
+M57,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:17:41.5,0:17:42.5,0:00:01
+M58,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:18:46.5,0:18:48,0:00:001.5
+M59,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,0:18:48,0:18:54,0:00:06
+M60,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,0:18:59,0:19:006.5,0:00:007.5
+M61,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:19:15.5,0:19:16,0:00:000.5
+M62,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:19:19.5,0:19:20,0:00:000.5
+M63,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:19:31,0:19:40,0:00:09
+M64,engine noise distant,This is a sound of engine noise distant.,This is a sound of engine noise distant.,0:19:46,0:20:10,0:00:24
+M65,water splash continuous,This is a sound of water splash continuous.,This is a sound of water splash continuous.,0:19:56,0:20:12,0:00:16
+M66,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:20:36,0:20:45.5,0:00:009.5
+M67,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:20:39.5,0:20:41,0:00:001.5
+M68,microphone thud,This is a sound of microphone thud.,This is a sound of microphone thud.,0:21:003.5,0:21:04,0:00:000.5
+M69,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:21:009.5,0:21:13,0:00:003.5
+M70,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:21:26.5,0:21:33,0:00:006.5
+M71,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:21:45,0:21:59,0:00:14
+M72,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:22:002.5,0:22:009.5,0:00:07
+M73,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:22:10,0:22:13.5,0:00:003.5
+M74,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:22:26.5,0:22:27,0:00:000.5
+M75,engine noise distant,This is a sound of engine noise distant.,This is a sound of engine noise distant.,0:22:38,0:22:39.5,0:00:001.5
+M76,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:22:40,0:22:40.5,0:00:000.5
+M77,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:22:42,0:22:44.5,0:00:002.5
+M78,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:23:06,0:23:10,0:00:04
+M79,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:23:54,0:23:56,0:00:02
+M80,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,0:24:11,0:25:34,0:01:23
+M81,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:26:26,0:26:39,0:00:13
+M82,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:26:49,0:28:11,0:01:22
+M83,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:27:18,0:27:20,0:00:02
+M84,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:27:29,0:27:31,0:00:02
+M85,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:28:001.5,0:28:07,0:00:005.5
+M86,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:28:12,0:28:14,0:00:02
+M87,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,0:28:14.5,0:28:17.5,0:00:03
+M88,frog call,This is a sound of frog call.,This is a sound of frog call.,0:28:29.5,0:28:30,0:00:000.5
+M89,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:28:32.5,0:28:36.5,0:00:04
+M90,crow caw distant,This is a sound of crow caw distant.,This is a sound of crow caw distant.,0:28:46.5,0:28:52.5,0:00:06
+M91,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:28:53,0:28:56,0:00:03
+M92,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:29:005.5,0:29:007.5,0:00:02
+M93,animal noise unique,This is a sound of animal noise unique.,This is a sound of animal noise unique.,0:29:11.5,0:29:13,0:00:001.5
+M94,engine noise distant,This is a sound of engine noise distant.,This is a sound of engine noise distant.,0:29:13.5,0:29:21.5,0:00:08
+M95,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,0:29:23,0:29:27.5,0:00:004.5
+M96,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:29:23.5,0:29:24,0:00:000.5
+M97,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:29:35.5,0:29:38.5,0:00:03
+M98,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:29:40,0:29:41,0:00:01
+M99,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:29:49.5,0:29:55.5,0:00:06
+M100,wind noise,This is a sound of wind noise.,This is a sound of wind noise.,0:30:007.5,0:30:31.5,0:00:24
+M101,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:30:33.5,0:30:34.5,0:00:01
+M102,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:30:50,0:30:50.5,0:00:000.5
+M103,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:31:001.5,0:31:10,0:00:008.5
+M104,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:31:21,0:31:23,0:00:02
+M105,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:31:30.5,0:31:34.5,0:00:04
+M106,church bells distant,This is a sound of church bells distant.,This is a sound of church bells distant.,0:31:35,0:31:38,0:00:03
+M107,plasne passing,This is a sound of plasne passing.,This is a sound of plasne passing.,0:31:38.5,0:38:20,0:06:41.5
+M108,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:31:41.5,0:31:42,0:00:000.5
+M109,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:31:50,0:31:57.5,0:00:007.5
+M110,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:32:23,0:32:24,0:00:01
+M111,birdcall chatter faint,This is a sound of birdcall chatter faint.,This is a sound of birdcall chatter faint.,0:32:23.5,0:32:26.5,0:00:03
+M112,water splah,This is a sound of water splah.,This is a sound of water splah.,0:32:27,0:32:27.5,0:00:000.5
+M113,water splash loud,This is a sound of water splash loud.,This is a sound of water splash loud.,0:32:30,0:32:32,0:00:02
+M114,goose birdcall group distant,This is a sound of goose birdcall group distant.,This is a sound of goose birdcall group distant.,0:32:40,0:32:42.5,0:00:002.5
+M115,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:32:47,0:32:48.5,0:00:001.5
+M116,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:32:47.5,0:32:48.5,0:00:01
+M117,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:32:50,0:32:50.5,0:00:000.5
+M118,water splash loud,This is a sound of water splash loud.,This is a sound of water splash loud.,0:32:50.5,0:32:55.5,0:00:05
+M119,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:32:53,0:32:54,0:00:01
+M120,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:32:58,0:32:59,0:00:01
+M121,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:32:59.5,0:33:004.5,0:00:05
+M122,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:33:007.5,0:33:008.5,0:00:01
+M123,gose birdcall distant,This is a sound of gose birdcall distant.,This is a sound of gose birdcall distant.,0:33:10.5,0:33:13.5,0:00:03
+M124,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:33:18.5,0:33:19.5,0:00:01
+M125,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:33:24,0:33:26,0:00:02
+M126,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,0:33:32,0:33:35.5,0:00:003.5
+M127,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:33:36.5,0:33:37.5,0:00:01
+M128,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:33:42.5,0:33:54.5,0:00:12
+M129,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:33:44.5,0:33:46.5,0:00:02
+M130,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:34:09,0:34:12.5,0:00:003.5
+M131,crow caw faint distant,This is a sound of crow caw faint distant.,This is a sound of crow caw faint distant.,0:34:17.5,0:34:22.5,0:00:05
+M132,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:34:18.5,0:34:21.5,0:00:03
+M133,frog call,This is a sound of frog call.,This is a sound of frog call.,0:34:33,0:34:55,0:00:22
+M134,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:34:34,0:34:35.5,0:00:001.5
+M135,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:35:002.5,0:35:007.5,0:00:05
+M136,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:35:17.5,0:35:31,0:00:13.5
+M137,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:35:22,0:35:27.5,0:00:005.5
+M138,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:35:39.5,0:35:40.5,0:00:01
+M139,frog call,This is a sound of frog call.,This is a sound of frog call.,0:35:45,0:35:46.5,0:00:001.5
+M140,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:35:48.5,0:35:49,0:00:000.5
+M141,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:35:50.5,0:35:51.5,0:00:01
+M142,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:35:55.5,0:35:58,0:00:002.5
+M143,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:35:59,0:36:004.5,0:00:005.5
+M144,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,0:36:00,0:36:03,0:00:03
+M145,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:36:005.5,0:36:24.5,0:00:19
+M146,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,0:36:09,0:36:11,0:00:02
+M147,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:36:12.5,0:36:14,0:00:001.5
+M148,duck birdcall faint,This is a sound of duck birdcall faint.,This is a sound of duck birdcall faint.,0:36:17.5,0:36:20,0:00:002.5
+M149,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:36:26,0:36:27.5,0:00:001.5
+M150,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,0:36:27.5,0:36:35.5,0:00:08
+M151,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:36:37,0:36:39.5,0:00:002.5
+M152,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:36:41.5,0:36:43,0:00:001.5
+M153,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:36:48.5,0:36:56.5,0:00:08
+M154,goose birdcall distant faint,This is a sound of goose birdcall distant faint.,This is a sound of goose birdcall distant faint.,0:36:52,0:36:54,0:00:02
+M155,duck birdcall faint,This is a sound of duck birdcall faint.,This is a sound of duck birdcall faint.,0:36:54,0:36:56.5,0:00:002.5
+M156,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:37:00,0:37:002.5,0:00:002.5
+M157,duck birdcall distinct,This is a sound of duck birdcall distinct.,This is a sound of duck birdcall distinct.,0:37:002.5,0:37:005.5,0:00:03
+M158,animal call squeak,This is a sound of animal call squeak.,This is a sound of animal call squeak.,0:37:06,0:37:006.5,0:00:000.5
+M159,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:37:25,0:37:32,0:00:07
+M160,duck birdcall distant faint,This is a sound of duck birdcall distant faint.,This is a sound of duck birdcall distant faint.,0:37:38.5,0:37:44,0:00:005.5
+M161,birdcall distinct loud,This is a sound of birdcall distinct loud.,This is a sound of birdcall distinct loud.,0:37:48,0:37:56.5,0:00:008.5
+M162,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:38:004.5,0:38:06,0:00:001.5
+M163,goose birdcall group distant,This is a sound of goose birdcall group distant.,This is a sound of goose birdcall group distant.,0:38:38,0:38:44.5,0:00:006.5
+M164,birdcal chatterl distant,This is a sound of birdcal chatterl distant.,This is a sound of birdcal chatterl distant.,0:38:45,0:38:46.5,0:00:001.5
+M165,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:38:49,0:38:50.5,0:00:001.5
+M166,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:38:52,0:38:53,0:00:01
+M167,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:38:53,0:38:53.5,0:00:000.5
+M168,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,0:38:59.5,0:39:006.5,0:00:07
+M169,birdcall chatter,This is a sound of birdcall chatter.,This is a sound of birdcall chatter.,0:39:12,0:39:16,0:00:04
+M170,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:39:26,0:39:28,0:00:02
+M171,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:39:46,0:39:49,0:00:03
+M172,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:40:15,0:40:20.5,0:00:005.5
+M173,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:40:23.5,0:40:25.5,0:00:02
+M174,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:40:27,0:40:28.5,0:00:001.5
+M175,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:40:36.5,0:40:43,0:00:006.5
+M176,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:40:54.5,0:40:56.5,0:00:02
+M177,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:41:000.5,0:41:02,0:00:001.5
+M178,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:41:04,0:41:005.5,0:00:001.5
+M179,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:41:10.5,0:41:12.5,0:00:02
+M180,goose birdcall loud distinct,This is a sound of goose birdcall loud distinct.,This is a sound of goose birdcall loud distinct.,0:41:18.5,0:41:22.5,0:00:04
+M181,crow caw distant faint,This is a sound of crow caw distant faint.,This is a sound of crow caw distant faint.,0:41:32,0:41:35.5,0:00:003.5
+M182,water splash faint,This is a sound of water splash faint.,This is a sound of water splash faint.,0:41:33,0:41:34,0:00:01
+M183,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:41:55.5,0:41:56.5,0:00:01
+M184,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:41:57.5,0:41:58,0:00:000.5
+M185,water splash continuous,This is a sound of water splash continuous.,This is a sound of water splash continuous.,0:42:03,0:42:15,0:00:12
+M186,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:42:22.5,0:42:23.5,0:00:01
+M187,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,0:42:27,0:42:49.5,0:00:22.5
+M188,frog call noise faint,This is a sound of frog call noise faint.,This is a sound of frog call noise faint.,0:42:32,0:42:35,0:00:03
+M189,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:42:33,0:42:33.5,0:00:000.5
+M190,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:42:34.5,0:42:36.5,0:00:02
+M191,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,0:42:40.5,0:42:42.5,0:00:02
+M192,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,0:42:41.5,0:43:20,0:00:38.5
+M193,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:42:54.5,0:42:55.5,0:00:01
+M194,birdcall chirping distinct,This is a sound of birdcall chirping distinct.,This is a sound of birdcall chirping distinct.,0:43:003.5,0:43:06,0:00:002.5
+M195,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:43:007.5,0:43:008.5,0:00:01
+M196,birdcall chirping distant,This is a sound of birdcall chirping distant.,This is a sound of birdcall chirping distant.,0:43:21,0:52:24,0:09:03
+M197,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:43:42,0:43:44,0:00:02
+M198,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:44:12,0:44:14.5,0:00:002.5
+M199,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:44:14.5,0:44:17.5,0:00:03
+M200,goose group birdcall distant faint,This is a sound of goose group birdcall distant faint.,This is a sound of goose group birdcall distant faint.,0:44:23,0:44:34.5,0:00:11.5
+M201,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:44:23.5,0:44:25.5,0:00:02
+M202,frog call faint,This is a sound of frog call faint.,This is a sound of frog call faint.,0:44:25.5,0:44:27.5,0:00:02
+M203,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:44:36,0:44:43,0:00:07
+M204,animal call,This is a sound of animal call.,This is a sound of animal call.,0:44:39,0:44:40,0:00:01
+M205,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,0:44:44,0:44:48,0:00:04
+M206,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,0:44:52.5,0:46:14,0:01:21.5
+M207,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,0:44:58,0:44:59.5,0:00:001.5
+M208,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,0:45:08,0:45:009.5,0:00:001.5
+M209,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:45:09,0:45:10.5,0:00:001.5
+M210,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:45:17.5,0:45:19,0:00:001.5
+M211,frog call,This is a sound of frog call.,This is a sound of frog call.,0:45:20,0:45:20.5,0:00:000.5
+M212,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:45:28.5,0:45:30,0:00:001.5
+M213,microphone thud,This is a sound of microphone thud.,This is a sound of microphone thud.,0:45:37.5,0:45:38,0:00:000.5
+M214,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,0:45:52,0:45:53,0:00:01
+M215,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:46:000.5,0:46:004.5,0:00:04
+M216,crow caw distant faint,This is a sound of crow caw distant faint.,This is a sound of crow caw distant faint.,0:46:12,0:46:14.5,0:00:002.5
+M217,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:46:32.5,0:46:40.5,0:00:08
+M218,birdcall cheeping distinct continuous,This is a sound of birdcall cheeping distinct continuous.,This is a sound of birdcall cheeping distinct continuous.,0:46:38.5,0:46:48,0:00:009.5
+M219,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,0:47:12,0:47:29.5,0:00:17.5
+M220,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:47:17,0:47:18,0:00:01
+M221,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:47:22,0:47:23,0:00:01
+M222,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,0:47:34,0:49:36,0:02:02
+M223,goose group birdcall continuous,This is a sound of goose group birdcall continuous.,This is a sound of goose group birdcall continuous.,0:47:36,0:47:56.5,0:00:20.5
+M224,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:48:42,0:49:12,0:00:30
+M225,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,0:49:09,0:49:36,0:00:27
+M226,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:49:15,0:49:20,0:00:05
+M227,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:49:26,0:49:31,0:00:05
+M228,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:49:33,0:49:52,0:00:19
+M229,animal call faint distant,This is a sound of animal call faint distant.,This is a sound of animal call faint distant.,0:50:18.5,0:50:19.5,0:00:01
+M230,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:50:35,0:50:37,0:00:02
+M231,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:50:42.5,0:50:44.5,0:00:02
+M232,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:50:47,0:50:48.5,0:00:001.5
+M233,leaves wind rustling,This is a sound of leaves wind rustling.,This is a sound of leaves wind rustling.,0:51:28,0:52:02,0:00:34
+M234,frog call,This is a sound of frog call.,This is a sound of frog call.,0:52:002.5,0:52:003.5,0:00:01
+M235,frog call,This is a sound of frog call.,This is a sound of frog call.,0:52:07,0:52:007.5,0:00:000.5
+M236,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:52:008.5,0:52:09,0:00:000.5
+M237,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:52:18,0:52:19.5,0:00:001.5
+M238,leaves wind rustling,This is a sound of leaves wind rustling.,This is a sound of leaves wind rustling.,0:52:28.5,0:52:58.5,0:00:30
+M239,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:52:51,0:52:54,0:00:03
+M240,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,0:53:004.5,0:53:12,0:00:007.5
+M241,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:53:12.5,0:53:14.5,0:00:02
+M242,frog call distinct,This is a sound of frog call distinct.,This is a sound of frog call distinct.,0:53:34,0:53:35.5,0:00:001.5
+M243,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:53:45,0:53:46,0:00:01
+M244,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:53:54,0:54:04,0:00:10
+M245,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:54:07,0:54:008.5,0:00:001.5
+M246,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:54:10.5,0:54:11,0:00:000.5
+M247,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:54:13,0:54:14,0:00:01
+M248,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,0:54:21,0:54:22,0:00:01
+M249,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,0:54:22,0:54:38,0:00:16
+M250,branch breaking,This is a sound of branch breaking.,This is a sound of branch breaking.,0:54:23.5,0:54:24,0:00:000.5
+M251,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:54:33.5,0:54:34.5,0:00:01
+M252,birdcall distant,This is a sound of birdcall distant.,This is a sound of birdcall distant.,0:54:39,0:54:52.5,0:00:13.5
+M253,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:54:44,0:54:45,0:00:01
+M254,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:54:49,0:54:50,0:00:01
+M255,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,0:54:51,1:03:04,0:08:13
+M256,metal clanking,This is a sound of metal clanking.,This is a sound of metal clanking.,0:55:005.5,0:55:009.5,0:00:04
+M257,birdcall chatter continuous,This is a sound of birdcall chatter continuous.,This is a sound of birdcall chatter continuous.,0:55:40,0:55:53.5,0:00:13.5
+M258,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:55:48,0:55:59,0:00:11
+M259,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,0:56:007.5,0:56:24,0:00:16.5
+M260,goose birdcall distant continuious,This is a sound of goose birdcall distant continuious.,This is a sound of goose birdcall distant continuious.,0:56:30,0:57:25.5,0:00:55.5
+M261,water splash loud,This is a sound of water splash loud.,This is a sound of water splash loud.,0:56:31.5,0:56:32.5,0:00:01
+M262,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:56:49,0:56:50.5,0:00:001.5
+M263,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:56:57.5,0:57:01,0:00:003.5
+M264,water splash continuous,This is a sound of water splash continuous.,This is a sound of water splash continuous.,0:57:06,0:57:21,0:00:15
+M265,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:57:31.5,0:57:32.5,0:00:01
+M266,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,0:57:34,0:57:50,0:00:16
+M267,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,0:57:41.5,0:57:49,0:00:007.5
+M268,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:57:49.5,0:57:53,0:00:003.5
+M269,birdcall chirping distant continuous,This is a sound of birdcall chirping distant continuous.,This is a sound of birdcall chirping distant continuous.,0:57:56,1:03:002.5,0:05:006.5
+M270,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:58:08,0:58:009.5,0:00:001.5
+M271,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:58:38,0:58:46.5,0:00:008.5
+M272,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:59:06,0:59:09,0:00:03
+M273,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:59:14,0:59:17,0:00:03
+M274,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:59:26,0:59:31,0:00:05
+M275,water splash,This is a sound of water splash.,This is a sound of water splashing.,0:59:33.5,0:59:37.5,0:00:04
+M276,birdcall chirping distinct,This is a sound of birdcall chirping distinct.,This is a sound of birdcall chirping distinct.,0:59:52.5,0:59:54,0:00:001.5
+M277,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:00:11,1:00:11.5,0:00:000.5
+M278,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,1:00:15,1:00:15.5,0:00:000.5
+M279,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:00:23.5,1:00:25.5,0:00:02
+M280,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,1:00:40,1:00:43,0:00:03
+M281,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:00:53,1:00:55,0:00:02
+M282,human voice distant faint,This is a sound of human voice distant faint.,This is a sound of human voice distant faint.,1:01:00,1:01:26.5,0:00:26.5
+M283,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:01:05,1:01:06,0:00:01
+M284,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:01:25,1:01:27.5,0:00:002.5
+M285,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:01:34,1:02:12.5,0:00:38.5
+M286,church bells distant faint,This is a sound of church bells distant faint.,This is a sound of church bells distant faint.,1:01:37.5,1:02:00,0:00:22.5
+M287,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:02:02,1:02:04,0:00:02
+M288,birdcall chirping distinct loud,This is a sound of birdcall chirping distinct loud.,This is a sound of birdcall chirping distinct loud.,1:02:04,1:02:10.5,0:00:006.5
+M289,water splash distinct loud,This is a sound of water splash distinct loud.,This is a sound of water splash distinct loud.,1:02:14.5,1:02:19.5,0:00:05
+M290,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:02:23,1:02:25.5,0:00:002.5
+M291,church bells distant continuous,This is a sound of church bells distant continuous.,This is a sound of church bells distant continuous.,1:02:27.5,1:06:18,0:03:50.5
+M292,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:02:37.5,1:02:50.5,0:00:13
+M293,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,1:02:55,1:02:58,0:00:03
+M294,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,1:03:17.5,1:03:56,0:00:38.5
+M295,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:04:07,1:04:09,0:00:02
+M296,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,1:04:44,1:04:46,0:00:02
+M297,birdcall cheeping,This is a sound of birdcall cheeping.,This is a sound of birdcall cheeping.,1:04:46,1:04:53,0:00:07
+M298,human voice faint distant,This is a sound of human voice faint distant.,This is a sound of human voice faint distant.,1:05:14,1:05:24,0:00:10
+M299,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:05:23,1:05:54,0:00:31
+M300,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,1:06:04,1:06:08,0:00:04
+M301,birdcall distant faint continuous,This is a sound of birdcall distant faint continuous.,This is a sound of birdcall distant faint continuous.,1:06:16,1:12:20,0:06:04
+M302,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:06:18,1:06:19,0:00:01
+M303,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:06:27,1:06:28,0:00:01
+M304,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:06:34,1:06:44,0:00:10
+M305,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:07:06,1:07:08,0:00:02
+M306,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,1:07:09,1:08:19,0:01:10
+M307,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:07:24.5,1:07:25.5,0:00:01
+M308,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,1:07:37,1:07:53,0:00:16
+M309,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:07:50,1:07:54,0:00:04
+M310,church bells distant,This is a sound of church bells distant.,This is a sound of church bells distant.,1:07:54,1:09:58,0:02:04
+M311,goose group birdcall faint distant,This is a sound of goose group birdcall faint distant.,This is a sound of goose group birdcall faint distant.,1:08:19,1:08:51,0:00:32
+M312,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:09:01,1:09:03,0:00:02
+M313,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:09:36,1:09:48,0:00:12
+M314,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,1:09:48,1:09:53,0:00:05
+M315,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:10:008.5,1:10:16,0:00:007.5
+M316,car engine noise background,This is a sound of car engine noise background.,This is a sound of car engine noise background.,1:10:16,1:15:52,0:05:36
+M317,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:10:23.5,1:10:30,0:00:006.5
+M318,human voice faint distant,This is a sound of human voice faint distant.,This is a sound of human voice faint distant.,1:10:36,1:10:39,0:00:03
+M319,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:10:50.5,1:10:51.5,0:00:01
+M320,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:10:52,1:10:55.5,0:00:003.5
+M321,crow caw distant,This is a sound of crow caw distant.,This is a sound of crow caw distant.,1:11:08,1:11:11,0:00:03
+M322,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:11:11.5,1:11:19,0:00:007.5
+M323,crow caw distinct,This is a sound of crow caw distinct.,This is a sound of crow caw distinct.,1:11:19,1:11:19.5,0:00:000.5
+M324,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:11:22.5,1:11:26.5,0:00:04
+M325,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:11:26.5,1:11:34.5,0:00:08
+M326,birdcall chirping distinct,This is a sound of birdcall chirping distinct.,This is a sound of birdcall chirping distinct.,1:11:33,1:11:35.5,0:00:002.5
+M327,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:11:37,1:11:42,0:00:05
+M328,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:11:46.5,1:11:49,0:00:002.5
+M329,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:11:47.5,1:11:51,0:00:003.5
+M330,duck birdcall faint,This is a sound of duck birdcall faint.,This is a sound of duck birdcall faint.,1:11:51.5,1:11:53,0:00:001.5
+M331,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:11:54.5,1:11:59,0:00:004.5
+M332,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:12:000.5,1:12:03,0:00:002.5
+M333,birdcall distinct squeaking,This is a sound of birdcall distinct squeaking.,This is a sound of birdcall distinct squeaking.,1:12:008.5,1:12:13,0:00:004.5
+M334,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:12:15,1:12:17.5,0:00:002.5
+M335,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:12:29.5,1:12:30,0:00:000.5
+M336,animal call distant faint,This is a sound of animal call distant faint.,This is a sound of animal call distant faint.,1:12:31.5,1:12:32,0:00:000.5
+M337,water splash distinct,This is a sound of water splash distinct.,This is a sound of water splash distinct.,1:12:33,1:12:34.5,0:00:001.5
+M338,crow caw group distant,This is a sound of crow caw group distant.,This is a sound of crow caw group distant.,1:12:34,1:12:40.5,0:00:006.5
+M339,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,1:12:50.5,1:14:08,0:01:17.5
+M340,duck birdcall faint distant,This is a sound of duck birdcall faint distant.,This is a sound of duck birdcall faint distant.,1:12:54,1:12:59.5,0:00:005.5
+M341,crow caw distinct,This is a sound of crow caw distinct.,This is a sound of crow caw distinct.,1:13:13.5,1:13:17,0:00:003.5
+M342,water splash loud distinct,This is a sound of water splash loud distinct.,This is a sound of water splash loud distinct.,1:13:23,1:13:27,0:00:04
+M343,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:13:35.5,1:13:37.5,0:00:02
+M344,birdcall distinct,This is a sound of birdcall distinct.,This is a sound of birdcall distinct.,1:13:45.5,1:13:46,0:00:000.5
+M345,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:13:56.5,1:13:58,0:00:001.5
+M346,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:14:009.5,1:14:17,0:00:007.5
+M347,human voice faint distant,This is a sound of human voice faint distant.,This is a sound of human voice faint distant.,1:14:16,1:14:21,0:00:05
+M348,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:14:21.5,1:14:28.5,0:00:07
+M349,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,1:14:28,1:23:14,0:08:46
+M350,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:14:36,1:14:38.5,0:00:002.5
+M351,birdcall squeaking,This is a sound of birdcall squeaking.,This is a sound of birdcall squeaking.,1:14:44.5,1:14:49.5,0:00:05
+M352,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:14:49.5,1:14:54.5,0:00:05
+M353,frog call faint,This is a sound of frog call faint.,This is a sound of frog call faint.,1:14:53.5,1:14:54,0:00:000.5
+M354,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:15:02,1:15:05,0:00:03
+M355,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:15:03,1:15:06,0:00:03
+M356,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:15:13,1:15:16,0:00:03
+M357,wings flapping,This is a sound of wings flapping.,This is a sound of wings flapping.,1:15:25.5,1:15:28.5,0:00:03
+M358,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:15:29,1:15:35.5,0:00:006.5
+M359,goose group birdcall distinct,This is a sound of goose group birdcall distinct.,This is a sound of goose group birdcall distinct.,1:15:39.5,1:15:54.5,0:00:15
+M360,big bird birdcall distinct,This is a sound of big bird birdcall distinct.,This is a sound of big bird birdcall distinct.,1:15:48,1:15:53,0:00:05
+M361,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,1:15:56.5,1:16:000.5,0:00:04
+M362,wings flapping,This is a sound of wings flapping.,This is a sound of wings flapping.,1:16:002.5,1:16:004.5,0:00:02
+M363,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:16:11,1:16:12,0:00:01
+M364,wings flapping,This is a sound of wings flapping.,This is a sound of wings flapping.,1:16:13,1:16:23,0:00:10
+M365,birdcall squeaking distinct,This is a sound of birdcall squeaking distinct.,This is a sound of birdcall squeaking distinct.,1:16:21.5,1:16:27,0:00:005.5
+M366,wings flapping,This is a sound of wings flapping.,This is a sound of wings flapping.,1:16:31,1:16:32,0:00:01
+M367,frog call,This is a sound of frog call.,This is a sound of frog call.,1:16:31,1:16:32.5,0:00:001.5
+M368,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,1:16:34,1:16:42.5,0:00:008.5
+M369,frog call distinct,This is a sound of frog call distinct.,This is a sound of frog call distinct.,1:16:40,1:16:41.5,0:00:001.5
+M370,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:16:44.5,1:16:54,0:00:009.5
+M371,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:16:58.5,1:17:00,0:00:001.5
+M372,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:17:002.5,1:17:05,0:00:002.5
+M373,frog call distinct,This is a sound of frog call distinct.,This is a sound of frog call distinct.,1:17:12.5,1:17:14,0:00:001.5
+M374,duck group birdcall,This is a sound of duck group birdcall.,This is a sound of duck group birdcall.,1:17:18.5,1:17:25,0:00:006.5
+M375,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:17:30,1:17:32.5,0:00:002.5
+M376,frog call faint,This is a sound of frog call faint.,This is a sound of frog call faint.,1:17:46.5,1:17:47.5,0:00:01
+M377,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:17:59.5,1:18:00,0:00:000.5
+M378,birdcall squeaking distinct loud,This is a sound of birdcall squeaking distinct loud.,This is a sound of birdcall squeaking distinct loud.,1:18:03,1:18:008.5,0:00:005.5
+M379,forg call faint,This is a sound of forg call faint.,This is a sound of forg call faint.,1:18:09,1:18:009.5,0:00:000.5
+M380,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:18:10.5,1:18:16,0:00:005.5
+M381,frog call,This is a sound of frog call.,This is a sound of frog call.,1:18:18.5,1:18:19.5,0:00:01
+M382,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:18:32,1:18:33.5,0:00:001.5
+M383,birdcall squeaking distant,This is a sound of birdcall squeaking distant.,This is a sound of birdcall squeaking distant.,1:18:35,1:18:40.5,0:00:005.5
+M384,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:18:42.5,1:18:45,0:00:002.5
+M385,birdcall squeaking,This is a sound of birdcall squeaking.,This is a sound of birdcall squeaking.,1:18:43.5,1:18:44,0:00:000.5
+M386,birdcall squawking,This is a sound of birdcall squawking.,This is a sound of birdcall squawking.,1:18:46.5,1:18:51,0:00:004.5
+M387,frog call distinct,This is a sound of frog call distinct.,This is a sound of frog call distinct.,1:18:55,1:18:57.5,0:00:002.5
+M388,frog call,This is a sound of frog call.,This is a sound of frog call.,1:19:02,1:19:03,0:00:01
+M389,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:19:05,1:19:007.5,0:00:002.5
+M390,frog call distinct,This is a sound of frog call distinct.,This is a sound of frog call distinct.,1:19:006.5,1:19:08,0:00:001.5
+M391,frog call,This is a sound of frog call.,This is a sound of frog call.,1:19:12.5,1:19:15.5,0:00:03
+M392,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:19:19.5,1:19:30.5,0:00:11
+M393,frog call,This is a sound of frog call.,This is a sound of frog call.,1:19:23,1:19:24.5,0:00:001.5
+M394,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:19:25.5,1:19:28,0:00:002.5
+M395,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:19:27,1:19:28,0:00:01
+M396,frog call distinct,This is a sound of frog call distinct.,This is a sound of frog call distinct.,1:19:28.5,1:19:31,0:00:002.5
+M397,frog call,This is a sound of frog call.,This is a sound of frog call.,1:19:34.5,1:19:35,0:00:000.5
+M398,leaves rustling,This is a sound of leaves rustling.,This is a sound of leaves rustling.,1:19:43.5,1:19:46,0:00:002.5
+M399,birdcall squawking,This is a sound of birdcall squawking.,This is a sound of birdcall squawking.,1:19:49.5,1:19:53,0:00:003.5
+M400,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:19:51.5,1:19:52.5,0:00:01
+M401,frog call,This is a sound of frog call.,This is a sound of frog call.,1:19:53.5,1:19:54,0:00:000.5
+M402,songbird group birdcall distant,This is a sound of songbird group birdcall distant.,This is a sound of songbird group birdcall distant.,1:19:54.5,1:20:001.5,0:00:07
+M403,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:19:57,1:19:58,0:00:01
+M404,frog call,This is a sound of frog call.,This is a sound of frog call.,1:19:58.5,1:19:59.5,0:00:01
+M405,frog call,This is a sound of frog call.,This is a sound of frog call.,1:20:04,1:20:005.5,0:00:001.5
+M406,frog group call,This is a sound of frog group call.,This is a sound of frog group call.,1:20:09,1:20:13,0:00:04
+M407,frog call,This is a sound of frog call.,This is a sound of frog call.,1:20:17.5,1:20:19,0:00:001.5
+M408,animal leaves rustling,This is a sound of animal leaves rustling.,This is a sound of animal leaves rustling.,1:20:22.5,1:20:26,0:00:003.5
+M409,metal knocking sound distinct,This is a sound of metal knocking sound distinct.,This is a sound of metal knocking sound distinct.,1:20:37,1:20:45.5,0:00:008.5
+M410,birdcall squeaking,This is a sound of birdcall squeaking.,This is a sound of birdcall squeaking.,1:20:46,1:20:50.5,0:00:004.5
+M411,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:20:47,1:20:47.5,0:00:000.5
+M412,frog call,This is a sound of frog call.,This is a sound of frog call.,1:20:47.5,1:20:48.5,0:00:01
+M413,birdcall squeaking distinct,This is a sound of birdcall squeaking distinct.,This is a sound of birdcall squeaking distinct.,1:21:06,1:21:09,0:00:03
+M414,frog call,This is a sound of frog call.,This is a sound of frog call.,1:21:11,1:21:12,0:00:01
+M415,frog call,This is a sound of frog call.,This is a sound of frog call.,1:21:13.5,1:21:15.5,0:00:02
+M416,frog call,This is a sound of frog call.,This is a sound of frog call.,1:21:17.5,1:21:19.5,0:00:02
+M417,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:21:19,1:21:21,0:00:02
+M418,frog call,This is a sound of frog call.,This is a sound of frog call.,1:21:23.5,1:21:24.5,0:00:01
+M419,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:21:29,1:21:31,0:00:02
+M420,frog call,This is a sound of frog call.,This is a sound of frog call.,1:21:35,1:21:36,0:00:01
+M421,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:21:45.5,1:21:47,0:00:001.5
+M422,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:21:49.5,1:21:50,0:00:000.5
+M423,animal call sqeuak distinct,This is a sound of animal call sqeuak distinct.,This is a sound of animal call sqeuak distinct.,1:21:50.5,1:21:51,0:00:000.5
+M424,frog call,This is a sound of frog call.,This is a sound of frog call.,1:21:51,1:21:51.5,0:00:000.5
+M425,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:22:02,1:22:04,0:00:02
+M426,frog call,This is a sound of frog call.,This is a sound of frog call.,1:22:05,1:22:07,0:00:02
+M427,birdcall squeaking distinct,This is a sound of birdcall squeaking distinct.,This is a sound of birdcall squeaking distinct.,1:22:005.5,1:22:06,0:00:000.5
+M428,birdcall squeaking distinct,This is a sound of birdcall squeaking distinct.,This is a sound of birdcall squeaking distinct.,1:22:008.5,1:22:009.5,0:00:01
+M429,birdcall chirping distinct,This is a sound of birdcall chirping distinct.,This is a sound of birdcall chirping distinct.,1:22:16.5,1:22:20,0:00:003.5
+M430,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:22:22,1:22:23.5,0:00:001.5
+M431,birdcall squeaking distinct,This is a sound of birdcall squeaking distinct.,This is a sound of birdcall squeaking distinct.,1:22:25,1:22:26,0:00:01
+M432,birdcall squeaking distinct,This is a sound of birdcall squeaking distinct.,This is a sound of birdcall squeaking distinct.,1:22:28.5,1:22:29.5,0:00:01
+M433,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:22:33,1:22:33.5,0:00:000.5
+M434,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:22:34.5,1:22:37.5,0:00:03
+M435,water spalsh,This is a sound of water spalsh.,This is a sound of water spalsh.,1:22:35,1:22:36,0:00:01
+M436,plane pasing,This is a sound of plane pasing.,This is a sound of plane pasing.,1:22:39,1:24:58,0:02:19
+M437,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:22:48,1:22:55.5,0:00:007.5
+M438,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:22:55.5,1:22:56.5,0:00:01
+M439,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:22:59,1:23:00,0:00:01
+M440,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:23:01,1:23:04,0:00:03
+M441,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:23:009.5,1:23:11,0:00:001.5
+M442,wings flaping,This is a sound of wings flaping.,This is a sound of wings flaping.,1:23:23,1:23:24.5,0:00:001.5
+M443,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:23:25.5,1:23:31,0:00:005.5
+M444,birdcall chirping distant,This is a sound of birdcall chirping distant.,This is a sound of birdcall chirping distant.,1:23:35.5,1:23:44,0:00:008.5
+M445,frog call,This is a sound of frog call.,This is a sound of frog call.,1:23:48,1:23:49,0:00:01
+M446,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:23:49,1:23:51.5,0:00:002.5
+M447,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,1:23:54.5,1:23:56,0:00:001.5
+M448,birdcall cheeping distinct,This is a sound of birdcall cheeping distinct.,This is a sound of birdcall cheeping distinct.,1:23:55,1:23:59.5,0:00:004.5
+M449,crow caw distinct,This is a sound of crow caw distinct.,This is a sound of crow caw distinct.,1:24:000.5,1:24:004.5,0:00:04
+M450,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:24:02,1:24:03,0:00:01
+M451,frog call,This is a sound of frog call.,This is a sound of frog call.,1:24:004.5,1:24:05,0:00:000.5
+M452,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:24:05,1:24:06,0:00:01
+M453,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,1:24:006.5,1:24:19,0:00:12.5
+M454,microphone thud,This is a sound of microphone thud.,This is a sound of microphone thud.,1:24:16,1:24:16.5,0:00:000.5
+M455,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:24:17,1:24:19.5,0:00:002.5
+M456,goose birdcall loud distant,This is a sound of goose birdcall loud distant.,This is a sound of goose birdcall loud distant.,1:24:19,1:24:20.5,0:00:001.5
+M457,goose birdcall loud distant,This is a sound of goose birdcall loud distant.,This is a sound of goose birdcall loud distant.,1:24:22.5,1:24:25.5,0:00:03
+M458,crow caw distinct,This is a sound of crow caw distinct.,This is a sound of crow caw distinct.,1:24:34,1:24:42.5,0:00:008.5
+M459,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:24:39,1:24:48.5,0:00:009.5
+M460,frog call,This is a sound of frog call.,This is a sound of frog call.,1:24:51.5,1:24:52.5,0:00:01
+M461,crow caw distinct,This is a sound of crow caw distinct.,This is a sound of crow caw distinct.,1:24:53,1:24:58,0:00:05
+M462,human voice distant,This is a sound of human voice distant.,This is a sound of human voice distant.,1:24:58,1:25:05,0:00:07
+M463,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:25:10.5,1:25:21.5,0:00:11
+M464,birdcall whistle distinct,This is a sound of birdcall whistle distinct.,This is a sound of birdcall whistle distinct.,1:25:27.5,1:25:35,0:00:007.5
+M465,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:25:36.5,1:25:38,0:00:001.5
+M466,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:25:37,1:25:42,0:00:05
+M467,birdcall chirping continuous,This is a sound of birdcall chirping continuous.,This is a sound of birdcall chirping continuous.,1:25:39,1:28:50,0:03:11
+M468,crow group caw distinct continuous,This is a sound of crow group caw distinct continuous.,This is a sound of crow group caw distinct continuous.,1:25:45.5,1:25:58,0:00:12.5
+M469,plane passing,This is a sound of plane passing.,This is a sound of plane passing.,1:26:10,2:02:36,0:36:26
+M470,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:26:11,1:26:12,0:00:01
+M471,frog call,This is a sound of frog call.,This is a sound of frog call.,1:26:23.5,1:26:25.5,0:00:02
+M472,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:26:34.5,1:26:35.5,0:00:01
+M473,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:26:39,1:26:44,0:00:05
+M474,frog call continuous,This is a sound of frog call continuous.,This is a sound of frog call continuous.,1:26:45,1:28:38,0:01:53
+M475,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:27:40,1:27:42,0:00:02
+M476,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:27:58,1:28:00,0:00:02
+M477,water splash loud distinct,This is a sound of water splash loud distinct.,This is a sound of water splash loud distinct.,1:28:002.5,1:28:004.5,0:00:02
+M478,duck birdcall loud distinct,This is a sound of duck birdcall loud distinct.,This is a sound of duck birdcall loud distinct.,1:28:17,1:28:18,0:00:01
+M479,duck birdcall loud distinct,This is a sound of duck birdcall loud distinct.,This is a sound of duck birdcall loud distinct.,1:28:21.5,1:28:22.5,0:00:01
+M480,duck birdcall loud distinct,This is a sound of duck birdcall loud distinct.,This is a sound of duck birdcall loud distinct.,1:28:27.5,1:28:28,0:00:000.5
+M481,microphone thud,This is a sound of microphone thud.,This is a sound of microphone thud.,1:28:34,1:28:34.5,0:00:000.5
+M482,birdcall squeaking,This is a sound of birdcall squeaking.,This is a sound of birdcall squeaking.,1:28:34.5,1:28:35,0:00:000.5
+M483,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:28:35.5,1:28:37.5,0:00:02
+M484,frog call continuous,This is a sound of frog call continuous.,This is a sound of frog call continuous.,1:28:43.5,1:32:01,0:03:17.5
+M485,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:28:45.5,1:28:47,0:00:001.5
+M486,duck birdcall loud,This is a sound of duck birdcall loud.,This is a sound of duck birdcall loud.,1:28:47,1:28:48.5,0:00:001.5
+M487,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:28:53,1:28:57.5,0:00:004.5
+M488,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:29:08,1:29:17,0:00:09
+M489,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:29:21.5,1:29:24,0:00:002.5
+M490,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:29:38.5,1:29:39.5,0:00:01
+M491,birdcall squawking,This is a sound of birdcall squawking.,This is a sound of birdcall squawking.,1:29:50.5,1:29:51.5,0:00:01
+M492,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:29:52.5,1:29:55,0:00:002.5
+M493,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:30:40,1:30:42,0:00:02
+M494,birdcall chirping,This is a sound of birdcall chirping.,This is a sound of birdcall chirping.,1:30:41,1:30:43,0:00:02
+M495,microphone click,This is a sound of microphone click.,This is a sound of microphone click.,1:30:54,1:30:55,0:00:01
+M496,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:31:06,1:31:08,0:00:02
+M497,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:31:10,1:31:12.5,0:00:002.5
+M498,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:31:13.5,1:31:15.5,0:00:02
+M499,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:31:19.5,1:31:21,0:00:001.5
+M500,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:31:23.5,1:31:25.5,0:00:02
+M501,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:31:28.5,1:31:30,0:00:001.5
+M502,birdcall group chirping continuous background,This is a sound of birdcall group chirping continuous background.,This is a sound of birdcall group chirping continuous background.,1:31:31,1:54:08,0:22:37
+M503,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,1:31:34,1:31:38.5,0:00:004.5
+M504,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:31:35.5,1:31:36.5,0:00:01
+M505,frog call,This is a sound of frog call.,This is a sound of frog call.,1:32:09,1:32:11,0:00:02
+M506,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:32:14,1:32:14.5,0:00:000.5
+M507,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:32:17,1:32:17.5,0:00:000.5
+M508,chhurch bells,This is a sound of chhurch bells.,This is a sound of chhurch bells.,1:32:18,1:32:24.5,0:00:006.5
+M509,frog call,This is a sound of frog call.,This is a sound of frog call.,1:32:18.5,1:32:20,0:00:001.5
+M510,goose group birdcall distant,This is a sound of goose group birdcall distant.,This is a sound of goose group birdcall distant.,1:32:22,1:32:39,0:00:17
+M511,frog call distinct loud,This is a sound of frog call distinct loud.,This is a sound of frog call distinct loud.,1:32:29.5,1:32:30.5,0:00:01
+M512,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:32:33.5,1:32:37.5,0:00:04
+M513,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:32:41,1:32:43,0:00:02
+M514,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:32:46,1:32:47.5,0:00:001.5
+M515,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:32:50,1:32:54.5,0:00:004.5
+M516,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:32:51.5,1:32:54,0:00:002.5
+M517,church bells faint distant,This is a sound of church bells faint distant.,This is a sound of church bells faint distant.,1:32:57.5,1:33:11.5,0:00:14
+M518,frog call,This is a sound of frog call.,This is a sound of frog call.,1:33:002.5,1:33:04,0:00:001.5
+M519,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:33:005.5,1:33:007.5,0:00:02
+M520,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:33:12.5,1:33:13.5,0:00:01
+M521,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:33:14.5,1:33:16,0:00:001.5
+M522,church bells distant,This is a sound of church bells distant.,This is a sound of church bells distant.,1:33:16,1:34:19,0:01:03
+M523,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:33:18,1:33:19.5,0:00:001.5
+M524,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:33:41,1:33:45,0:00:04
+M525,birdcall chirping distinct loud,This is a sound of birdcall chirping distinct loud.,This is a sound of birdcall chirping distinct loud.,1:33:45.5,1:33:55,0:00:009.5
+M526,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:34:00,1:34:004.5,0:00:004.5
+M527,frog call,This is a sound of frog call.,This is a sound of frog call.,1:34:11.5,1:34:12,0:00:000.5
+M528,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:34:23,1:34:25,0:00:02
+M529,frog call,This is a sound of frog call.,This is a sound of frog call.,1:34:29,1:34:31,0:00:02
+M530,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:34:31.5,1:34:37,0:00:005.5
+M531,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:34:44,1:34:45.5,0:00:001.5
+M532,goose birdcall,This is a sound of goose birdcall.,This is a sound of goose birdcall.,1:34:45.5,1:34:46.5,0:00:01
+M533,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:34:49,1:34:55.5,0:00:006.5
+M534,goose birdcall distinct loud,This is a sound of goose birdcall distinct loud.,This is a sound of goose birdcall distinct loud.,1:34:56,1:35:12,0:00:16
+M535,microphone click,This is a sound of microphone click.,This is a sound of microphone click.,1:35:36.5,1:35:37.5,0:00:01
+M536,metal click,This is a sound of metal click.,This is a sound of metal click.,1:35:45.5,1:35:46.5,0:00:01
+M537,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:35:47.5,1:35:49,0:00:001.5
+M538,microphone click,This is a sound of microphone click.,This is a sound of microphone click.,1:36:001.5,1:36:03,0:00:001.5
+M539,microphone click,This is a sound of microphone click.,This is a sound of microphone click.,1:36:13.5,1:36:14,0:00:000.5
+M540,goose group birdcall distant continuous,This is a sound of goose group birdcall distant continuous.,This is a sound of goose group birdcall distant continuous.,1:36:27,1:38:00,0:01:33
+M541,birdcall group chirping,This is a sound of birdcall group chirping.,This is a sound of birdcall group chirping.,1:37:58,1:38:004.5,0:00:006.5
+M542,frog call,This is a sound of frog call.,This is a sound of frog call.,1:38:10,1:38:15,0:00:05
+M543,frog call loud distinct,This is a sound of frog call loud distinct.,This is a sound of frog call loud distinct.,1:38:26.5,1:38:29,0:00:002.5
+M544,frog call loud distinct,This is a sound of frog call loud distinct.,This is a sound of frog call loud distinct.,1:38:35,1:38:36,0:00:01
+M545,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:38:36,1:38:43,0:00:07
+M546,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:38:46,1:38:47,0:00:01
+M547,goose group birdcall distant continuous,This is a sound of goose group birdcall distant continuous.,This is a sound of goose group birdcall distant continuous.,1:38:47.5,1:39:005.5,0:00:18
+M548,metal click,This is a sound of metal click.,This is a sound of metal click.,1:38:58,1:38:59,0:00:01
+M549,metal click,This is a sound of metal click.,This is a sound of metal click.,1:39:56,1:39:58,0:00:02
+M550,duck birdcall,This is a sound of duck birdcall.,This is a sound of duck birdcall.,1:40:05,1:40:07,0:00:02
+M551,goose group birdcall distant continuous,This is a sound of goose group birdcall distant continuous.,This is a sound of goose group birdcall distant continuous.,1:40:10,1:46:28,0:06:18
+M552,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:40:38.5,1:40:43.5,0:00:05
+M553,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:41:40,1:41:45,0:00:05
+M554,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:42:25,1:42:27,0:00:02
+M555,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:42:57,1:42:58,0:00:01
+M556,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:43:000.5,1:43:002.5,0:00:02
+M557,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:43:12,1:43:22,0:00:10
+M558,water splash distinct,This is a sound of water splash distinct.,This is a sound of water splash distinct.,1:45:15.5,1:45:16,0:00:000.5
+M559,frog call distant,This is a sound of frog call distant.,This is a sound of frog call distant.,1:45:55,1:45:56,0:00:01
+M560,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:45:58,1:45:59,0:00:01
+M561,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:46:07,1:46:007.5,0:00:000.5
+M562,church bells distant,This is a sound of church bells distant.,This is a sound of church bells distant.,1:46:33.5,1:46:47,0:00:13.5
+M563,frog call faint,This is a sound of frog call faint.,This is a sound of frog call faint.,1:46:58.5,1:46:59.5,0:00:01
+M564,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:47:20,1:47:23,0:00:03
+M565,goose group birdcall passing loud,This is a sound of goose group birdcall passing loud.,This is a sound of goose group birdcall passing loud.,1:47:25.5,1:48:16,0:00:50.5
+M566,wood knocking,This is a sound of wood knocking.,This is a sound of wood knocking.,1:48:25,1:48:25.5,0:00:000.5
+M567,frog call faint,This is a sound of frog call faint.,This is a sound of frog call faint.,1:48:27.5,1:48:28,0:00:000.5
+M568,wood knocking,This is a sound of wood knocking.,This is a sound of wood knocking.,1:48:32,1:48:33,0:00:01
+M569,frog call faint,This is a sound of frog call faint.,This is a sound of frog call faint.,1:48:40.5,1:48:41.5,0:00:01
+M570,car engine distant distinct,This is a sound of car engine distant distinct.,This is a sound of car engine distant distinct.,1:49:12,1:49:36.5,0:00:24.5
+M571,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:49:38,1:49:41,0:00:03
+M572,birdcall squeaking,This is a sound of birdcall squeaking.,This is a sound of birdcall squeaking.,1:49:47,1:49:48,0:00:01
+M573,bang distant,This is a sound of bang distant.,This is a sound of bang distant.,1:49:49.5,1:49:51.5,0:00:02
+M574,crow caw,This is a sound of crow caw.,This is a sound of a crow cawing.,1:49:55.5,1:50:06,0:00:10.5
+M575,goose birdcall distant,This is a sound of goose birdcall distant.,This is a sound of goose birdcall distant.,1:50:25,1:50:27,0:00:02
+M576,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:50:31.5,1:50:32.5,0:00:01
+M577,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:50:38.5,1:50:41,0:00:002.5
+M578,goose group birdcall distant continuous,This is a sound of goose group birdcall distant continuous.,This is a sound of goose group birdcall distant continuous.,1:50:51.5,1:51:14.5,0:00:23
+M579,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:51:14.5,1:51:16,0:00:001.5
+M580,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:51:28.5,1:51:32.5,0:00:04
+M581,goose group birdcall distant continuous,This is a sound of goose group birdcall distant continuous.,This is a sound of goose group birdcall distant continuous.,1:51:32,1:53:26,0:01:54
+M582,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:51:35.5,1:51:37,0:00:001.5
+M583,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:51:41.5,1:51:43.5,0:00:02
+M584,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:51:48,1:51:50,0:00:02
+M585,microphone thud,This is a sound of microphone thud.,This is a sound of microphone thud.,1:52:002.5,1:52:03,0:00:000.5
+M586,birdcall unique,This is a sound of birdcall unique.,This is a sound of birdcall unique.,1:52:007.5,1:52:12.5,0:00:05
+M587,duck birdcall distant,This is a sound of duck birdcall distant.,This is a sound of duck birdcall distant.,1:52:15.5,1:52:18.5,0:00:03
+M588,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:52:20.5,1:52:21.5,0:00:01
+M589,birdcall unique faint,This is a sound of birdcall unique faint.,This is a sound of birdcall unique faint.,1:52:42.5,1:53:06,0:00:23.5
+M590,water splash,This is a sound of water splash.,This is a sound of water splashing.,1:53:30,1:53:31,0:00:01
+M591,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:54:19,1:54:21.5,0:00:002.5
+M592,goose group birdcall distant continuous,This is a sound of goose group birdcall distant continuous.,This is a sound of goose group birdcall distant continuous.,1:55:15,2:03:48,0:08:33
+M593,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:55:47,1:56:00,0:00:13
+M594,goose birdcall distinct,This is a sound of goose birdcall distinct.,This is a sound of goose birdcall distinct.,1:56:38,1:56:39.5,0:00:001.5
+M595,plane passing loud,This is a sound of plane passing loud.,This is a sound of plane passing loud.,1:56:40,1:58:54,0:02:14
+M596,water splash,This is a sound of water splash.,This is a sound of water splashing.,2:00:37.5,2:00:38.5,0:00:01
+M597,bang water splash,This is a sound of bang water splash.,This is a sound of bang water splash.,2:01:03,2:01:04,0:00:01
+M598,crow caw group,This is a sound of crow caw group.,This is a sound of crow caw group.,2:01:14.5,2:01:19.5,0:00:05
+M599,church bells distant continuous,This is a sound of church bells distant continuous.,This is a sound of church bells distant continuous.,2:01:31.5,2:02:24.5,0:00:53
+M600,microphone peak,This is a sound of microphone peak.,This is a sound of microphone peak.,2:03:49.5,2:03:50.5,0:00:01
+M601,electronic noise,This is a sound of electronic noise.,This is a sound of electronic noise.,2:03:50.5,2:03:52.5,0:00:02
+M602,human voice distinct,This is a sound of human voice distinct.,This is a sound of human voice distinct.,2:03:53,2:04:00,0:00:07
+M603,footsteps human,This is a sound of footsteps human.,This is a sound of human footsteps.,2:04:003.5,2:04:17.5,0:00:14

@@ -1,0 +1,140 @@
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/variants/vogelinsel-aug-llmexp/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-aug-llmexp/vogelinsel_val_release.jsonl
+# Main LLMExpandedName experiment: train queries use LLMExpandedName, while
+# validation/test queries are regenerated from the original marker Name.
+# qid/vid are kept from vogelinsel-aug-normLglb so copied audio CLAP features
+# remain valid; only clap_text is regenerated for the active JSONL queries.
+feature_root: features/vogelinsel/variants/vogelinsel-aug-llmexp/
+audio_feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
+text_feature_root: features/vogelinsel/variants/vogelinsel-aug-llmexp/
+
+max_a_l: 300
+max_v_l: 300
+
+# Optional: train from raw audio instead of precomputed CLAP features.
+# Keep disabled for the LLMExpandedName ablation unless intentionally testing it.
+audio_on_the_fly:
+  enabled: false
+  audio_dir:
+    - "E:\\TCD-Graduation-Project\\Resources\\washed"
+    - "E:\\TCD-Graduation-Project\\Resources\\washed_augmented"
+  device: cuda
+  augmentation_device: cpu
+  clip_from_source_audio: true
+  recursive_audio_lookup: true
+  probability: 0.5
+  skip_offline_augmented: true
+  offline_augmented_prefixes:
+    - "pitch_up__"
+    - "pitch_down__"
+    - "snr15__"
+  repeat_factor: 1
+  normalize_features: true
+  clap:
+    version: "2023"
+    sample_rate: 44100
+    win_sec: 1.0
+    hop_sec: 1.0
+    resample_backend: soxr
+    resample_quality: HQ
+    batch_size: 256
+    empty_cache_interval: 0
+  cache:
+    enabled: true
+    dir: features/vogelinsel/on_the_fly_cache/clap
+    id: "llmexp-v1"
+  augmentation:
+    enabled: true
+    p: 1.0
+    shuffle: false
+    apply_on_eval: false
+    spectrogram:
+      enabled: true
+      p: 1.0
+      layout: time_freq
+      mask_value: 0.0
+      hook_module_name: null
+      hook_match_keywords:
+        - "logmel"
+        - "mel"
+        - "spectrogram"
+        - "spec"
+      frequency_masking:
+        enabled: true
+        freq_mask_param: 12
+        iid_masks: true
+        num_masks: 1
+        p: 0.5
+      time_masking:
+        enabled: true
+        time_mask_param: 24
+        iid_masks: true
+        num_masks: 1
+        p: 0.5
+        max_mask_proportion: 1.0
+    snr:
+      enabled: false
+      min_snr_in_db: 15.0
+      max_snr_in_db: 15.0
+      min_f_decay: 0.0
+      max_f_decay: 0.0
+      p: 0.5
+    pitch_up:
+      enabled: false
+      min_transpose_semitones: 2.0
+      max_transpose_semitones: 2.0
+      transpose_jitter_semitones: 0.1
+      p: 0.5
+    pitch_down:
+      enabled: false
+      min_transpose_semitones: -2.0
+      max_transpose_semitones: -2.0
+      transpose_jitter_semitones: 0.1
+      p: 0.5
+    gain:
+      enabled: true
+      min_gain_in_db: -6.0
+      max_gain_in_db: 6.0
+      p: 0.5
+    peak_normalization:
+      enabled: true
+      p: 0.5
+    add_colored_noise:
+      enabled: true
+      min_snr_in_db: 3.0
+      max_snr_in_db: 30.0
+      min_f_decay: -2.0
+      max_f_decay: 2.0
+      p: 0.5
+    add_background_noise:
+      enabled: false
+      background_paths: null
+      min_snr_in_db: 3.0
+      max_snr_in_db: 30.0
+      p: 0.5
+    high_pass_filter:
+      enabled: false
+      min_cutoff_freq: 20.0
+      max_cutoff_freq: 2400.0
+      p: 0.5
+    low_pass_filter:
+      enabled: false
+      min_cutoff_freq: 150.0
+      max_cutoff_freq: 7500.0
+      p: 0.5
+    band_pass_filter:
+      enabled: false
+      min_center_frequency: 200.0
+      max_center_frequency: 4000.0
+      min_bandwidth_fraction: 0.5
+      max_bandwidth_fraction: 1.99
+      p: 0.5
+    band_stop_filter:
+      enabled: false
+      min_center_frequency: 200.0
+      max_center_frequency: 4000.0
+      min_bandwidth_fraction: 0.5
+      max_bandwidth_fraction: 1.99
+      p: 0.5

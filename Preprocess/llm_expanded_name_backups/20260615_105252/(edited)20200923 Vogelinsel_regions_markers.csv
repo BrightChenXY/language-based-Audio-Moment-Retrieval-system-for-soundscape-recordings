@@ -1,0 +1,554 @@
+#,Name,UnnormClapName,NormClapName,Start,End,Length
+M1,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,0:00:00.098,0:00:04.728,0:00:04.63
+M2,Introduction,This is a sound of Introduction.,This is a sound of introduction.,0:00:04.751,0:02:10.516,0:02:05.765
+M3,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,0:02:08.165,0:07:48.857,0:05:40.692
+M4,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,0:02:10.261,0:02:22.965,0:00:12.704
+M5,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:02:18.121,0:02:42.26,0:00:24.139
+M6,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,0:02:45.784,0:03:27.754,0:00:41.97
+M7,muffed voices human,This is a sound of muffed voices human.,This is a sound of muffed voices human.,0:03:23.017,0:03:32.435,0:00:09.418
+M8,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:03:35.85,0:03:38.439,0:00:02.589
+M9,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:03:50.794,0:05:34.915,0:01:44.121
+M10,passing raspy goose caw,This is a sound of passing raspy goose caw.,This is a sound of passing raspy goose caw.,0:04:18.077,0:05:24.078,0:01:06.001
+M11,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,0:04:52.02,0:05:16.758,0:00:24.738
+M12,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:05:21.884,0:05:23.295,0:00:01.411
+M13,loud high birdcall,This is a sound of loud high birdcall.,This is a sound of loud high birdcall.,0:05:22.717,0:05:28.499,0:00:05.782
+M14,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:05:28.869,0:05:31.851,0:00:02.982
+M15,quacking,This is a sound of quacking.,This is a sound of quacking.,0:05:39.123,0:05:41.116,0:00:01.993
+M16,muffled birdcall caw,This is a sound of muffled birdcall caw.,This is a sound of muffled birdcall caw.,0:05:41.743,0:05:45.861,0:00:04.118
+M17,quacking,This is a sound of quacking.,This is a sound of quacking.,0:05:48.845,0:06:32.036,0:00:43.191
+M18,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:05:55.305,0:05:58.761,0:00:03.456
+M19,muffled barking dog,This is a sound of muffled barking dog.,This is a sound of muffled barking dog.,0:06:00.575,0:06:07.44,0:00:06.865
+M20,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:06:25.698,0:07:26.844,0:01:01.146
+M21,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:07:18.21,0:07:47.438,0:00:29.228
+M22,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:07:44.312,0:07:52.059,0:00:07.747
+M23,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:07:52.928,0:08:01.254,0:00:08.326
+M24,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,0:07:59.373,0:12:05.549,0:04:06.176
+M25,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:08:13.312,0:08:20.269,0:00:06.957
+M26,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,0:10:52.288,0:11:38.376,0:00:46.088
+M27,muffled quackin,This is a sound of muffled quackin.,This is a sound of muffled quackin.,0:12:07.586,0:12:11.481,0:00:03.895
+M28,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:12:28.6,0:12:30.281,0:00:01.681
+M29,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:12:29.288,0:12:32.139,0:00:02.851
+M30,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:12:36.617,0:12:46.311,0:00:09.694
+M31,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:12:42.443,0:12:44.928,0:00:02.485
+M32,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:12:53.928,0:13:19.825,0:00:25.897
+M33,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,0:13:27.808,0:17:28.344,0:04:00.536
+M34,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,0:15:58.906,0:16:03.644,0:00:04.738
+M35,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:16:08.043,0:16:41.471,0:00:33.428
+M36,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:16:22.788,0:16:26.114,0:00:03.326
+M37,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:16:55.979,0:17:00.791,0:00:04.812
+M38,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:17:48.033,0:17:50.298,0:00:02.265
+M39,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:17:50.888,0:18:01.801,0:00:10.913
+M40,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:17:57.793,0:18:00.206,0:00:02.413
+M41,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:18:26.017,0:18:28.237,0:00:02.22
+M42,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:18:34.562,0:18:52.243,0:00:17.681
+M43,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:18:39.351,0:19:17.101,0:00:37.75
+M44,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:18:58.164,0:19:59.616,0:01:01.452
+M45,water drop,This is a sound of water drop.,This is a sound of water drop.,0:19:27.214,0:19:28.409,0:00:01.195
+M46,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:19:40.015,0:19:41.842,0:00:01.827
+M47,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,0:20:08.644,0:25:47.564,0:05:38.92
+M48,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:20:20.834,0:20:23.836,0:00:03.002
+M49,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:20:23.017,0:20:28.549,0:00:05.532
+M50,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:20:29.045,0:20:35.991,0:00:06.946
+M51,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:20:50.874,0:20:56.009,0:00:05.135
+M52,muffled bird gaggle,This is a sound of muffled bird gaggle.,This is a sound of muffled bird gaggle.,0:21:05.485,0:21:20.691,0:00:15.206
+M53,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:21:11.687,0:21:19.277,0:00:07.59
+M54,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:21:38.4,0:21:59.572,0:00:21.172
+M55,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:22:01.282,0:22:04.172,0:00:02.89
+M56,"wings fluttering, water splashing, duck quacking","This is a sound of wings fluttering, water splashing, duck quacking.","This is a sound of wings fluttering, water splashing, duck quacking.",0:22:08.065,0:22:23.044,0:00:14.979
+M57,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:22:20.213,0:22:59.963,0:00:39.75
+M58,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:23:07.018,0:23:11.201,0:00:04.183
+M59,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:23:10.017,0:23:16.655,0:00:06.638
+M60,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:23:10.404,0:23:15.077,0:00:04.673
+M61,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:23:44.011,0:24:31.846,0:00:47.835
+M62,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:24:04.527,0:24:12.513,0:00:07.986
+M63,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:24:14.001,0:24:27.55,0:00:13.549
+M64,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:24:33.388,0:24:38.4,0:00:05.012
+M65,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:24:47.139,0:24:52.084,0:00:04.945
+M66,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:25:02.084,0:25:13.633,0:00:11.549
+M67,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:25:15.916,0:25:23.633,0:00:07.717
+M68,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:25:19.041,0:25:25.263,0:00:06.222
+M69,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:25:49.997,0:26:25.565,0:00:35.568
+M70,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:26:43.263,0:26:45.107,0:00:01.844
+M71,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:26:51.679,0:26:55.08,0:00:03.401
+M72,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:27:01.741,0:27:16.831,0:00:15.09
+M73,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:27:06.793,0:27:16.236,0:00:09.443
+M74,distant bang echoing,This is a sound of distant bang echoing.,This is a sound of distant bang echoing.,0:27:33.515,0:27:34.77,0:00:01.255
+M75,"wings fluttering, water splashing, duck quacking","This is a sound of wings fluttering, water splashing, duck quacking.","This is a sound of wings fluttering, water splashing, duck quacking.",0:27:34.078,0:27:46.401,0:00:12.323
+M76,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,0:27:41.428,0:28:44.77,0:01:03.342
+M77,passing birdcall,This is a sound of passing birdcall.,This is a sound of passing birdcall.,0:27:50.906,0:28:01.396,0:00:10.49
+M78,quacking,This is a sound of quacking.,This is a sound of quacking.,0:28:07.423,0:28:23.538,0:00:16.115
+M79,muffled birdcall caw,This is a sound of muffled birdcall caw.,This is a sound of muffled birdcall caw.,0:28:26.88,0:28:37.517,0:00:10.637
+M80,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:28:42.512,0:28:50.73,0:00:08.218
+M81,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:29:05.02,0:29:08.187,0:00:03.167
+M82,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:29:08.36,0:29:09.847,0:00:01.487
+M83,high birdcall whistling,This is a sound of high birdcall whistling.,This is a sound of high birdcall whistling.,0:29:14.171,0:29:19.963,0:00:05.792
+M84,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:29:23.286,0:29:33.968,0:00:10.682
+M85,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,0:29:29.946,0:30:31.263,0:01:01.317
+M86,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:29:39.823,0:29:51.989,0:00:12.166
+M87,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:29:55.813,0:29:57.147,0:00:01.334
+M88,passing duck quacking,This is a sound of passing duck quacking.,This is a sound of passing duck quacking.,0:29:56.551,0:30:09.618,0:00:13.067
+M89,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:30:10.64,0:30:39.243,0:00:28.603
+M90,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,0:30:24.401,0:30:30.2,0:00:05.799
+M91,birdcall hooting,This is a sound of birdcall hooting.,This is a sound of birdcall hooting.,0:30:28.971,0:30:29.954,0:00:00.983
+M92,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:30:55.436,0:30:57.029,0:00:01.593
+M93,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:31:03.59,0:31:05.485,0:00:01.895
+M94,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,0:31:31.705,0:36:34.807,0:05:03.102
+M95,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:31:34.422,0:31:38.01,0:00:03.588
+M96,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:31:46.585,0:31:49.087,0:00:02.502
+M97,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:31:51.769,0:32:35.781,0:00:44.012
+M98,muffled bird hammering,This is a sound of muffled bird hammering.,This is a sound of muffled bird hammering.,0:31:56.807,0:32:10.483,0:00:13.676
+M99,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:32:04.739,0:32:06.297,0:00:01.558
+M100,short birdcall caw,This is a sound of short birdcall caw.,This is a sound of short birdcall caw.,0:32:17.539,0:32:18.733,0:00:01.194
+M101,short muffled birdcall crow,This is a sound of short muffled birdcall crow.,This is a sound of short muffled birdcall crow.,0:32:30.598,0:32:31.663,0:00:01.065
+M102,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:32:38.595,0:32:55.86,0:00:17.265
+M103,quacking,This is a sound of quacking.,This is a sound of quacking.,0:32:45.917,0:33:05.648,0:00:19.731
+M104,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:32:55.549,0:33:02.065,0:00:06.516
+M105,water drop,This is a sound of water drop.,This is a sound of water drop.,0:33:20.266,0:33:21.2,0:00:00.934
+M106,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:33:28.859,0:33:31.871,0:00:03.012
+M107,quacking,This is a sound of quacking.,This is a sound of quacking.,0:33:46.384,0:33:54.641,0:00:08.257
+M108,high birdcall caaw,This is a sound of high birdcall caaw.,This is a sound of high birdcall caaw.,0:34:24.991,0:34:32.001,0:00:07.01
+M109,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,0:34:51.655,0:34:57.912,0:00:06.257
+M110,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,0:34:53.369,0:35:16.917,0:00:23.548
+M111,quacking,This is a sound of quacking.,This is a sound of quacking.,0:34:56.952,0:35:13.412,0:00:16.46
+M112,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:35:29.009,0:35:43.985,0:00:14.976
+M113,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:35:50.046,0:35:54.771,0:00:04.725
+M114,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:35:51.24,0:35:52.305,0:00:01.065
+M115,muffled high birdcall caw,This is a sound of muffled high birdcall caw.,This is a sound of muffled high birdcall caw.,0:35:57.186,0:35:58.588,0:00:01.402
+M116,muffled raspy birdcall,This is a sound of muffled raspy birdcall.,This is a sound of muffled raspy birdcall.,0:36:05.986,0:36:12.711,0:00:06.725
+M117,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:36:10.764,0:36:12.12,0:00:01.356
+M118,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:36:12.812,0:36:16.588,0:00:03.776
+M119,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:36:32.532,0:36:33.679,0:00:01.147
+M120,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:36:33.224,0:36:35.199,0:00:01.975
+M121,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:36:41.005,0:36:42.215,0:00:01.21
+M122,water drop,This is a sound of water drop.,This is a sound of water drop.,0:36:45.409,0:36:46.338,0:00:00.929
+M123,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,0:36:48.121,0:36:53.645,0:00:05.524
+M124,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:36:58.113,0:37:44.007,0:00:45.894
+M125,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,0:37:43.315,0:37:49.942,0:00:06.627
+M126,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:37:47.655,0:37:49.79,0:00:02.135
+M127,short high birdcall,This is a sound of short high birdcall.,This is a sound of short high birdcall.,0:37:48.01,0:37:48.91,0:00:00.9
+M128,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,0:37:53.028,0:38:13.782,0:00:20.754
+M129,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:37:55.475,0:38:01.118,0:00:05.643
+M130,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:38:11.384,0:38:19.984,0:00:08.6
+M131,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:38:13.968,0:38:16.201,0:00:02.233
+M132,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:38:32.345,0:38:35.55,0:00:03.205
+M133,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:38:48.573,0:38:50.95,0:00:02.377
+M134,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:38:52.997,0:38:54.526,0:00:01.529
+M135,quacking,This is a sound of quacking.,This is a sound of quacking.,0:39:01.823,0:39:05.71,0:00:03.887
+M136,passing raspy goose caw,This is a sound of passing raspy goose caw.,This is a sound of passing raspy goose caw.,0:39:04.077,0:40:24.285,0:01:20.208
+M137,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:39:08.218,0:39:14.592,0:00:06.374
+M138,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:39:22.044,0:39:25.087,0:00:03.043
+M139,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,0:39:45.197,0:41:16.176,0:01:30.979
+M140,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:39:54.899,0:40:01.441,0:00:06.542
+M141,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:40:20.52,0:40:26.635,0:00:06.115
+M142,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:40:40.998,0:40:47.845,0:00:06.847
+M143,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:40:50.701,0:41:06.014,0:00:15.313
+M144,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:41:25.74,0:41:27.405,0:00:01.665
+M145,muffled raspy birdcall caw,This is a sound of muffled raspy birdcall caw.,This is a sound of muffled raspy birdcall caw.,0:41:28.203,0:41:29.004,0:00:00.801
+M146,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:41:28.672,0:41:47.725,0:00:19.053
+M147,short clicking sound,This is a sound of short clicking sound.,This is a sound of short clicking sound.,0:41:51.683,0:41:52.631,0:00:00.948
+M148,"short clicking sound, water splashing","This is a sound of short clicking sound, water splashing.","This is a sound of short clicking sound, water splashing.",0:42:00.368,0:42:01.213,0:00:00.845
+M149,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,0:42:03.967,0:42:05.902,0:00:01.935
+M150,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:42:05.466,0:42:11.371,0:00:05.905
+M151,raspy birdcall caw,This is a sound of raspy birdcall caw.,This is a sound of raspy birdcall caw.,0:42:06.312,0:42:08.592,0:00:02.28
+M152,short raspy birdcall moaning,This is a sound of short raspy birdcall moaning.,This is a sound of short raspy birdcall moaning.,0:42:17.756,0:42:18.601,0:00:00.845
+M153,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:42:25.347,0:42:29.098,0:00:03.751
+M154,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:42:41.61,0:42:45.506,0:00:03.896
+M155,raspy goose caw,This is a sound of raspy goose caw.,This is a sound of raspy goose caw.,0:43:01.974,0:44:04.991,0:01:03.017
+M156,"wings fluttering, water splashing","This is a sound of wings fluttering, water splashing.","This is a sound of wings fluttering, water splashing.",0:43:09.487,0:43:11.678,0:00:02.191
+M157,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,0:43:14.946,0:43:18.975,0:00:04.029
+M158,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:43:17.632,0:43:22.926,0:00:05.294
+M159,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:43:44.731,0:43:51.728,0:00:06.997
+M160,"clicking sound, water splashing","This is a sound of clicking sound, water splashing.","This is a sound of clicking sound, water splashing.",0:43:45.652,0:43:49.549,0:00:03.897
+M161,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:44:24.114,0:44:27.08,0:00:02.966
+M162,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:44:32.074,0:44:44.733,0:00:12.659
+M163,raspy birdcall caw,This is a sound of raspy birdcall caw.,This is a sound of raspy birdcall caw.,0:45:01.388,0:45:06.792,0:00:05.404
+M164,distant bang,This is a sound of distant bang.,This is a sound of distant bang.,0:45:28.234,0:45:29.659,0:00:01.425
+M165,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:45:32.743,0:45:39.851,0:00:07.108
+M166,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:45:39.337,0:45:41.981,0:00:02.644
+M167,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:46:35.791,0:46:48.715,0:00:12.924
+M168,short muffled raspy birdcall caw,This is a sound of short muffled raspy birdcall caw.,This is a sound of short muffled raspy birdcall caw.,0:46:41.619,0:46:42.874,0:00:01.255
+M169,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,0:46:45.365,0:49:33.673,0:02:48.308
+M170,short clicking water splashing,This is a sound of short clicking water splashing.,This is a sound of short clicking water splashing.,0:47:03.189,0:47:04.406,0:00:01.217
+M171,muffled high birdcall,This is a sound of muffled high birdcall.,This is a sound of muffled high birdcall.,0:47:21.419,0:47:31.317,0:00:09.898
+M172,short muffled raspy goose caw,This is a sound of short muffled raspy goose caw.,This is a sound of short muffled raspy goose caw.,0:47:32.979,0:47:34.244,0:00:01.265
+M173,muffled high birdcall,This is a sound of muffled high birdcall.,This is a sound of muffled high birdcall.,0:47:38.039,0:47:41.785,0:00:03.746
+M174,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:47:39.478,0:47:40.942,0:00:01.464
+M175,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:47:41.239,0:47:47.168,0:00:05.929
+M176,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:47:43.645,0:47:46.151,0:00:02.506
+M177,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:47:46.745,0:47:47.99,0:00:01.245
+M178,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:48:00.079,0:48:09.019,0:00:08.94
+M179,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:48:09.881,0:48:21.87,0:00:11.989
+M180,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:48:14.721,0:48:15.996,0:00:01.275
+M181,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:48:16.392,0:48:19.665,0:00:03.273
+M182,bird gaggle,This is a sound of bird gaggle.,This is a sound of bird gaggle.,0:48:29.957,0:49:16.682,0:00:46.725
+M183,short clicking sound,This is a sound of short clicking sound.,This is a sound of short clicking sound.,0:48:30.724,0:48:31.531,0:00:00.807
+M184,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:48:44.868,0:48:48.417,0:00:03.549
+M185,water drop,This is a sound of water drop.,This is a sound of water drop.,0:48:55.99,0:48:56.633,0:00:00.643
+M186,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:49:01.904,0:49:11.86,0:00:09.956
+M187,muffled high birdcall caw,This is a sound of muffled high birdcall caw.,This is a sound of muffled high birdcall caw.,0:49:06.983,0:49:17.214,0:00:10.231
+M188,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:49:31.9,0:49:57.236,0:00:25.336
+M189,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:49:50.793,0:49:54.029,0:00:03.236
+M190,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:49:58.787,0:50:03.461,0:00:04.674
+M191,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:50:00.691,0:50:04.899,0:00:04.208
+M192,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:50:09.552,0:50:21.205,0:00:11.653
+M193,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:50:13.93,0:50:14.67,0:00:00.74
+M194,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:50:18.679,0:50:20.386,0:00:01.707
+M195,muffled raspy birdcall caw,This is a sound of muffled raspy birdcall caw.,This is a sound of muffled raspy birdcall caw.,0:50:19.046,0:50:27.385,0:00:08.339
+M196,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:50:22.009,0:50:25.232,0:00:03.223
+M197,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:50:29.045,0:50:56.285,0:00:27.24
+M198,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:50:34.924,0:50:38.536,0:00:03.612
+M199,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:50:35.348,0:50:36.446,0:00:01.098
+M200,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:50:44.652,0:50:51.869,0:00:07.217
+M201,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:50:50.523,0:50:54.97,0:00:04.447
+M202,short clicking water splashing,This is a sound of short clicking water splashing.,This is a sound of short clicking water splashing.,0:50:55.418,0:50:56.694,0:00:01.276
+M203,quacking,This is a sound of quacking.,This is a sound of quacking.,0:51:03.742,0:51:05.945,0:00:02.203
+M204,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:51:13.811,0:51:14.449,0:00:00.638
+M205,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:51:20.42,0:51:22.763,0:00:02.343
+M206,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:51:21.976,0:51:29.682,0:00:07.706
+M207,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:51:30.17,0:51:48.752,0:00:18.582
+M208,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:51:32.425,0:51:35.438,0:00:03.013
+M209,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:51:38.131,0:54:58.89,0:03:20.759
+M210,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:51:53.991,0:52:07.86,0:00:13.869
+M211,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:51:58.991,0:52:02.215,0:00:03.224
+M212,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:52:01.416,0:52:10.404,0:00:08.988
+M213,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:52:08.451,0:52:10.067,0:00:01.616
+M214,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:52:12.017,0:52:38.036,0:00:26.019
+M215,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:52:14.332,0:52:16.304,0:00:01.972
+M216,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,0:52:18.065,0:54:40.976,0:02:22.911
+M217,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:52:32.121,0:52:34.95,0:00:02.829
+M218,high birdcall chirping,This is a sound of high birdcall chirping.,This is a sound of high birdcall chirping.,0:52:43.736,0:52:48.157,0:00:04.421
+M219,raspy birdcall caw,This is a sound of raspy birdcall caw.,This is a sound of raspy birdcall caw.,0:52:44.875,0:52:50.513,0:00:05.638
+M220,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:53:07.521,0:53:10.687,0:00:03.166
+M221,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:53:17.541,0:53:22.425,0:00:04.884
+M222,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:53:52.721,0:54:00.414,0:00:07.693
+M223,rustling movements water splashing,This is a sound of rustling movements water splashing.,This is a sound of rustling movements water splashing.,0:53:54.689,0:54:03.374,0:00:08.685
+M224,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:54:04.756,0:54:07.145,0:00:02.389
+M225,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,0:54:34.67,0:54:38.111,0:00:03.441
+M226,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,0:54:45.904,0:54:49.792,0:00:03.888
+M227,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,0:55:05.99,0:55:13.538,0:00:07.548
+M228,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,0:55:17.139,0:55:21.709,0:00:04.57
+M229,muffeld rattling sound,This is a sound of muffeld rattling sound.,This is a sound of muffeld rattling sound.,0:55:32.523,0:55:38.888,0:00:06.365
+M230,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,0:55:52.573,0:55:55.229,0:00:02.656
+M231,short clicking sound,This is a sound of short clicking sound.,This is a sound of short clicking sound.,0:55:55.612,0:55:56.03,0:00:00.418
+M232,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:56:06.942,0:56:19.963,0:00:13.021
+M233,croaking,This is a sound of croaking.,This is a sound of croaking.,0:56:08.686,0:56:09.75,0:00:01.064
+M234,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,0:56:14.438,0:56:24.945,0:00:10.507
+M235,croaking,This is a sound of croaking.,This is a sound of croaking.,0:56:18.989,0:56:20.824,0:00:01.835
+M236,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:56:22.771,0:56:24.107,0:00:01.336
+M237,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:56:26.44,0:56:32.984,0:00:06.544
+M238,croaking,This is a sound of croaking.,This is a sound of croaking.,0:56:38.283,0:56:40.298,0:00:02.015
+M239,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,0:56:44.918,0:56:48.518,0:00:03.6
+M240,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,0:56:51.218,0:59:15.144,0:02:23.926
+M241,croaking,This is a sound of croaking.,This is a sound of croaking.,0:57:03.396,0:57:05.479,0:00:02.083
+M242,wings fluttering water splashing duck quacking,This is a sound of wings fluttering water splashing duck quacking.,This is a sound of wings fluttering water splashing duck quacking.,0:57:22.621,0:57:30.298,0:00:07.677
+M243,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:57:31.928,0:57:35.167,0:00:03.239
+M244,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:57:39.922,0:57:46.036,0:00:06.114
+M245,rustling movements,This is a sound of rustling movements.,This is a sound of rustling movements.,0:57:53.011,0:58:02.68,0:00:09.669
+M246,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:58:03.291,0:58:06.258,0:00:02.967
+M247,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,0:58:10.651,0:58:22.924,0:00:12.273
+M248,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:58:11.987,0:58:15.973,0:00:03.986
+M249,rustling movements,This is a sound of rustling movements.,This is a sound of rustling movements.,0:58:17.648,0:58:21.928,0:00:04.28
+M250,distant enginevehicle road,This is a sound of distant enginevehicle road.,This is a sound of distant enginevehicle road.,0:58:24.374,0:58:40.316,0:00:15.942
+M251,aiplane turbines noise,This is a sound of aiplane turbines noise.,This is a sound of aiplane turbines noise.,0:58:31.995,1:02:18.725,0:03:46.73
+M252,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:58:42.444,0:58:46.566,0:00:04.122
+M253,bird gaggle,This is a sound of bird gaggle.,This is a sound of bird gaggle.,0:58:50.506,0:59:01.036,0:00:10.53
+M254,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,0:58:58.567,0:59:01.896,0:00:03.329
+M255,bird gaggle,This is a sound of bird gaggle.,This is a sound of bird gaggle.,0:59:04.591,0:59:38.971,0:00:34.38
+M256,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,0:59:13.809,0:59:50.03,0:00:36.221
+M257,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,0:59:31.566,0:59:32.703,0:00:01.137
+M258,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,0:59:33.08,0:59:34.182,0:00:01.102
+M259,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:59:35.602,0:59:39.797,0:00:04.195
+M260,bird gaggle,This is a sound of bird gaggle.,This is a sound of bird gaggle.,0:59:46.975,1:00:10.467,0:00:23.492
+M261,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,0:59:54.705,1:00:00.091,0:00:05.386
+M262,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:00:04.963,1:00:06.093,0:00:01.13
+M263,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:00:15.188,1:00:20.894,0:00:05.706
+M264,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:00:21.525,1:00:26.257,0:00:04.732
+M265,muffled birdcall eagle owl,This is a sound of muffled birdcall eagle owl.,This is a sound of muffled birdcall eagle owl.,1:00:35.584,1:00:44.128,0:00:08.544
+M266,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:00:38.574,1:00:45.143,0:00:06.569
+M267,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:00:40.453,1:00:42.195,0:00:01.742
+M268,distant bang echoing,This is a sound of distant bang echoing.,This is a sound of distant bang echoing.,1:00:47.407,1:00:48.12,0:00:00.713
+M269,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:00:49.711,1:00:50.849,0:00:01.138
+M270,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:00:52.838,1:00:55.787,0:00:02.949
+M271,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:01:08.09,1:01:11.903,0:00:03.813
+M272,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:01:15.867,1:01:17.252,0:00:01.385
+M273,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:01:45.983,1:01:49.628,0:00:03.645
+M274,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:01:57.327,1:02:03.962,0:00:06.635
+M275,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:02:02.487,1:02:14.364,0:00:11.877
+M276,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:02:50.692,1:03:01.668,0:00:10.976
+M277,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:02:51.347,1:03:02.118,0:00:10.771
+M278,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:02:55.811,1:03:04.985,0:00:09.174
+M279,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:03:07.074,1:03:10.022,0:00:02.948
+M280,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:03:11.046,1:03:36.029,0:00:24.983
+M281,quacking,This is a sound of quacking.,This is a sound of quacking.,1:03:26.568,1:03:28.985,0:00:02.417
+M282,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:03:38.873,1:03:40.206,0:00:01.333
+M283,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:03:44.268,1:04:25.367,0:00:41.099
+M284,quacking,This is a sound of quacking.,This is a sound of quacking.,1:03:58.279,1:04:00.362,0:00:02.083
+M285,short high birdcall,This is a sound of short high birdcall.,This is a sound of short high birdcall.,1:04:05.793,1:04:06.445,0:00:00.652
+M286,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:04:06.115,1:04:06.941,0:00:00.826
+M287,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:04:35.232,1:04:36.42,0:00:01.188
+M288,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:04:36.875,1:04:39.599,0:00:02.724
+M289,distant muffled dog barking,This is a sound of distant muffled dog barking.,This is a sound of distant muffled dog barking.,1:04:39.081,1:04:40.585,0:00:01.504
+M290,distant muffled barking dog,This is a sound of distant muffled barking dog.,This is a sound of distant muffled barking dog.,1:04:43.687,1:04:52,0:00:08.313
+M291,distant muffled barking dog,This is a sound of distant muffled barking dog.,This is a sound of distant muffled barking dog.,1:04:59.741,1:05:05.925,0:00:06.184
+M292,muffled raspy birdcall caw,This is a sound of muffled raspy birdcall caw.,This is a sound of muffled raspy birdcall caw.,1:05:04.942,1:05:09.077,0:00:04.135
+M293,distant muffled barking dog,This is a sound of distant muffled barking dog.,This is a sound of distant muffled barking dog.,1:05:10.959,1:05:15.56,0:00:04.601
+M294,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:05:18.312,1:05:21.98,0:00:03.668
+M295,short clicking water splashing,This is a sound of short clicking water splashing.,This is a sound of short clicking water splashing.,1:05:19.454,1:05:20.21,0:00:00.756
+M296,raspy birdcall caw,This is a sound of raspy birdcall caw.,This is a sound of raspy birdcall caw.,1:05:22.704,1:05:25.262,0:00:02.558
+M297,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,1:05:28.429,1:05:32.484,0:00:04.055
+M298,distant muffled barking dog,This is a sound of distant muffled barking dog.,This is a sound of distant muffled barking dog.,1:05:29.821,1:05:45.745,0:00:15.924
+M299,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:05:43.04,1:05:51.413,0:00:08.373
+M300,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:05:54.637,1:06:02.34,0:00:07.703
+M301,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:06:09.393,1:06:16.641,0:00:07.248
+M302,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:06:10.28,1:06:25.728,0:00:15.448
+M303,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:06:31.05,1:06:40.959,0:00:09.909
+M304,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:06:36.892,1:06:39.12,0:00:02.228
+M305,muffled barking dog,This is a sound of muffled barking dog.,This is a sound of muffled barking dog.,1:06:40.029,1:06:51.604,0:00:11.575
+M306,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:06:45.957,1:06:50.111,0:00:04.154
+M307,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:06:50.393,1:06:53.249,0:00:02.856
+M308,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:06:55.672,1:07:01.925,0:00:06.253
+M309,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:07:04.196,1:07:04.932,0:00:00.736
+M310,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:07:06.49,1:07:09.021,0:00:02.531
+M311,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,1:07:12.045,1:10:43.211,0:03:31.166
+M312,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:07:15.333,1:07:16.539,0:00:01.206
+M313,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:07:17.701,1:07:20.156,0:00:02.455
+M314,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:07:18.936,1:07:20.486,0:00:01.55
+M315,muffled barking dog,This is a sound of muffled barking dog.,This is a sound of muffled barking dog.,1:07:23.085,1:07:28.382,0:00:05.297
+M316,distant honking vehicle,This is a sound of distant honking vehicle.,This is a sound of distant honking vehicle.,1:07:48.063,1:07:49.197,0:00:01.134
+M317,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:08:07.299,1:08:08.333,0:00:01.034
+M318,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:08:08.936,1:08:11.319,0:00:02.383
+M319,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:08:11.936,1:08:13.041,0:00:01.105
+M320,short chatter sound,This is a sound of short chatter sound.,This is a sound of short chatter sound.,1:08:14.348,1:08:15.238,0:00:00.89
+M321,short high birdcall,This is a sound of short high birdcall.,This is a sound of short high birdcall.,1:08:14.951,1:08:16.157,0:00:01.206
+M322,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:08:19.056,1:08:27.641,0:00:08.585
+M323,distant honking vehicle,This is a sound of distant honking vehicle.,This is a sound of distant honking vehicle.,1:08:24.528,1:08:25.345,0:00:00.817
+M324,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:08:27.565,1:08:30.962,0:00:03.397
+M325,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:08:32.69,1:08:41.754,0:00:09.064
+M326,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:08:34.543,1:08:36.005,0:00:01.462
+M327,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:08:42.043,1:08:45.775,0:00:03.732
+M328,quacking,This is a sound of quacking.,This is a sound of quacking.,1:08:44.872,1:08:47.762,0:00:02.89
+M329,high birdcall screeching,This is a sound of high birdcall screeching.,This is a sound of high birdcall screeching.,1:08:48.489,1:08:54.77,0:00:06.281
+M330,quacking,This is a sound of quacking.,This is a sound of quacking.,1:09:03.61,1:09:05.546,0:00:01.936
+M331,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:09:42.877,1:09:46.244,0:00:03.367
+M332,quacking,This is a sound of quacking.,This is a sound of quacking.,1:09:58.991,1:10:02.039,0:00:03.048
+M333,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,1:10:13.556,1:10:37.348,0:00:23.792
+M334,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:10:30.56,1:10:32.39,0:00:01.83
+M335,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:10:37.116,1:10:43.788,0:00:06.672
+M336,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:10:44.321,1:10:46.893,0:00:02.572
+M337,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:10:53.287,1:11:10.778,0:00:17.491
+M338,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:10:58.384,1:11:02.554,0:00:04.17
+M339,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:10:59.472,1:11:03.133,0:00:03.661
+M340,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,1:11:00.909,1:11:07.048,0:00:06.139
+M341,bird high chirping,This is a sound of bird high chirping.,This is a sound of bird high chirping.,1:11:07.697,1:11:09.851,0:00:02.154
+M342,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:11:23.728,1:11:26.601,0:00:02.873
+M343,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:11:25.512,1:11:32.578,0:00:07.066
+M344,muffled rattling sound,This is a sound of muffled rattling sound.,This is a sound of muffled rattling sound.,1:11:35.474,1:11:44.532,0:00:09.058
+M345,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:11:41.59,1:11:45.018,0:00:03.428
+M346,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:11:43.806,1:12:09.737,0:00:25.931
+M347,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:12:23.69,1:12:25.978,0:00:02.288
+M348,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,1:12:24.228,1:12:34.008,0:00:09.78
+M349,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:12:30.016,1:12:45.853,0:00:15.837
+M350,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:12:31.137,1:12:47.198,0:00:16.061
+M351,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,1:13:08.795,1:13:24.313,0:00:15.518
+M352,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:13:25.557,1:13:34.44,0:00:08.883
+M353,short raspy birdcall caw,This is a sound of short raspy birdcall caw.,This is a sound of short raspy birdcall caw.,1:13:30.717,1:13:32.152,0:00:01.435
+M354,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:13:46.074,1:13:48.184,0:00:02.11
+M355,bird gaggle,This is a sound of bird gaggle.,This is a sound of bird gaggle.,1:13:47.03,1:13:57.469,0:00:10.439
+M356,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,1:13:49.915,1:13:51.555,0:00:01.64
+M357,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:14:13.606,1:14:22.603,0:00:08.997
+M358,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,1:14:23.865,1:14:33.493,0:00:09.628
+M359,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:14:37.497,1:14:51.547,0:00:14.05
+M360,short birdcall screech,This is a sound of short birdcall screech.,This is a sound of short birdcall screech.,1:15:03.464,1:15:04.573,0:00:01.109
+M361,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:15:08.1,1:15:13.589,0:00:05.489
+M362,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,1:15:29.061,1:15:50.961,0:00:21.9
+M363,short muffled quacking,This is a sound of short muffled quacking.,This is a sound of short muffled quacking.,1:15:30.625,1:15:31.848,0:00:01.223
+M364,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:15:34.18,1:15:38.247,0:00:04.067
+M365,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:15:38.56,1:15:46.382,0:00:07.822
+M366,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:15:59.834,1:16:01.484,0:00:01.65
+M367,quacking,This is a sound of quacking.,This is a sound of quacking.,1:16:03.731,1:16:07.456,0:00:03.725
+M368,wings fluttering water splashing bird gaggle,This is a sound of wings fluttering water splashing bird gaggle.,This is a sound of wings fluttering water splashing bird gaggle.,1:16:09.504,1:16:39.708,0:00:30.204
+M369,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:16:17.98,1:16:23.07,0:00:05.09
+M370,rustling movements,This is a sound of rustling movements.,This is a sound of rustling movements.,1:16:23.725,1:16:29.214,0:00:05.489
+M371,quacking,This is a sound of quacking.,This is a sound of quacking.,1:17:07.524,1:17:11.648,0:00:04.124
+M372,muffled birdcall raspy screeching,This is a sound of muffled birdcall raspy screeching.,This is a sound of muffled birdcall raspy screeching.,1:17:23.451,1:17:32.267,0:00:08.816
+M373,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:17:26.409,1:17:28.485,0:00:02.076
+M374,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,1:17:33.803,1:18:18.076,0:00:44.273
+M375,muffled high birdcall,This is a sound of muffled high birdcall.,This is a sound of muffled high birdcall.,1:17:36.939,1:17:41.543,0:00:04.604
+M376,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:17:39.131,1:17:45.183,0:00:06.052
+M377,short raspy birdcall caw,This is a sound of short raspy birdcall caw.,This is a sound of short raspy birdcall caw.,1:17:54.348,1:17:55.489,0:00:01.141
+M378,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:17:58.164,1:18:21.669,0:00:23.505
+M379,quacking,This is a sound of quacking.,This is a sound of quacking.,1:18:24.432,1:18:28.335,0:00:03.903
+M380,birdcall caw,This is a sound of birdcall caw.,This is a sound of birdcall caw.,1:18:25.396,1:18:33.509,0:00:08.113
+M381,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:18:29.475,1:18:30.22,0:00:00.745
+M382,quacking,This is a sound of quacking.,This is a sound of quacking.,1:18:34.123,1:18:37.675,0:00:03.552
+M383,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:18:44.773,1:18:51.97,0:00:07.197
+M384,quacking,This is a sound of quacking.,This is a sound of quacking.,1:19:04.339,1:19:06.956,0:00:02.617
+M385,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:19:09.137,1:19:21.973,0:00:12.836
+M386,rustling,This is a sound of rustling.,This is a sound of rustling.,1:19:13.685,1:19:14.822,0:00:01.137
+M387,raspy birdcall,This is a sound of raspy birdcall.,This is a sound of raspy birdcall.,1:19:14.036,1:19:20.855,0:00:06.819
+M388,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:19:30.311,1:20:00.525,0:00:30.214
+M389,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,1:19:30.723,1:21:09.502,0:01:38.779
+M390,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:19:39.538,1:19:42.096,0:00:02.558
+M391,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:19:43.27,1:19:44.235,0:00:00.965
+M392,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:19:46.134,1:19:47.726,0:00:01.592
+M393,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:19:57.492,1:19:59.599,0:00:02.107
+M394,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,1:20:03.686,1:20:12.47,0:00:08.784
+M395,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:20:17.361,1:20:22.461,0:00:05.1
+M396,muffled high birdcall screeching,This is a sound of muffled high birdcall screeching.,This is a sound of muffled high birdcall screeching.,1:20:23.41,1:20:27.383,0:00:03.973
+M397,quacking,This is a sound of quacking.,This is a sound of quacking.,1:20:28.558,1:20:32.773,0:00:04.215
+M398,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:20:29.33,1:20:32.95,0:00:03.62
+M399,passing helicopter buzzing,This is a sound of passing helicopter buzzing.,This is a sound of passing helicopter buzzing.,1:20:47.808,1:23:11.761,0:02:23.953
+M400,rustling movement,This is a sound of rustling movement.,This is a sound of rustling movement.,1:21:20.64,1:21:22.315,0:00:01.675
+M401,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:21:28.989,1:21:30.334,0:00:01.345
+M402,quacking,This is a sound of quacking.,This is a sound of quacking.,1:21:35.511,1:21:51.855,0:00:16.344
+M403,quacking,This is a sound of quacking.,This is a sound of quacking.,1:22:17.233,1:22:19.669,0:00:02.436
+M404,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,1:22:23.467,1:24:36.498,0:02:13.031
+M405,quacking,This is a sound of quacking.,This is a sound of quacking.,1:22:29.084,1:22:37.027,0:00:07.943
+M406,rustling movement,This is a sound of rustling movement.,This is a sound of rustling movement.,1:22:43.676,1:22:44.59,0:00:00.914
+M407,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:22:45.301,1:22:47.153,0:00:01.852
+M408,muffled raspy birdcall,This is a sound of muffled raspy birdcall.,This is a sound of muffled raspy birdcall.,1:22:50.605,1:22:52.914,0:00:02.309
+M409,quacking,This is a sound of quacking.,This is a sound of quacking.,1:23:01.771,1:23:04.613,0:00:02.842
+M410,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,1:23:13.267,1:23:19.468,0:00:06.201
+M411,rustling movements,This is a sound of rustling movements.,This is a sound of rustling movements.,1:23:21.934,1:23:28.084,0:00:06.15
+M412,raspy birdcall caw,This is a sound of raspy birdcall caw.,This is a sound of raspy birdcall caw.,1:23:23.57,1:23:27.498,0:00:03.928
+M413,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:23:41.796,1:23:46.637,0:00:04.841
+M414,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:23:51.443,1:23:58.247,0:00:06.804
+M415,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:23:56.921,1:24:00.659,0:00:03.738
+M416,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:23:59.643,1:24:03.811,0:00:04.168
+M417,muffled high birdcall,This is a sound of muffled high birdcall.,This is a sound of muffled high birdcall.,1:24:10.926,1:24:14.285,0:00:03.359
+M418,high birdcall caw,This is a sound of high birdcall caw.,This is a sound of high birdcall caw.,1:24:23.897,1:24:32.476,0:00:08.579
+M419,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:24:35.232,1:24:49.272,0:00:14.04
+M420,passing birdcall chirping,This is a sound of passing birdcall chirping.,This is a sound of passing birdcall chirping.,1:24:38.006,1:24:40.952,0:00:02.946
+M421,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:24:51.133,1:26:08.531,0:01:17.398
+M422,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:25:08.194,1:25:11.605,0:00:03.411
+M423,quacking,This is a sound of quacking.,This is a sound of quacking.,1:26:04.063,1:26:13.047,0:00:08.984
+M424,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:26:26.017,1:26:36.489,0:00:10.472
+M425,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:26:52.39,1:26:57.867,0:00:05.477
+M426,birdcall crow,This is a sound of birdcall crow.,This is a sound of birdcall crow.,1:27:00.989,1:27:14.872,0:00:13.883
+M427,quacking,This is a sound of quacking.,This is a sound of quacking.,1:27:03.343,1:27:17.755,0:00:14.412
+M428,muffled birdcall raspy screeching,This is a sound of muffled birdcall raspy screeching.,This is a sound of muffled birdcall raspy screeching.,1:27:19.436,1:27:23.183,0:00:03.747
+M429,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:27:54.6,1:27:57.675,0:00:03.075
+M430,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:28:06.946,1:28:14.536,0:00:07.59
+M431,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:28:37.451,1:28:42.927,0:00:05.476
+M432,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:28:47.059,1:28:49.172,0:00:02.113
+M433,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:29:14.489,1:29:16.987,0:00:02.498
+M434,muffled birdcall caw,This is a sound of muffled birdcall caw.,This is a sound of muffled birdcall caw.,1:29:21.715,1:29:27.871,0:00:06.156
+M435,muffled birdcall moaning,This is a sound of muffled birdcall moaning.,This is a sound of muffled birdcall moaning.,1:29:27.502,1:29:30.407,0:00:02.905
+M436,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:29:32.116,1:29:39.993,0:00:07.877
+M437,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:29:43.836,1:29:46.137,0:00:02.301
+M438,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:30:04.013,1:30:07.879,0:00:03.866
+M439,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:30:05.813,1:30:22.923,0:00:17.11
+M440,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:30:25.313,1:30:27.35,0:00:02.037
+M441,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:30:31.71,1:30:45.146,0:00:13.436
+M442,distant muffled bangs,This is a sound of distant muffled bangs.,This is a sound of distant muffled bangs.,1:30:51.543,1:30:57.829,0:00:06.286
+M443,short high birdcall screech,This is a sound of short high birdcall screech.,This is a sound of short high birdcall screech.,1:31:05.023,1:31:05.864,0:00:00.841
+M444,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:31:13.367,1:31:18.148,0:00:04.781
+M445,muffled birdcall caw,This is a sound of muffled birdcall caw.,This is a sound of muffled birdcall caw.,1:31:17.484,1:31:24.147,0:00:06.663
+M446,muffled birdcall crow,This is a sound of muffled birdcall crow.,This is a sound of muffled birdcall crow.,1:31:22.775,1:31:31.407,0:00:08.632
+M447,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:31:32.071,1:31:35.037,0:00:02.966
+M448,passing raspy birdcall caw,This is a sound of passing raspy birdcall caw.,This is a sound of passing raspy birdcall caw.,1:31:33.687,1:31:40.438,0:00:06.751
+M449,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:31:44.489,1:31:47.543,0:00:03.054
+M450,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:31:51.616,1:31:55.667,0:00:04.051
+M451,quacking,This is a sound of quacking.,This is a sound of quacking.,1:31:53.542,1:31:57.327,0:00:03.785
+M452,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:31:57.791,1:32:00.912,0:00:03.121
+M453,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:32:07.509,1:32:08.925,0:00:01.416
+M454,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:32:12.113,1:32:19.24,0:00:07.127
+M455,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:32:25.415,1:32:28.581,0:00:03.166
+M456,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:32:26.943,1:32:28.249,0:00:01.306
+M457,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:32:35.575,1:32:36.571,0:00:00.996
+M458,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:32:38.342,1:32:39.316,0:00:00.974
+M459,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:32:46.731,1:32:47.572,0:00:00.841
+M460,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:32:55.231,1:33:02.159,0:00:06.928
+M461,"passing bird chirping, wings fluttering","This is a sound of passing bird chirping, wings fluttering.","This is a sound of passing bird chirping, wings fluttering.",1:33:05.479,1:33:09.308,0:00:03.829
+M462,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:33:25.422,1:33:27.813,0:00:02.391
+M463,short raspy birdcall screech,This is a sound of short raspy birdcall screech.,This is a sound of short raspy birdcall screech.,1:33:29.03,1:33:29.871,0:00:00.841
+M464,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:33:37.508,1:33:38.969,0:00:01.461
+M465,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:33:39.987,1:33:43.595,0:00:03.608
+M466,high birdcall,This is a sound of high birdcall.,This is a sound of high birdcall.,1:33:55.813,1:34:09.979,0:00:14.166
+M467,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:34:05.641,1:34:10.488,0:00:04.847
+M468,muffled birdcall moaning,This is a sound of muffled birdcall moaning.,This is a sound of muffled birdcall moaning.,1:34:16.487,1:34:20.449,0:00:03.962
+M469,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,1:34:19.652,1:35:10.982,0:00:51.33
+M470,short loud birdcall crow,This is a sound of short loud birdcall crow.,This is a sound of short loud birdcall crow.,1:34:22.596,1:34:23.817,0:00:01.221
+M471,muffled raspy birdcall screech,This is a sound of muffled raspy birdcall screech.,This is a sound of muffled raspy birdcall screech.,1:34:59.645,1:35:03.589,0:00:03.944
+M472,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:35:17.633,1:35:20.431,0:00:02.798
+M473,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:35:24.381,1:35:26.994,0:00:02.613
+M474,water moving and splashing,This is a sound of water moving and splashing.,This is a sound of water moving and splashing.,1:35:35.602,1:35:47.3,0:00:11.698
+M475,muffled raspy birdcall caw,This is a sound of muffled raspy birdcall caw.,This is a sound of muffled raspy birdcall caw.,1:35:49.821,1:35:57.875,0:00:08.054
+M476,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:35:59.981,1:36:02.179,0:00:02.198
+M477,raspy goose caw,This is a sound of raspy goose caw.,This is a sound of raspy goose caw.,1:36:02.779,1:36:17.766,0:00:14.987
+M478,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:36:27.747,1:36:29.794,0:00:02.047
+M479,muffled raspy goose caw,This is a sound of muffled raspy goose caw.,This is a sound of muffled raspy goose caw.,1:36:33.861,1:36:48.366,0:00:14.505
+M480,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:36:54.965,1:37:00.226,0:00:05.261
+M481,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:36:58.633,1:37:25.482,0:00:26.849
+M482,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:37:27.131,1:37:29.748,0:00:02.617
+M483,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:37:39.19,1:37:47.154,0:00:07.964
+M484,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:37:48.064,1:37:57.961,0:00:09.897
+M485,passing raspy goose caw,This is a sound of passing raspy goose caw.,This is a sound of passing raspy goose caw.,1:37:53.354,1:43:29.968,0:05:36.614
+M486,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:38:00.123,1:38:03.991,0:00:03.868
+M487,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:41:24.667,1:41:27.303,0:00:02.636
+M488,passing bird wings fluttering,This is a sound of passing bird wings fluttering.,This is a sound of passing bird wings fluttering.,1:41:28.771,1:41:35.109,0:00:06.338
+M489,muffled birdcall moaning,This is a sound of muffled birdcall moaning.,This is a sound of muffled birdcall moaning.,1:41:53.19,1:42:23.248,0:00:30.058
+M490,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:42:45.399,1:42:50.203,0:00:04.804
+M491,muffled industrial machine noise,This is a sound of muffled industrial machine noise.,This is a sound of muffled industrial machine noise.,1:42:47.501,1:44:48.832,0:02:01.331
+M492,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:43:52.323,1:43:57.104,0:00:04.781
+M493,airplane turbines sound,This is a sound of airplane turbines sound.,This is a sound of airplane turbines sound.,1:44:07.321,1:46:19.195,0:02:11.874
+M494,muffled high birdcall caw,This is a sound of muffled high birdcall caw.,This is a sound of muffled high birdcall caw.,1:45:12.688,1:45:19.749,0:00:07.061
+M495,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:45:15.787,1:45:17.048,0:00:01.261
+M496,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,1:45:25.347,1:45:50.78,0:00:25.433
+M497,"wings fluttering, quacking","This is a sound of wings fluttering, quacking.","This is a sound of wings fluttering, quacking.",1:45:40.054,1:45:45.669,0:00:05.615
+M498,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:46:23.797,1:46:26.73,0:00:02.933
+M499,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:46:52.875,1:46:53.964,0:00:01.089
+M500,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:46:54.886,1:47:15.417,0:00:20.531
+M501,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,1:47:21.324,1:47:29.495,0:00:08.171
+M502,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:47:34.481,1:47:35.528,0:00:01.047
+M503,muffled birdcall moaning,This is a sound of muffled birdcall moaning.,This is a sound of muffled birdcall moaning.,1:47:45.039,1:47:53.88,0:00:08.841
+M504,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:48:14.411,1:48:16.254,0:00:01.843
+M505,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:48:33.852,1:48:43.195,0:00:09.343
+M506,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:48:46.605,1:48:51.816,0:00:05.211
+M507,muffled croaking,This is a sound of muffled croaking.,This is a sound of muffled croaking.,1:48:47.525,1:48:49.003,0:00:01.478
+M508,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:48:50.446,1:48:54.665,0:00:04.219
+M509,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:49:00.885,1:49:15.345,0:00:14.46
+M510,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:49:24.847,1:49:27.713,0:00:02.866
+M511,quacking,This is a sound of quacking.,This is a sound of quacking.,1:49:37.828,1:49:47.294,0:00:09.466
+M512,airplane turbines noise,This is a sound of airplane turbines noise.,This is a sound of airplane turbines noise.,1:49:51.235,1:55:53.36,0:06:02.125
+M513,passing raspy birdcall caw,This is a sound of passing raspy birdcall caw.,This is a sound of passing raspy birdcall caw.,1:50:27.349,1:50:35.905,0:00:08.556
+M514,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:50:57.733,1:51:00.838,0:00:03.105
+M515,church bells,This is a sound of church bells.,This is a sound of church bells ringing.,1:50:59.772,1:51:25.392,0:00:25.62
+M516,short raspy birdcall caw,This is a sound of short raspy birdcall caw.,This is a sound of short raspy birdcall caw.,1:51:09.157,1:51:10.105,0:00:00.948
+M517,rustling movements,This is a sound of rustling movements.,This is a sound of rustling movements.,1:51:12.807,1:51:15.225,0:00:02.418
+M518,short quacking,This is a sound of short quacking.,This is a sound of short quacking.,1:51:20.06,1:51:20.96,0:00:00.9
+M519,muffled voices human,This is a sound of muffled voices human.,This is a sound of muffled voices human.,1:51:29.279,1:51:33.83,0:00:04.551
+M520,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:51:36.2,1:51:40.016,0:00:03.816
+M521,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,1:51:38.831,1:52:00.209,0:00:21.378
+M522,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:51:59.166,1:52:03.077,0:00:03.911
+M523,distant engine vehicle road,This is a sound of distant engine vehicle road.,This is a sound of distant engine vehicle road.,1:52:19.667,1:52:39.884,0:00:20.217
+M524,muffled high birdcall caw,This is a sound of muffled high birdcall caw.,This is a sound of muffled high birdcall caw.,1:52:47.397,1:52:53.797,0:00:06.4
+M525,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:52:48.962,1:52:52.066,0:00:03.104
+M526,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:53:08.088,1:53:13.042,0:00:04.954
+M527,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:53:10.079,1:53:24.821,0:00:14.742
+M528,short raspy birdcall caw,This is a sound of short raspy birdcall caw.,This is a sound of short raspy birdcall caw.,1:53:26.836,1:53:27.641,0:00:00.805
+M529,raspy birdcall caw,This is a sound of raspy birdcall caw.,This is a sound of raspy birdcall caw.,1:53:33.495,1:53:38.71,0:00:05.215
+M530,muffled birdcall moaning,This is a sound of muffled birdcall moaning.,This is a sound of muffled birdcall moaning.,1:54:26.775,1:54:29.88,0:00:03.105
+M531,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:54:36.777,1:54:39.384,0:00:02.607
+M532,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,1:55:17.187,1:55:22.235,0:00:05.048
+M533,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:55:20.6,1:55:24.7,0:00:04.1
+M534,muffled raspy birdcall caw,This is a sound of muffled raspy birdcall caw.,This is a sound of muffled raspy birdcall caw.,1:55:27.994,1:55:31.502,0:00:03.508
+M535,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:55:36.361,1:55:44.727,0:00:08.366
+M536,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:55:38.114,1:55:42.831,0:00:04.717
+M537,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:56:05.631,1:56:11.888,0:00:06.257
+M538,passing raspy goose caw,This is a sound of passing raspy goose caw.,This is a sound of passing raspy goose caw.,1:56:08.831,1:57:35.837,0:01:27.006
+M539,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:56:14.471,1:56:18.515,0:00:04.044
+M540,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:57:33.307,1:57:37.907,0:00:04.6
+M541,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,1:57:51.807,1:58:08.866,0:00:17.059
+M542,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,1:58:08.407,1:58:12.805,0:00:04.398
+M543,water splashing,This is a sound of water splashing.,This is a sound of water splashing.,1:59:33.081,1:59:37.267,0:00:04.186
+M544,muffled high birdcall caw,This is a sound of muffled high birdcall caw.,This is a sound of muffled high birdcall caw.,1:59:58.279,2:00:06.882,0:00:08.603
+M545,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,2:00:07.391,2:00:40.102,0:00:32.711
+M546,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,2:01:03.404,2:01:07.635,0:00:04.231
+M547,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,2:01:11.992,2:01:14.328,0:00:02.336
+M548,muffled quacking,This is a sound of muffled quacking.,This is a sound of muffled quacking.,2:01:17.991,2:01:27.211,0:00:09.22
+M549,muffeld high birdcall caw,This is a sound of muffeld high birdcall caw.,This is a sound of muffeld high birdcall caw.,2:02:21.392,2:02:28.338,0:00:06.946
+M550,wings fluttering,This is a sound of wings fluttering.,This is a sound of wings fluttering.,2:02:32.064,2:02:38.19,0:00:06.126
+M551,water  moving and splashing,This is a sound of water moving and splashing.,This is a sound of water moving and splashing.,2:02:44.062,2:03:00.986,0:00:16.924
+M552,rustling footsteps human,This is a sound of rustling footsteps human.,This is a sound of rustling footsteps human.,2:03:02.374,2:03:18.134,0:00:15.76
+M553,wings fluttering water splashing,This is a sound of wings fluttering water splashing.,This is a sound of wings fluttering water splashing.,2:03:14.303,2:03:17.552,0:00:03.249

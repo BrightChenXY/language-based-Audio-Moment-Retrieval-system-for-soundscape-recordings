@@ -1,61 +1,97 @@
-audio,csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2018_10_15.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2018_12_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_01_29.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_02_26.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_04_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_05_27.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_06_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_07_25.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_08_16.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_09_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2019_12_18.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2020_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2020_04_21.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed\Vogelinsel-2020_10_31.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_10_15.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_10_15.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2018_10_15.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_12_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_12_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2018_12_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_01_29.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_01_29.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_01_29.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_02_26.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_02_26.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_02_26.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_04_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_04_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_04_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_05_27.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_05_27.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_05_27.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_06_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_06_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_06_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_07_25.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_07_25.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_07_25.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_08_16.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_08_16.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_08_16.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_09_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_09_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_09_30.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_12_18.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_12_18.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2019_12_18.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2020_03_28.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_04_21.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_04_21.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2020_04_21.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_10_31.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_10_31.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv
-D:\Study\TCD Graduation Project\Resources\washed_augmented\snr15__Vogelinsel-2020_10_31.W-channel.flac,D:\Study\TCD Graduation Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv
+audio,csv,recording_date,split
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2017_10_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171018 Vogelinsel_regions_markers.csv,20171018,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2017_11_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171123 Vogelinsel_regions_markers.csv,20171123,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2017_12_14.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171214 Vogelinsel_regions_markers.csv,20171214,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2018_08_19.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180819 Vogelinsel_regions_markers.csv,20180819,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2018_09_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180916 Vogelinsel_regions_markers.csv,20180916,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2018_10_15.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv,20181015,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2018_11_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181129 Vogelinsel_regions_markers.csv,20181129,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2018_12_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv,20181228,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_01_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv,20190129,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_02_26.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv,20190226,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv,20190328,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_04_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv,20190428,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_05_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv,20190527,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_06_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv,20190630,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_07_25.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv,20190725,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_08_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv,20190816,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_09_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv,20190930,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2019_12_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv,20191218,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2020_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv,20200328,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2020_04_21.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv,20200421,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2020_09_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200923 Vogelinsel_regions_markers.csv,20200923,val
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2020_10_31.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv,20201031,val
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2021_06_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210627 Vogelinsel_regions_markers.csv,20210627,train
+E:\TCD-Graduation-Project\Resources\washed\Vogelinsel-2021_09_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210927 Vogelinsel_regions_markers.csv,20210927,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2017_10_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171018 Vogelinsel_regions_markers.csv,20171018,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2017_10_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171018 Vogelinsel_regions_markers.csv,20171018,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2017_10_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171018 Vogelinsel_regions_markers.csv,20171018,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2017_11_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171123 Vogelinsel_regions_markers.csv,20171123,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2017_11_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171123 Vogelinsel_regions_markers.csv,20171123,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2017_11_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171123 Vogelinsel_regions_markers.csv,20171123,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2017_12_14.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171214 Vogelinsel_regions_markers.csv,20171214,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2017_12_14.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171214 Vogelinsel_regions_markers.csv,20171214,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2017_12_14.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20171214 Vogelinsel_regions_markers.csv,20171214,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_08_19.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180819 Vogelinsel_regions_markers.csv,20180819,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_08_19.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180819 Vogelinsel_regions_markers.csv,20180819,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2018_08_19.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180819 Vogelinsel_regions_markers.csv,20180819,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_09_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180916 Vogelinsel_regions_markers.csv,20180916,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_09_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180916 Vogelinsel_regions_markers.csv,20180916,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2018_09_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20180916 Vogelinsel_regions_markers.csv,20180916,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_10_15.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv,20181015,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_10_15.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv,20181015,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2018_10_15.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181015 Vogelinsel_regions_markers.csv,20181015,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_11_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181129 Vogelinsel_regions_markers.csv,20181129,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_11_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181129 Vogelinsel_regions_markers.csv,20181129,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2018_11_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181129 Vogelinsel_regions_markers.csv,20181129,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2018_12_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv,20181228,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2018_12_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv,20181228,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2018_12_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20181228 Vogelinsel_regions_markers.csv,20181228,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_01_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv,20190129,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_01_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv,20190129,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_01_29.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190129 Vogelinsel_regions_markers.csv,20190129,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_02_26.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv,20190226,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_02_26.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv,20190226,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_02_26.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190226 Vogelinsel_regions_markers.csv,20190226,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv,20190328,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv,20190328,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190328 Vogelinsel_regions_markers.csv,20190328,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_04_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv,20190428,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_04_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv,20190428,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_04_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190428 Vogelinsel_regions_markers.csv,20190428,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_05_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv,20190527,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_05_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv,20190527,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_05_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190527 Vogelinsel_regions_markers.csv,20190527,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_06_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv,20190630,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_06_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv,20190630,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_06_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190630 Vogelinsel_regions_markers.csv,20190630,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_07_25.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv,20190725,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_07_25.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv,20190725,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_07_25.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190725 Vogelinsel_regions_markers.csv,20190725,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_08_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv,20190816,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_08_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv,20190816,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_08_16.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190816 Vogelinsel_regions_markers.csv,20190816,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_09_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv,20190930,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_09_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv,20190930,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_09_30.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20190930 Vogelinsel_regions_markers.csv,20190930,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2019_12_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv,20191218,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2019_12_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv,20191218,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2019_12_18.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20191218 Vogelinsel_regions_markers.csv,20191218,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv,20200328,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv,20200328,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2020_03_28.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200328 Vogelinsel_regions_markers.csv,20200328,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_04_21.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv,20200421,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_04_21.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv,20200421,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2020_04_21.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200421 Vogelinsel_regions_markers.csv,20200421,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_09_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200923 Vogelinsel_regions_markers.csv,20200923,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_09_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200923 Vogelinsel_regions_markers.csv,20200923,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2020_09_23.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20200923 Vogelinsel_regions_markers.csv,20200923,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2020_10_31.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv,20201031,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2020_10_31.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv,20201031,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2020_10_31.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20201031 Vogelinsel_regions_markers.csv,20201031,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2021_06_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210627 Vogelinsel_regions_markers.csv,20210627,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2021_06_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210627 Vogelinsel_regions_markers.csv,20210627,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2021_06_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210627 Vogelinsel_regions_markers.csv,20210627,train
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_up__Vogelinsel-2021_09_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210927 Vogelinsel_regions_markers.csv,20210927,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\pitch_down__Vogelinsel-2021_09_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210927 Vogelinsel_regions_markers.csv,20210927,val
+E:\TCD-Graduation-Project\Resources\washed_augmented\snr15__Vogelinsel-2021_09_27.W-channel.flac,E:\TCD-Graduation-Project\Resources\washed\(edited)20210927 Vogelinsel_regions_markers.csv,20210927,val

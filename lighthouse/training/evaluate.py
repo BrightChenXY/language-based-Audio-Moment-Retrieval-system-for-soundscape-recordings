@@ -411,7 +411,42 @@ def setup_model(opt):
         {"params": [p for n, p in model.named_parameters() if p.requires_grad]}
     ]
     optimizer = torch.optim.AdamW(param_dicts, lr=opt.lr, weight_decay=opt.wd)
-    lr_scheduler = torch.optim.lr_scheduler.StepLR(optimizer, opt.lr_drop)
+
+    scheduler_name = str(getattr(opt, "lr_scheduler", "step")).lower()
+    if scheduler_name == "cosine":
+        min_lr = float(getattr(opt, "min_lr", 0.0))
+        if not 0 <= min_lr <= opt.lr:
+            raise ValueError("min_lr must be between 0 and lr for cosine annealing")
+        lr_scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(
+            optimizer,
+            T_max=opt.n_epoch,
+            eta_min=min_lr,
+        )
+        logger.info(
+            "Using cosine LR annealing: initial_lr=%g, min_lr=%g, epochs=%d",
+            opt.lr,
+            min_lr,
+            opt.n_epoch,
+        )
+    elif scheduler_name == "step":
+        lr_gamma = float(getattr(opt, "lr_gamma", 0.1))
+        lr_scheduler = torch.optim.lr_scheduler.StepLR(
+            optimizer,
+            step_size=opt.lr_drop,
+            gamma=lr_gamma,
+        )
+        logger.info(
+            "Using step LR scheduler: initial_lr=%g, step_size=%d, gamma=%g",
+            opt.lr,
+            opt.lr_drop,
+            lr_gamma,
+        )
+    else:
+        raise ValueError(
+            "Unsupported lr_scheduler '{}'. Choose 'cosine' or 'step'.".format(
+                scheduler_name
+            )
+        )
 
     return model, criterion, optimizer, lr_scheduler
 
@@ -497,6 +532,7 @@ def check_valid_combination(dataset, feature, domain):
         "tut2017": ["clap"],
         "castella": ["clap"],
         "vogelinsel": ["clap"],
+        "vogelinsel_llmexp": ["clap"],
     }
 
     domain_map = {
@@ -555,8 +591,9 @@ if __name__ == "__main__":
             "tut2017",
             "castella",
             "vogelinsel",
+            "vogelinsel_llmexp",
         ],
-        help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella, vogelinsel]",
+        help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella, vogelinsel, vogelinsel_llmexp]",
     )
     parser.add_argument(
         "--feature",

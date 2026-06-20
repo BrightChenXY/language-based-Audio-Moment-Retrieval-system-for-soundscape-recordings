@@ -6,13 +6,15 @@ Prepare Lighthouse / QD-DETR AMR dataset from multiple long audios + CSV marker 
 
 Input:
   - a manifest CSV listing multiple (audio, csv) rows
+  - optional split column with train, val, or test to keep each recording in a
+    fixed dataset split
 
 Manifest example:
-audio,csv
-/data/audio1.flac,/data/markers1.csv
-/data/audio2.flac,/data/markers2.csv
-/data/audio3.flac,/data/markers3.csv
-/data/audio4.flac,/data/markers4.csv
+audio,csv,split
+/data/audio1.flac,/data/markers1.csv,train
+/data/audio2.flac,/data/markers2.csv,train
+/data/audio3.flac,/data/markers3.csv,val
+/data/audio4.flac,/data/markers4.csv,test
 
 Output:
   - output_dir/
@@ -93,6 +95,7 @@ DEFAULT_BUCKETS = [30, 45, 60, 90, 120, 180, 240, 300]
 DEFAULT_TRAIN_CENTER_RATIOS = [0.2, 0.35, 0.5, 0.65, 0.8]
 DEFAULT_EVAL_CENTER_RATIOS = [0.5]
 DEFAULT_SPLIT_RATIOS = {"train": 0.8, "val": 0.2, "test": 0.0}
+VALID_SPLITS = {"train", "val", "test"}
 
 
 def load_events_from_csv(
@@ -483,6 +486,7 @@ def process_one_pair(
     center_jitter_ratio: float,
     rng: random.Random,
     audio_ext: str,
+    forced_split: Optional[str] = None,
     drop_description: bool = True,
 ) -> int:
     source_stem = os.path.splitext(os.path.basename(audio_path))[0]
@@ -504,15 +508,19 @@ def process_one_pair(
             continue
 
         query_slug = sanitize_filename(event.query, max_len=50)
-        split_group_key = (
-            f"{os.path.basename(csv_path)}::"
-            f"{event.marker_id}::{event.start:.3f}::{event.end:.3f}::{event.query}"
-        )
-        split = choose_split_for_key(
-            group_key=split_group_key,
-            random_seed=split_seed,
-            split_ratios=split_ratios,
-        )
+        if forced_split is not None:
+            split_group_key = f"recording::{source_stem}"
+            split = forced_split
+        else:
+            split_group_key = (
+                f"{os.path.basename(csv_path)}::"
+                f"{event.marker_id}::{event.start:.3f}::{event.end:.3f}::{event.query}"
+            )
+            split = choose_split_for_key(
+                group_key=split_group_key,
+                random_seed=split_seed,
+                split_ratios=split_ratios,
+            )
 
         variant_count = train_variants if split == "train" else eval_variants
         center_ratios = train_center_ratios if split == "train" else eval_center_ratios
@@ -638,6 +646,24 @@ def generate_from_manifest(
                 f"Manifest must contain columns {required_cols}, but got {list(manifest.columns)}"
             )
 
+    has_explicit_splits = "split" in manifest.columns
+    if has_explicit_splits:
+        manifest["split"] = manifest["split"].fillna("").astype(str).str.strip().str.lower()
+        invalid_split_rows = manifest.index[~manifest["split"].isin(VALID_SPLITS)].tolist()
+        if invalid_split_rows:
+            preview = [
+                {"row": int(idx), "split": manifest.at[idx, "split"]}
+                for idx in invalid_split_rows[:10]
+            ]
+            raise ValueError(
+                "Manifest split values must be train, val, or test. "
+                f"Invalid rows: {preview}"
+            )
+        split_counts = manifest["split"].value_counts().to_dict()
+        print(f"[INFO] Using explicit recording-level manifest splits: {split_counts}")
+    else:
+        print("[INFO] Manifest has no split column; using event-level ratio assignment.")
+
     split_to_path: Dict[str, str] = {
         "train": os.path.join(output_dir, f"{dataset_name}_train.jsonl"),
         "val": os.path.join(output_dir, f"{dataset_name}_val.jsonl"),
@@ -662,6 +688,7 @@ def generate_from_manifest(
         for _, row in manifest.iterrows():
             audio_path = str(row["audio"]).strip()
             csv_path = str(row["csv"]).strip()
+            forced_split = str(row["split"]).strip() if has_explicit_splits else None
 
             qid_counter = process_one_pair(
                 audio_path=audio_path,
@@ -682,6 +709,7 @@ def generate_from_manifest(
                 center_jitter_ratio=center_jitter_ratio,
                 rng=rng,
                 audio_ext=audio_ext,
+                forced_split=forced_split,
                 drop_description=drop_description,
             )
     finally:

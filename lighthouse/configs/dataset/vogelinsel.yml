@@ -13,8 +13,8 @@ max_v_l: 300
 audio_on_the_fly:
   enabled: false
   audio_dir:
-    - "D:\\Study\\TCD Graduation Project\\Resources\\washed"
-    - "D:\\Study\\TCD Graduation Project\\Resources\\washed_augmented"
+    - "E:\\TCD-Graduation-Project\\Resources\\washed"
+    - "E:\\TCD-Graduation-Project\\Resources\\washed_augmented"
   device: cuda
   augmentation_device: cpu
   clip_from_source_audio: true

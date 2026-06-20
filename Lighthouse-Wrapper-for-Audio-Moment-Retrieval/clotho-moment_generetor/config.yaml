@@ -1,7 +1,7 @@
 # root_wwt: /YOUR/WALKING_TOUR/DIRECTORY/WalkingTourVideos
-root_wwt: "D:/Study/TCD Graduation Project/OpenCodes/datasets/Walking_Tours"
+root_wwt: "E:/TCD-Graduation-Project/OpenCodes/datasets/Walking_Tours"
 # root_clotho: /YOUR/CLOTHO/DIRECTORY/clotho_v2.1
-root_clotho: "D:/Study/TCD Graduation Project/OpenCodes/datasets/Clotho-Moment"
+root_clotho: "E:/TCD-Graduation-Project/OpenCodes/datasets/Clotho-Moment"
 save_dir: ./clotho-moment
 
 tmp_dir: ./.tmp

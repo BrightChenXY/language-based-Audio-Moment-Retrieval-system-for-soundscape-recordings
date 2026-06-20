@@ -1,0 +1,308 @@
+#,Name,UnnormClapName,NormClapName,Start,End,Length
+M1,Speech rec data,This is a sound of Speech rec data.,This is a sound of speech rec data.,0:00:07.499,0:01:51.909,0:01:44.41
+M2,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:02:19.539,0:02:24.2,0:00:04.661
+M3,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:02:40.5,0:02:45.367,0:00:04.867
+M4,Bass wind airplane,This is a sound of Bass wind airplane.,This is a sound of bass wind airplane.,0:03:01.4,0:03:18.115,0:00:16.715
+M5,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:03:22.333,0:03:32,0:00:09.667
+M6,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:03:32.366,0:03:37.558,0:00:05.192
+M7,Wind,This is a sound of Wind.,This is a sound of wind.,0:04:57.588,0:05:17.293,0:00:19.705
+M8,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:05:20.975,0:05:28.376,0:00:07.401
+M9,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:05:32.877,0:05:34.911,0:00:02.034
+M10,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:05:48.533,0:05:50.018,0:00:01.485
+M11,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:06:06.587,0:06:08.226,0:00:01.639
+M12,Microphone noise,This is a sound of Microphone noise.,This is a sound of microphone noise.,0:06:07.25,0:06:07.748,0:00:00.498
+M13,Leaves and grass,This is a sound of Leaves and grass.,This is a sound of leaves and grass.,0:06:12.806,0:06:21.692,0:00:08.886
+M14,Airplane and engine moving,This is a sound of Airplane and engine moving.,This is a sound of airplane and engine moving.,0:06:41.195,0:09:25,0:02:43.805
+M15,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:06:58.748,0:07:03.515,0:00:04.767
+M16,Plane engine rumble,This is a sound of Plane engine rumble.,This is a sound of plane engine rumble.,0:07:50.849,0:07:56.934,0:00:06.085
+M17,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:08:04.004,0:08:22.546,0:00:18.542
+M18,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:08:56.678,0:08:57.426,0:00:00.748
+M19,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:09:12.433,0:09:25.973,0:00:13.54
+M20,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,0:10:14.025,0:10:23.108,0:00:09.083
+M21,Engine,This is a sound of Engine.,This is a sound of engine.,0:10:24.733,0:10:30.359,0:00:05.626
+M22,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:10:43.037,0:10:45.451,0:00:02.414
+M23,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:10:50.728,0:10:53.972,0:00:03.244
+M24,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:11:03.839,0:11:05.515,0:00:01.676
+M25,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:11:26.859,0:11:32.164,0:00:05.305
+M26,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:11:59.505,0:12:00.455,0:00:00.95
+M27,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:12:02.014,0:12:07.222,0:00:05.208
+M28,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:12:13.305,0:12:36.947,0:00:23.642
+M29,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,0:12:20.662,0:12:23.579,0:00:02.917
+M30,Wind leaves,This is a sound of Wind leaves.,This is a sound of wind leaves.,0:12:57.009,0:12:59.802,0:00:02.793
+M31,Crackle,This is a sound of Crackle.,This is a sound of crackle.,0:13:11.392,0:13:12.063,0:00:00.671
+M32,Rustle,This is a sound of Rustle.,This is a sound of rustle.,0:13:13.615,0:13:21.709,0:00:08.094
+M33,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,0:13:30.593,0:13:32.797,0:00:02.204
+M34,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:13:50.405,0:14:00.624,0:00:10.219
+M35,Crackle,This is a sound of Crackle.,This is a sound of crackle.,0:14:17.215,0:14:17.742,0:00:00.527
+M36,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:14:23.267,0:14:29.289,0:00:06.022
+M37,Squeak close,This is a sound of Squeak close.,This is a sound of squeak close.,0:15:45.871,0:15:47.201,0:00:01.33
+M38,Squawk close,This is a sound of Squawk close.,This is a sound of squawk close.,0:15:53.29,0:15:54.955,0:00:01.665
+M39,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:16:05.216,0:16:06.062,0:00:00.846
+M40,Microphone noise,This is a sound of Microphone noise.,This is a sound of microphone noise.,0:16:19.399,0:16:20.328,0:00:00.929
+M41,Squawk close,This is a sound of Squawk close.,This is a sound of squawk close.,0:16:27.541,0:16:30.777,0:00:03.236
+M42,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:16:33.776,0:16:38.079,0:00:04.303
+M43,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:16:55.031,0:16:57.66,0:00:02.629
+M44,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:17:39.98,0:18:32.12,0:00:52.14
+M45,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:18:18.53,0:18:23.902,0:00:05.372
+M46,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:18:27.05,0:18:51.434,0:00:24.384
+M47,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:18:54.594,0:19:06.018,0:00:11.424
+M48,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:19:07.151,0:19:14.506,0:00:07.355
+M49,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:19:28.033,0:20:00.078,0:00:32.045
+M50,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:20:12.006,0:20:16.499,0:00:04.493
+M51,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:20:41.805,0:21:01.68,0:00:19.875
+M52,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:20:55.925,0:21:01.932,0:00:06.007
+M53,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:21:02.966,0:21:13.253,0:00:10.287
+M54,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:21:46.58,0:22:00.211,0:00:13.631
+M55,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,0:23:05.884,0:23:07.27,0:00:01.386
+M56,Squeak,This is a sound of Squeak.,This is a sound of squeak.,0:23:41.579,0:23:44.236,0:00:02.657
+M57,Squeak,This is a sound of Squeak.,This is a sound of squeak.,0:23:46.288,0:23:48.838,0:00:02.55
+M58,Squeak,This is a sound of Squeak.,This is a sound of squeak.,0:23:57.037,0:24:01.01,0:00:03.973
+M59,Squeak,This is a sound of Squeak.,This is a sound of squeak.,0:24:05.245,0:24:07.645,0:00:02.4
+M60,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:24:31.591,0:24:34.849,0:00:03.258
+M61,Church bells,This is a sound of Church bells.,This is a sound of church bells ringing.,0:25:19.988,0:25:30.986,0:00:10.998
+M62,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,0:25:28.5,0:25:38.548,0:00:10.048
+M63,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:25:45.811,0:25:53.596,0:00:07.785
+M64,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:25:55.159,0:26:06.535,0:00:11.376
+M65,Crackle,This is a sound of Crackle.,This is a sound of crackle.,0:26:27.766,0:26:31.943,0:00:04.177
+M66,Leaves and grass,This is a sound of Leaves and grass.,This is a sound of leaves and grass.,0:26:59.636,0:27:07.923,0:00:08.287
+M67,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:28:10.161,0:28:14.619,0:00:04.458
+M68,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:28:31.457,0:28:37.769,0:00:06.312
+M69,Bird,This is a sound of Bird.,This is a sound of bird.,0:29:02.306,0:29:03.359,0:00:01.053
+M70,Background vehicles,This is a sound of Background vehicles.,This is a sound of background vehicles.,0:29:07.705,0:29:24.582,0:00:16.877
+M71,Bird,This is a sound of Bird.,This is a sound of bird.,0:29:10.11,0:29:10.858,0:00:00.748
+M72,Bird,This is a sound of Bird.,This is a sound of bird.,0:29:23.798,0:29:24.15,0:00:00.352
+M73,Birds,This is a sound of Birds.,This is a sound of birds.,0:29:40.024,0:29:44.536,0:00:04.512
+M74,Birds,This is a sound of Birds.,This is a sound of birds.,0:29:50.799,0:29:54.457,0:00:03.658
+M75,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:30:02.806,0:30:05.722,0:00:02.916
+M76,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:30:18.219,0:30:21.261,0:00:03.042
+M77,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:30:29.036,0:30:30.362,0:00:01.326
+M78,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:30:40.285,0:30:49.223,0:00:08.938
+M79,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,0:30:48.358,0:30:52.242,0:00:03.884
+M80,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,0:31:31.814,0:31:32.821,0:00:01.007
+M81,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:31:39.498,0:31:59.156,0:00:19.658
+M82,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:31:52.203,0:31:53.799,0:00:01.596
+M83,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:31:54.074,0:31:57.486,0:00:03.412
+M84,Squeak,This is a sound of Squeak.,This is a sound of squeak.,0:32:04.228,0:32:06.723,0:00:02.495
+M85,Bird,This is a sound of Bird.,This is a sound of bird.,0:32:17.272,0:32:19.043,0:00:01.771
+M86,Microphone noise,This is a sound of Microphone noise.,This is a sound of microphone noise.,0:32:31.772,0:32:31.877,0:00:00.105
+M87,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:32:54.991,0:32:57.439,0:00:02.448
+M88,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:33:16.875,0:33:26.765,0:00:09.89
+M89,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,0:33:51.389,0:33:51.871,0:00:00.482
+M90,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,0:33:56.253,0:33:57.77,0:00:01.517
+M91,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,0:34:01.343,0:34:06.716,0:00:05.373
+M92,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:34:33.501,0:34:36.164,0:00:02.663
+M93,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,0:35:02.915,0:35:05.262,0:00:02.347
+M94,Bird,This is a sound of Bird.,This is a sound of bird.,0:35:07.024,0:35:07.682,0:00:00.658
+M95,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:35:17.36,0:35:43.394,0:00:26.034
+M96,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:35:48.31,0:35:53.053,0:00:04.743
+M97,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:35:59.303,0:36:04.831,0:00:05.528
+M98,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:36:47.005,0:36:54.298,0:00:07.293
+M99,Background vehicles,This is a sound of Background vehicles.,This is a sound of background vehicles.,0:37:52.838,0:38:03.166,0:00:10.328
+M100,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:38:05.191,0:38:12.395,0:00:07.204
+M101,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:38:35.209,0:38:37.927,0:00:02.718
+M102,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:38:44.279,0:38:55.657,0:00:11.378
+M103,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:38:59.01,0:39:05.992,0:00:06.982
+M104,Whistle,This is a sound of Whistle.,This is a sound of whistle.,0:39:40.062,0:39:40.525,0:00:00.463
+M105,Engine,This is a sound of Engine.,This is a sound of engine.,0:39:42.228,0:39:44.989,0:00:02.761
+M106,Whistle,This is a sound of Whistle.,This is a sound of whistle.,0:39:45.856,0:39:46.59,0:00:00.734
+M107,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:40:40.733,0:40:51.829,0:00:11.096
+M108,Vehicles,This is a sound of Vehicles.,This is a sound of vehicles.,0:40:58.8,0:41:06.943,0:00:08.143
+M109,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,0:41:15.133,0:41:17.498,0:00:02.365
+M110,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:41:42.615,0:41:55.982,0:00:13.367
+M111,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:42:16.087,0:42:25.459,0:00:09.372
+M112,Rumble,This is a sound of Rumble.,This is a sound of rumble.,0:42:45.725,0:42:50.076,0:00:04.351
+M113,Airplane,This is a sound of Airplane.,This is a sound of airplane.,0:42:55.519,0:43:50.99,0:00:55.471
+M114,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:43:48.071,0:43:52.998,0:00:04.927
+M115,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:43:53.991,0:44:08.959,0:00:14.968
+M116,Subtle bird whistle,This is a sound of Subtle bird whistle.,This is a sound of subtle bird whistle.,0:44:42.206,0:44:44.705,0:00:02.499
+M117,Birds,This is a sound of Birds.,This is a sound of birds.,0:44:44.982,0:45:03.664,0:00:18.682
+M118,Leaves Rumble,This is a sound of Leaves Rumble.,This is a sound of leaves rumble.,0:44:56.233,0:44:59.337,0:00:03.104
+M119,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:45:03.816,0:45:07.644,0:00:03.828
+M120,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:45:10.414,0:45:11.798,0:00:01.384
+M121,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:45:13.115,0:45:18.747,0:00:05.632
+M122,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:45:20.716,0:45:23.373,0:00:02.657
+M123,Airplane,This is a sound of Airplane.,This is a sound of airplane.,0:45:31.6,0:46:08.853,0:00:37.253
+M124,Leaves,This is a sound of Leaves.,This is a sound of leaves.,0:46:00.166,0:46:04.529,0:00:04.363
+M125,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:46:10.006,0:46:14.679,0:00:04.673
+M126,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:46:18.758,0:46:19.443,0:00:00.685
+M127,Vehicles Leaves,This is a sound of Vehicles Leaves.,This is a sound of vehicles leaves.,0:46:55.266,0:47:20.238,0:00:24.972
+M128,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:47:37.718,0:47:38.551,0:00:00.833
+M129,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:48:00.066,0:48:02.007,0:00:01.941
+M130,Beep,This is a sound of Beep.,This is a sound of beep.,0:48:04.125,0:48:05.022,0:00:00.897
+M131,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,0:48:34.502,0:48:35.277,0:00:00.775
+M132,Beep distant,This is a sound of Beep distant.,This is a sound of beep distant.,0:48:51.433,0:48:52.999,0:00:01.566
+M133,Squawk,This is a sound of Squawk.,This is a sound of squawk.,0:48:54.174,0:48:56.077,0:00:01.903
+M134,Beep,This is a sound of Beep.,This is a sound of beep.,0:48:57.848,0:49:01.444,0:00:03.596
+M135,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:49:01.224,0:49:02.015,0:00:00.791
+M136,Beep distant,This is a sound of Beep distant.,This is a sound of beep distant.,0:49:07.831,0:49:08.54,0:00:00.709
+M137,Airplane,This is a sound of Airplane.,This is a sound of airplane.,0:49:44.533,0:50:40.916,0:00:56.383
+M138,Background birds,This is a sound of Background birds.,This is a sound of background birds.,0:50:16.366,0:50:25.603,0:00:09.237
+M139,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:50:34.533,0:50:35.373,0:00:00.84
+M140,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:51:47.499,0:51:48.722,0:00:01.223
+M141,Vehicles,This is a sound of Vehicles.,This is a sound of vehicles.,0:52:29.033,0:53:05.335,0:00:36.302
+M142,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:52:55.974,0:52:59.604,0:00:03.63
+M143,Bird,This is a sound of Bird.,This is a sound of bird.,0:53:07.985,0:53:09.54,0:00:01.555
+M144,Bird,This is a sound of Bird.,This is a sound of bird.,0:53:11.322,0:53:11.919,0:00:00.597
+M145,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:53:34.397,0:53:35.077,0:00:00.68
+M146,Bird,This is a sound of Bird.,This is a sound of bird.,0:53:49.589,0:53:53.563,0:00:03.974
+M147,Airplane,This is a sound of Airplane.,This is a sound of airplane.,0:55:02.866,0:55:47.743,0:00:44.877
+M148,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:55:45.292,0:55:47.051,0:00:01.759
+M149,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,0:56:48.985,0:56:50.511,0:00:01.526
+M150,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:57:19.619,0:57:21.751,0:00:02.132
+M151,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:57:24.368,0:57:28.603,0:00:04.235
+M152,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:57:33.226,0:57:36.014,0:00:02.788
+M153,Beep,This is a sound of Beep.,This is a sound of beep.,0:57:40.209,0:57:41.042,0:00:00.833
+M154,Birds,This is a sound of Birds.,This is a sound of birds.,0:57:42.299,0:57:44.26,0:00:01.961
+M155,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,0:57:55.368,0:57:57.46,0:00:02.092
+M156,Beep,This is a sound of Beep.,This is a sound of beep.,0:58:04.737,0:58:08.881,0:00:04.144
+M157,Bird,This is a sound of Bird.,This is a sound of bird.,0:58:18.228,0:58:19.081,0:00:00.853
+M158,Background birds,This is a sound of Background birds.,This is a sound of background birds.,0:58:24.24,0:58:27.123,0:00:02.883
+M159,Microphone pop,This is a sound of Microphone pop.,This is a sound of microphone pop.,0:59:05.211,0:59:05.738,0:00:00.527
+M160,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:01:34.226,1:01:36.631,0:00:02.405
+M161,Background Squeak,This is a sound of Background Squeak.,This is a sound of background squeak.,1:01:54.835,1:02:00.953,0:00:06.118
+M162,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:02:18.492,1:02:22.005,0:00:03.513
+M163,Bachground bird,This is a sound of Bachground bird.,This is a sound of bachground bird.,1:02:25.506,1:02:25.988,0:00:00.482
+M164,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:02:34.365,1:02:37.281,0:00:02.916
+M165,Bird,This is a sound of Bird.,This is a sound of bird.,1:02:37.905,1:02:39.221,0:00:01.316
+M166,Leaves,This is a sound of Leaves.,This is a sound of leaves.,1:03:01.135,1:03:18.04,0:00:16.905
+M167,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:03:14.889,1:03:17.414,0:00:02.525
+M168,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:04:10.236,1:04:15.221,0:00:04.985
+M169,Beeps distant,This is a sound of Beeps distant.,This is a sound of beeps distant.,1:04:40.746,1:04:42.92,0:00:02.174
+M170,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:04:54.936,1:04:56.152,0:00:01.216
+M171,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:04:58.712,1:04:59.514,0:00:00.802
+M172,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:05:02.309,1:05:16.512,0:00:14.203
+M173,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:05:20.586,1:05:35.323,0:00:14.737
+M174,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:05:51.641,1:05:54.018,0:00:02.377
+M175,Bird,This is a sound of Bird.,This is a sound of bird.,1:05:55.748,1:05:56.75,0:00:01.002
+M176,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:06:05.884,1:06:09.708,0:00:03.824
+M177,Birds,This is a sound of Birds.,This is a sound of birds.,1:06:26.367,1:06:29.7,0:00:03.333
+M178,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:06:31.335,1:06:31.76,0:00:00.425
+M179,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:06:33.089,1:06:33.747,0:00:00.658
+M180,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:06:35.922,1:06:37.888,0:00:01.966
+M181,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:06:39.395,1:06:40.037,0:00:00.642
+M182,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:06:50.677,1:06:52.093,0:00:01.416
+M183,Loud sound,This is a sound of Loud sound.,This is a sound of loud sound.,1:07:48.598,1:07:50.47,0:00:01.872
+M184,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:08:36.837,1:08:39.069,0:00:02.232
+M185,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:08:58.605,1:09:01.018,0:00:02.413
+M186,Bird,This is a sound of Bird.,This is a sound of bird.,1:09:04.779,1:09:07.442,0:00:02.663
+M187,Engine,This is a sound of Engine.,This is a sound of engine.,1:09:10.833,1:09:20.783,0:00:09.95
+M188,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:09:20.185,1:09:23.104,0:00:02.919
+M189,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:09:25.483,1:09:25.907,0:00:00.424
+M190,Bird distant,This is a sound of Bird distant.,This is a sound of bird distant.,1:09:29.699,1:09:32.069,0:00:02.37
+M191,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,1:10:21.406,1:10:26.598,0:00:05.192
+M192,Birds,This is a sound of Birds.,This is a sound of birds.,1:10:50.058,1:10:53.747,0:00:03.689
+M193,Subtle birds,This is a sound of Subtle birds.,This is a sound of subtle birds.,1:10:58.349,1:11:08.867,0:00:10.518
+M194,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:11:21.966,1:11:32.785,0:00:10.819
+M195,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:11:36.214,1:11:36.849,0:00:00.635
+M196,Bird,This is a sound of Bird.,This is a sound of bird.,1:11:47.5,1:11:48.818,0:00:01.318
+M197,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:11:49.331,1:11:50.47,0:00:01.139
+M198,Bird,This is a sound of Bird.,This is a sound of bird.,1:11:53.122,1:11:55.685,0:00:02.563
+M199,Squawk,This is a sound of Squawk.,This is a sound of squawk.,1:11:56.309,1:11:56.91,0:00:00.601
+M200,Squawk,This is a sound of Squawk.,This is a sound of squawk.,1:12:01.702,1:12:04.655,0:00:02.953
+M201,Bird,This is a sound of Bird.,This is a sound of bird.,1:12:05.963,1:12:06.674,0:00:00.711
+M202,Squawk,This is a sound of Squawk.,This is a sound of squawk.,1:12:14.891,1:12:15.966,0:00:01.075
+M203,Rumbling,This is a sound of Rumbling.,This is a sound of rumbling.,1:12:38.686,1:12:41.54,0:00:02.854
+M204,Leaves,This is a sound of Leaves.,This is a sound of leaves.,1:12:46.266,1:12:51.674,0:00:05.408
+M205,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:12:51.798,1:12:53.113,0:00:01.315
+M206,Tone,This is a sound of Tone.,This is a sound of tone.,1:12:52.71,1:12:56.371,0:00:03.661
+M207,Tone,This is a sound of Tone.,This is a sound of tone.,1:13:02.431,1:13:05.323,0:00:02.892
+M208,Squawk,This is a sound of Squawk.,This is a sound of squawk.,1:13:09.304,1:13:12.836,0:00:03.532
+M209,Tone airplane,This is a sound of Tone airplane.,This is a sound of tone airplane.,1:13:16.433,1:15:30.455,0:02:14.022
+M210,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:13:19.381,1:13:21.83,0:00:02.449
+M211,Birds flock,This is a sound of Birds flock.,This is a sound of birds flock.,1:13:47.933,1:14:16.858,0:00:28.925
+M212,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:14:05.888,1:14:07.6,0:00:01.712
+M213,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:14:52.765,1:14:55.088,0:00:02.323
+M214,Background birds,This is a sound of Background birds.,This is a sound of background birds.,1:14:55.156,1:15:40.211,0:00:45.055
+M215,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:15:41.141,1:15:48.728,0:00:07.587
+M216,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:15:52.208,1:16:00.015,0:00:07.807
+M217,Beep distant,This is a sound of Beep distant.,This is a sound of beep distant.,1:16:04.005,1:16:04.439,0:00:00.434
+M218,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:16:05.225,1:16:08.864,0:00:03.639
+M219,Squeak distant,This is a sound of Squeak distant.,This is a sound of squeak distant.,1:16:18.633,1:16:26.844,0:00:08.211
+M220,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:17:27.756,1:17:29.124,0:00:01.368
+M221,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:17:34.109,1:17:39.872,0:00:05.763
+M222,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:17:43.059,1:17:50.046,0:00:06.987
+M223,Birds,This is a sound of Birds.,This is a sound of birds.,1:17:52.848,1:17:55.981,0:00:03.133
+M224,Vehicle,This is a sound of Vehicle.,This is a sound of vehicle.,1:17:56.291,1:18:35.829,0:00:39.538
+M225,Squawk,This is a sound of Squawk.,This is a sound of squawk.,1:18:20.018,1:18:22.955,0:00:02.937
+M226,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:18:25.442,1:18:31.846,0:00:06.404
+M227,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:18:37.589,1:18:40.023,0:00:02.434
+M228,Squawk close,This is a sound of Squawk close.,This is a sound of squawk close.,1:18:41.659,1:18:42.685,0:00:01.026
+M229,Birds,This is a sound of Birds.,This is a sound of birds.,1:18:42.786,1:18:46.215,0:00:03.429
+M230,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:19:04.951,1:19:13.578,0:00:08.627
+M231,Squeak,This is a sound of Squeak.,This is a sound of squeak.,1:19:20.14,1:19:20.484,0:00:00.344
+M232,Birds,This is a sound of Birds.,This is a sound of birds.,1:19:25.099,1:19:29.614,0:00:04.515
+M233,Birds,This is a sound of Birds.,This is a sound of birds.,1:19:40.977,1:20:10.013,0:00:29.036
+M234,Birds flock,This is a sound of Birds flock.,This is a sound of birds flock.,1:20:17.425,1:23:30.092,0:03:12.667
+M235,Water splash,This is a sound of Water splash.,This is a sound of water splashing.,1:23:26.466,1:23:29.121,0:00:02.655
+M236,Birds squeaking distant,This is a sound of Birds squeaking distant.,This is a sound of birds squeaking distant.,1:23:30.446,1:24:00.529,0:00:30.083
+M237,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:24:00.898,1:24:02.766,0:00:01.868
+M238,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:24:15.695,1:24:19.608,0:00:03.913
+M239,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:24:38.533,1:25:09.038,0:00:30.505
+M240,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:25:14.988,1:25:33.821,0:00:18.833
+M241,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:25:40.215,1:25:52.563,0:00:12.348
+M242,Leaves and birds,This is a sound of Leaves and birds.,This is a sound of leaves and birds.,1:26:06.545,1:26:17.66,0:00:11.115
+M243,Water splash,This is a sound of Water splash.,This is a sound of water splashing.,1:26:46.577,1:26:48.499,0:00:01.922
+M244,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:26:47.337,1:27:14.198,0:00:26.861
+M245,Water splash close,This is a sound of Water splash close.,This is a sound of water splash close.,1:26:53.148,1:26:55.14,0:00:01.992
+M246,Rumbling,This is a sound of Rumbling.,This is a sound of rumbling.,1:27:15.863,1:27:18.835,0:00:02.972
+M247,Water splash close,This is a sound of Water splash close.,This is a sound of water splash close.,1:27:33.829,1:27:36.268,0:00:02.439
+M248,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:27:36.837,1:27:47.398,0:00:10.561
+M249,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:27:53.864,1:27:58.187,0:00:04.323
+M250,Water splash distant,This is a sound of Water splash distant.,This is a sound of water splash distant.,1:28:00.387,1:28:04.483,0:00:04.096
+M251,Water splash distant,This is a sound of Water splash distant.,This is a sound of water splash distant.,1:28:14.058,1:28:16.049,0:00:01.991
+M252,Squawking distant,This is a sound of Squawking distant.,This is a sound of squawking distant.,1:28:21.29,1:28:27.123,0:00:05.833
+M253,Squawking distant,This is a sound of Squawking distant.,This is a sound of squawking distant.,1:28:30.066,1:28:35.769,0:00:05.703
+M254,Birds distant leaves,This is a sound of Birds distant leaves.,This is a sound of birds distant leaves.,1:28:40.889,1:28:55.509,0:00:14.62
+M255,Water splash distant,This is a sound of Water splash distant.,This is a sound of water splash distant.,1:28:49.05,1:28:52.645,0:00:03.595
+M256,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:29:20.585,1:29:24.378,0:00:03.793
+M257,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:29:30.636,1:29:31.856,0:00:01.22
+M258,Vehicle movement,This is a sound of Vehicle movement.,This is a sound of vehicle movement.,1:29:45.57,1:30:00.555,0:00:14.985
+M259,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:30:33.706,1:30:36.686,0:00:02.98
+M260,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:30:44.012,1:30:46.205,0:00:02.193
+M261,Vehicle,This is a sound of Vehicle.,This is a sound of vehicle.,1:30:49.409,1:30:52.414,0:00:03.005
+M262,Car movement,This is a sound of Car movement.,This is a sound of car movement.,1:31:08.447,1:31:33.925,0:00:25.478
+M263,Vehicle distant,This is a sound of Vehicle distant.,This is a sound of vehicle distant.,1:31:41.541,1:31:55.406,0:00:13.865
+M264,Leaves and grass,This is a sound of Leaves and grass.,This is a sound of leaves and grass.,1:32:45.154,1:33:06.717,0:00:21.563
+M265,Rustling,This is a sound of Rustling.,This is a sound of rustling.,1:33:08.91,1:33:12.552,0:00:03.642
+M266,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:33:17.56,1:33:28.983,0:00:11.423
+M267,Leaves gras wind,This is a sound of Leaves gras wind.,This is a sound of leaves gras wind.,1:33:30.349,1:33:42.351,0:00:12.002
+M268,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:33:53.443,1:34:18.731,0:00:25.288
+M269,Vehicle distant,This is a sound of Vehicle distant.,This is a sound of vehicle distant.,1:34:18.98,1:34:27.133,0:00:08.153
+M270,Airplane passing,This is a sound of Airplane passing.,This is a sound of airplane passing.,1:34:33.382,1:36:01.155,0:01:27.773
+M271,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:34:49.666,1:35:07.19,0:00:17.524
+M272,Wings water splash close,This is a sound of Wings water splash close.,This is a sound of wings water splash close.,1:35:15.915,1:35:19.705,0:00:03.79
+M273,Leaves grass,This is a sound of Leaves grass.,This is a sound of leaves grass.,1:35:29.122,1:35:42.233,0:00:13.111
+M274,Leaves wind,This is a sound of Leaves wind.,This is a sound of leaves wind.,1:36:21.169,1:36:41.36,0:00:20.191
+M275,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:36:57.337,1:37:12.244,0:00:14.907
+M276,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:37:17.625,1:37:20.145,0:00:02.52
+M277,Vehicle passing,This is a sound of Vehicle passing.,This is a sound of vehicle passing.,1:37:23.476,1:37:35.69,0:00:12.214
+M278,Microphone pop,This is a sound of Microphone pop.,This is a sound of microphone pop.,1:37:36.202,1:37:36.629,0:00:00.427
+M279,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:37:52.387,1:37:53.754,0:00:01.367
+M280,Microphone pop,This is a sound of Microphone pop.,This is a sound of microphone pop.,1:37:54.394,1:37:55.163,0:00:00.769
+M281,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:38:25.031,1:38:28.388,0:00:03.357
+M282,Leaves,This is a sound of Leaves.,This is a sound of leaves.,1:38:34.11,1:38:37.655,0:00:03.545
+M283,Wind whistle,This is a sound of Wind whistle.,This is a sound of wind whistle.,1:38:43.266,1:38:46.441,0:00:03.175
+M284,Leaves wind rumbling,This is a sound of Leaves wind rumbling.,This is a sound of leaves wind rumbling.,1:39:00.203,1:39:20.531,0:00:20.328
+M285,Water splash,This is a sound of Water splash.,This is a sound of water splashing.,1:39:36.759,1:39:37.741,0:00:00.982
+M286,Squawk close,This is a sound of Squawk close.,This is a sound of squawk close.,1:39:37.954,1:39:46.111,0:00:08.157
+M287,Animal,This is a sound of Animal.,This is a sound of animal.,1:40:15.279,1:40:17.6,0:00:02.321
+M288,Squawking distant,This is a sound of Squawking distant.,This is a sound of squawking distant.,1:40:22.838,1:40:26.98,0:00:04.142
+M289,Wind Leaves,This is a sound of Wind Leaves.,This is a sound of wind leaves.,1:40:29.286,1:40:38.937,0:00:09.651
+M290,Leaves wind,This is a sound of Leaves wind.,This is a sound of leaves wind.,1:40:55.849,1:41:01.785,0:00:05.936
+M291,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:41:20.148,1:41:22.112,0:00:01.964
+M292,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:41:39.681,1:41:40.775,0:00:01.094
+M293,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,1:42:09.729,1:42:20.832,0:00:11.103
+M294,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,1:42:37.103,1:42:56.832,0:00:19.729
+M295,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:43:12.505,1:43:14.043,0:00:01.538
+M296,Squawk distant,This is a sound of Squawk distant.,This is a sound of squawk distant.,1:43:18.586,1:43:20.235,0:00:01.649
+M297,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,1:43:47.666,1:44:05.545,0:00:17.879
+M298,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,1:44:12.694,1:44:25.787,0:00:13.093
+M299,Leaves wind,This is a sound of Leaves wind.,This is a sound of leaves wind.,1:45:17.162,1:45:28.649,0:00:11.487
+M300,Leaves wind,This is a sound of Leaves wind.,This is a sound of leaves wind.,1:45:37.489,1:45:42.614,0:00:05.125
+M301,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,1:45:49.233,1:46:07.81,0:00:18.577
+M302,Squawking distant,This is a sound of Squawking distant.,This is a sound of squawking distant.,1:46:40.273,1:46:42.255,0:00:01.982
+M303,Birds distant,This is a sound of Birds distant.,This is a sound of birds distant.,1:46:54.812,1:47:13.976,0:00:19.164
+M304,Leaves wind,This is a sound of Leaves wind.,This is a sound of leaves wind.,1:48:20.6,1:48:27.369,0:00:06.769
+M305,Leaves wind rumble,This is a sound of Leaves wind rumble.,This is a sound of leaves wind rumble.,1:48:31.567,1:48:40.547,0:00:08.98
+M306,Microphone Pop,This is a sound of Microphone Pop.,This is a sound of microphone pop.,1:48:48.244,1:48:48.788,0:00:00.544
+M307,Rustle,This is a sound of Rustle.,This is a sound of rustle.,1:49:07.102,1:49:11.386,0:00:04.284

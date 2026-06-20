@@ -3,7 +3,10 @@ device: 'cuda'
 num_workers: 0
 
 lr: 0.0001
-lr_drop: 40 # 400
+lr_scheduler: cosine
+min_lr: 0.000001
+lr_drop: 40 # Used only when lr_scheduler is step.
+lr_gamma: 0.1 # Used only when lr_scheduler is step.
 wd: 0.0001
 n_epoch: 80 # 200
 max_es_cnt: 200
