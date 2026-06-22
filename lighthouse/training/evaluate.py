@@ -483,6 +483,10 @@ def start_inference(opt , domain=None):
         max_windows=opt.max_windows,
         span_loss_type=opt.span_loss_type,
         load_labels=load_labels,
+        multi_window_saliency=bool(getattr(opt, "multi_window_saliency", False)),
+        random_one_augmentation_per_group=bool(
+            getattr(opt, "random_one_augmentation_per_group", False)
+        ),
     )
 
     eval_dataset = (
@@ -538,6 +542,12 @@ def check_valid_combination(dataset, feature, domain):
         "castella": ["clap"],
         "vogelinsel": ["clap"],
         "vogelinsel_llmexp": ["clap"],
+        "vogelinsel_corrected": ["clap"],
+        "vogelinsel_corrected_plain": ["clap"],
+        "vogelinsel_corrected_plain_mwsal": ["clap"],
+        "vogelinsel_corrected_plain_querymix": ["clap"],
+        "vogelinsel_corrected_plain_randomaug": ["clap"],
+        "vogelinsel_corrected_plain_llmonly": ["clap"],
     }
 
     domain_map = {
@@ -597,6 +607,12 @@ if __name__ == "__main__":
             "castella",
             "vogelinsel",
             "vogelinsel_llmexp",
+            "vogelinsel_corrected",
+            "vogelinsel_corrected_plain",
+            "vogelinsel_corrected_plain_mwsal",
+            "vogelinsel_corrected_plain_querymix",
+            "vogelinsel_corrected_plain_randomaug",
+            "vogelinsel_corrected_plain_llmonly",
         ],
         help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella, vogelinsel, vogelinsel_llmexp]",
     )

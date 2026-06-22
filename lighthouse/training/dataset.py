@@ -111,6 +111,8 @@ class StartEndDataset(Dataset):
         load_labels=True,
         audio_on_the_fly=None,
         is_training=False,
+        multi_window_saliency=False,
+        random_one_augmentation_per_group=False,
     ):
         self.dset_name = dset_name
         self.domain = domain
@@ -146,6 +148,10 @@ class StartEndDataset(Dataset):
         self.load_labels = load_labels
         self.audio_on_the_fly_cfg = audio_on_the_fly
         self.is_training = is_training
+        self.multi_window_saliency = bool(multi_window_saliency)
+        self.random_one_augmentation_per_group = bool(
+            random_one_augmentation_per_group and is_training
+        )
         self.use_audio_on_the_fly = bool(cfg_get(audio_on_the_fly, "enabled", False))
         self.audio_on_the_fly_probability = float(
             cfg_get(audio_on_the_fly, "probability", 1.0)
@@ -172,6 +178,18 @@ class StartEndDataset(Dataset):
 
         # data
         self.data = self.load_data()
+        self._augmentation_groups = None
+        if self.random_one_augmentation_per_group:
+            groups = {}
+            for record in self.data:
+                group_id = record.get("meta", {}).get("augmentation_group_id")
+                if not group_id:
+                    raise ValueError(
+                        "random_one_augmentation_per_group requires "
+                        "meta.augmentation_group_id on every training record."
+                    )
+                groups.setdefault(str(group_id), []).append(record)
+            self._augmentation_groups = [groups[key] for key in sorted(groups)]
 
         if self.dset_name == "tvsum" or self.dset_name == "youtube_highlight":
             new_data = []
@@ -195,10 +213,19 @@ class StartEndDataset(Dataset):
         return datalist
 
     def __len__(self):
-        return len(self.data) * self.audio_on_the_fly_repeat_factor
+        base_length = (
+            len(self._augmentation_groups)
+            if self._augmentation_groups is not None
+            else len(self.data)
+        )
+        return base_length * self.audio_on_the_fly_repeat_factor
 
     def __getitem__(self, index):
-        meta = self.data[index % len(self.data)]
+        if self._augmentation_groups is not None:
+            group = self._augmentation_groups[index % len(self._augmentation_groups)]
+            meta = random.choice(group)
+        else:
+            meta = self.data[index % len(self.data)]
 
         model_inputs = dict()
 
@@ -308,13 +335,22 @@ class StartEndDataset(Dataset):
                     "castella",
                     "vogelinsel",
                 ]:
-                    (
-                        model_inputs["saliency_pos_labels"],
-                        model_inputs["saliency_neg_labels"],
-                        model_inputs["saliency_all_labels"],
-                    ) = self.get_saliency_labels_sub_as_query(
-                        meta["relevant_windows"][0], ctx_l
-                    )
+                    if self.multi_window_saliency and len(meta["relevant_windows"]) > 1:
+                        (
+                            model_inputs["saliency_pos_labels"],
+                            model_inputs["saliency_neg_labels"],
+                            model_inputs["saliency_all_labels"],
+                        ) = self.get_saliency_labels_multi_window(
+                            meta["relevant_windows"], ctx_l
+                        )
+                    else:
+                        (
+                            model_inputs["saliency_pos_labels"],
+                            model_inputs["saliency_neg_labels"],
+                            model_inputs["saliency_all_labels"],
+                        ) = self.get_saliency_labels_sub_as_query(
+                            meta["relevant_windows"][0], ctx_l
+                        )
                 else:
                     raise NotImplementedError
 
@@ -394,6 +430,48 @@ class StartEndDataset(Dataset):
         score_array = np.zeros(ctx_l)
         score_array[gt_st : gt_ed + 1] = 1
 
+        return pos_clip_indices, neg_clip_indices, score_array
+
+    def get_saliency_labels_multi_window(self, gt_windows, ctx_l, max_n=2):
+        """Build saliency labels from the union of all relevant windows.
+
+        Positive pairs are drawn across distinct events when possible. Negative
+        pairs are sampled only outside the union, so a later true event can
+        never be used as a saliency negative.
+        """
+        positive_groups = []
+        for window in gt_windows:
+            gt_st = max(0, min(int(window[0] / self.clip_len), ctx_l - 1))
+            gt_ed = max(0, min(int(window[1] / self.clip_len), ctx_l) - 1)
+            if gt_st > gt_ed:
+                gt_ed = gt_st
+            positive_groups.append(list(range(gt_st, gt_ed + 1)))
+
+        positive_union = sorted(
+            {clip_index for group in positive_groups for clip_index in group}
+        )
+        if not positive_union:
+            raise ValueError("Multi-window saliency requires at least one positive clip.")
+
+        if len(positive_groups) >= max_n:
+            sampled_groups = random.sample(positive_groups, k=max_n)
+            pos_clip_indices = [random.choice(group) for group in sampled_groups]
+        else:
+            pos_clip_indices = [random.choice(group) for group in positive_groups]
+            while len(pos_clip_indices) < max_n:
+                pos_clip_indices.append(random.choice(positive_union))
+
+        positive_set = set(positive_union)
+        neg_pool = [index for index in range(ctx_l) if index not in positive_set]
+        if len(neg_pool) >= max_n:
+            neg_clip_indices = random.sample(neg_pool, k=max_n)
+        elif neg_pool:
+            neg_clip_indices = [random.choice(neg_pool) for _ in range(max_n)]
+        else:
+            neg_clip_indices = list(pos_clip_indices)
+
+        score_array = np.zeros(ctx_l)
+        score_array[positive_union] = 1
         return pos_clip_indices, neg_clip_indices, score_array
 
     def get_saliency_labels(

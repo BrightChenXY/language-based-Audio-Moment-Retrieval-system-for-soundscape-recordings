@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "plain_baseline_version": "v1",
+    "source_variant": "vogelinsel-corrected-v1-llmexp",
+    "output_variant": "vogelinsel-corrected-v1-plain",
+    "audio_feature_variant": "vogelinsel-aug-normLglb",
+    "text_feature_variant": "vogelinsel-corrected-v1-plain",
+    "split_stats": {
+      "train": {
+        "source_samples": 15656,
+        "output_samples": 3914,
+        "removed_augmented_samples": 11742,
+        "changed_active_queries": 3914,
+        "multi_window_samples": 463
+      },
+      "val": {
+        "source_samples": 1253,
+        "output_samples": 1253,
+        "removed_augmented_samples": 0,
+        "changed_active_queries": 0,
+        "multi_window_samples": 188
+      },
+      "test": {
+        "source_samples": 0,
+        "output_samples": 0,
+        "removed_augmented_samples": 0,
+        "changed_active_queries": 0,
+        "multi_window_samples": 0
+      }
+    },
+    "output_samples": 5167,
+    "recordings_by_split": {
+      "train": 21,
+      "val": 3,
+      "test": 0
+    },
+    "max_relevant_windows": 5,
+    "required_audio_features": 5167,
+    "missing_audio_features": 0,
+    "required_text_features": 5167,
+    "missing_text_features": 0,
+    "missing_text_feature_examples": []
+  },
+  "policies": {
+    "split": "preserve_corrected_recording_level_split",
+    "audio": "original_audio_only_all_splits",
+    "train_query": "original_clap_prompt_from_meta_original_query",
+    "eval_query": "preserve_corrected_original_name_query",
+    "ground_truth": "preserve_corrected_multi_window_ground_truth",
+    "snapshot": "never_overwrite_existing_output_variant"
+  },
+  "source_release_sha256": {
+    "train": "0254e7a0a03b29795ca59d58ea2579b3c25b024aa2bd89c31407321fb52d8431",
+    "val": "711ca9b6c25d893757a3a28747c2706ab2f55aa020df83de39c626ba2f4b6c67",
+    "test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "output_release_sha256": {
+    "train": "d54f06666fdf57713bb639a1f2f9fc03e1c52138c31a1bc3916313ba8ee604c6",
+    "val": "68bb4b6d55c4a1bf09b0c879f463bb04ce7fcf0fd4c39bb4542e74a23de7f840",
+    "test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "text_extraction": {
+    "computed": 5167,
+    "skipped": 0,
+    "failed": 0
+  }
+}

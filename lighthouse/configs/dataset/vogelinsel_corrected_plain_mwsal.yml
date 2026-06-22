@@ -1,0 +1,32 @@
+# E1: multi-window saliency supervision on the frozen plain baseline.
+# The data, CLAP features, model initialization, and optimization settings are
+# identical to vogelinsel_corrected_plain; only multi_window_saliency differs.
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/variants/vogelinsel-corrected-v1-plain/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-corrected-v1-plain/vogelinsel_val_release.jsonl
+
+feature_root: features/vogelinsel/variants/vogelinsel-corrected-v1-plain/
+audio_feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
+text_feature_root: features/vogelinsel/variants/vogelinsel-corrected-v1-plain/
+
+max_a_l: 300
+max_v_l: 300
+max_windows: 5
+
+# E1's only supervision change. Defaults to false for every existing config.
+multi_window_saliency: true
+
+lr: 0.00001
+min_lr: 0.000001
+lr_scheduler: cosine
+n_epoch: 50
+bsz: 16
+eval_bsz: 64
+eval_epoch_interval: 1
+early_stopping_patience: 20
+early_stopping_min_delta: 0.0
+full_model_finetune: true
+
+audio_on_the_fly:
+  enabled: false

@@ -1,0 +1,33 @@
+# LLM-only ablation paired with vogelinsel_corrected_plain.
+# The sole active training-data change is OriginalPrompt -> LLMExpandedName.
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/variants/vogelinsel-corrected-v1-llmonly/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-corrected-v1-llmonly/vogelinsel_val_release.jsonl
+
+# Audio identity comes from the plain baseline. Existing LLM text features are
+# read-only compatible because qid and active query match the LLM source.
+feature_root: features/vogelinsel/variants/vogelinsel-aug-llmexp/
+audio_feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
+text_feature_root: features/vogelinsel/variants/vogelinsel-aug-llmexp/
+
+max_a_l: 300
+max_v_l: 300
+max_windows: 5
+
+multi_window_saliency: false
+random_one_augmentation_per_group: false
+
+lr: 0.00001
+min_lr: 0.000001
+lr_scheduler: cosine
+n_epoch: 50
+bsz: 16
+eval_bsz: 64
+eval_epoch_interval: 1
+early_stopping_patience: null # 20(default)
+early_stopping_min_delta: 0.0
+full_model_finetune: true
+
+audio_on_the_fly:
+  enabled: false

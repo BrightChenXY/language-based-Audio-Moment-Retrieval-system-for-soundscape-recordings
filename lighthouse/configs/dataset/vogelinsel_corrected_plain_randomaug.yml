@@ -1,0 +1,32 @@
+# E3: sample one offline audio variant per base event per training epoch.
+# Relative to vogelinsel_corrected_plain, queries/validation/training settings
+# are unchanged; only the train audio sampling policy differs.
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/variants/vogelinsel-corrected-v1-randomaug/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-corrected-v1-randomaug/vogelinsel_val_release.jsonl
+
+feature_root: features/vogelinsel/variants/vogelinsel-corrected-v1-randomaug/
+audio_feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
+text_feature_root: features/vogelinsel/variants/vogelinsel-corrected-v1-randomaug/
+
+max_a_l: 300
+max_v_l: 300
+max_windows: 5
+
+multi_window_saliency: false
+random_one_augmentation_per_group: true
+
+lr: 0.00001
+min_lr: 0.000001
+lr_scheduler: cosine
+n_epoch: 50
+bsz: 16
+eval_bsz: 64
+eval_epoch_interval: 1
+early_stopping_patience: 20
+early_stopping_min_delta: 0.0
+full_model_finetune: true
+
+audio_on_the_fly:
+  enabled: false
