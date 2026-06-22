@@ -402,6 +402,11 @@ def setup_model(opt):
     logger.info("setup model/optimizer/scheduler")
     model, criterion = build_model(opt)
 
+    if bool(getattr(opt, "full_model_finetune", False)):
+        for parameter in model.parameters():
+            parameter.requires_grad_(True)
+        logger.info("Full-model fine-tuning enabled: all model parameters are trainable.")
+
     if opt.device == "cuda":
         logger.info("CUDA enabled.")
         model.to(opt.device)

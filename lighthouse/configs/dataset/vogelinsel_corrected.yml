@@ -1,0 +1,36 @@
+# Corrected Vogelinsel comparison preset.
+# - recording-level train/val isolation
+# - offline augmentation in train only
+# - original audio only in validation/test
+# - multi-window GT for same canonical-label events in a chunk
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/variants/vogelinsel-corrected-v1-llmexp/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-corrected-v1-llmexp/vogelinsel_val_release.jsonl
+
+# Reuse the existing feature identity. Correcting relevant_windows does not
+# require re-extracting CLAP features.
+feature_root: features/vogelinsel/variants/vogelinsel-aug-llmexp/
+audio_feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
+text_feature_root: features/vogelinsel/variants/vogelinsel-aug-llmexp/
+
+max_a_l: 300
+max_v_l: 300
+max_windows: 5
+
+# Clotho-initialized, fully-unfrozen Vogelinsel fine-tuning preset.
+lr: 0.00001
+min_lr: 0.000001
+lr_scheduler: cosine
+n_epoch: 50
+bsz: 16
+eval_bsz: 64
+eval_epoch_interval: 1
+early_stopping_patience: 20
+early_stopping_min_delta: 0.0
+full_model_finetune: true
+
+# Offline pitch/noise variants are already present in the corrected train
+# release. Do not apply a second on-the-fly augmentation pipeline.
+audio_on_the_fly:
+  enabled: false

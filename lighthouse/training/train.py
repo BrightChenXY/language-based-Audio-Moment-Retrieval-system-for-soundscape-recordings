@@ -180,7 +180,14 @@ def train(model, criterion, optimizer, lr_scheduler, train_dataset, val_dataset,
         logger.info("Using model EMA...")
         model_ema = ModelEMA(model, decay=opt.ema_decay)
 
-    prev_best_score = 0
+    prev_best_score = float("-inf")
+    early_stopping_patience = getattr(opt, "early_stopping_patience", None)
+    if early_stopping_patience is not None:
+        early_stopping_patience = int(early_stopping_patience)
+        if early_stopping_patience <= 0:
+            raise ValueError("early_stopping_patience must be a positive integer")
+    early_stopping_min_delta = float(getattr(opt, "early_stopping_min_delta", 0.0))
+    epochs_without_improvement = 0
     for epoch_i in trange(opt.n_epoch, desc="Epoch"):
         train_epoch(model, criterion, train_loader, optimizer, opt, epoch_i)
         if getattr(opt, "tensorboard_writer", None) is not None:
@@ -209,16 +216,36 @@ def train(model, criterion, optimizer, lr_scheduler, train_dataset, val_dataset,
             else:
                 stop_score = metrics["brief"]["MR-full-mAP"]
 
-            if stop_score > prev_best_score:
+            if stop_score > prev_best_score + early_stopping_min_delta:
                 prev_best_score = stop_score
+                epochs_without_improvement = 0
                 save_checkpoint(model, optimizer, lr_scheduler, epoch_i, opt)
                 logger.info("The checkpoint file has been updated.")
                 rename_latest_to_best(latest_file_paths)
+            else:
+                epochs_without_improvement += 1
 
             if getattr(opt, "tensorboard_writer", None) is not None:
                 opt.tensorboard_writer.add_scalar(
                     "val/best_stop_score", prev_best_score, epoch_i + 1
                 )
+                opt.tensorboard_writer.add_scalar(
+                    "val/epochs_without_improvement", epochs_without_improvement, epoch_i + 1
+                )
+
+            if (
+                early_stopping_patience is not None
+                and epochs_without_improvement >= early_stopping_patience
+            ):
+                logger.info(
+                    "Early stopping at epoch %d: MR validation score did not improve "
+                    "by more than %g for %d evaluations. Best score: %.4f",
+                    epoch_i + 1,
+                    early_stopping_min_delta,
+                    early_stopping_patience,
+                    prev_best_score,
+                )
+                break
 
 
 def main(opt, resume=None, domain=None):
@@ -289,6 +316,10 @@ def main(opt, resume=None, domain=None):
         resume_strict = bool(getattr(opt, "resume_strict", True))
         incompatible = model.load_state_dict(checkpoint["model"], strict=resume_strict)
         logger.info("Loaded model checkpoint: {}".format(resume))
+        logger.info(
+            "Checkpoint is used for model-weight initialization only; optimizer and "
+            "LR scheduler start with fresh state."
+        )
         if not resume_strict:
             logger.info(
                 "Checkpoint loaded with strict=False. Missing keys: {}. Unexpected keys: {}.".format(
@@ -320,6 +351,7 @@ def check_valid_combination(dataset, feature, domain):
         'castella': ['clap'],
         'vogelinsel': ['clap'],
         'vogelinsel_llmexp': ['clap'],
+        'vogelinsel_corrected': ['clap'],
     }
 
     domain_map = {
@@ -339,8 +371,8 @@ if __name__ == '__main__':
                         choices=['moment_detr', 'qd_detr', 'qd_detr_film', 'eatr', 'cg_detr', 'uvcom', 'tr_detr', 'taskweave_hd2mr', 'taskweave_mr2hd'],
                         help='model name. select from [moment_detr, qd_detr, qd_detr_film, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]')
     parser.add_argument('--dataset', '-d', type=str, required=True,
-                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel', 'vogelinsel_llmexp'],
-                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel, vogelinsel_llmexp]')
+                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel', 'vogelinsel_llmexp', 'vogelinsel_corrected'],
+                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel, vogelinsel_llmexp, vogelinsel_corrected]')
     parser.add_argument('--feature', '-f', type=str, required=True,
                         choices=['resnet_glove', 'clip', 'clip_slowfast', 'clip_slowfast_pann', 'i3d_clip', 'clap'],
                         help='feature name. select from [resnet_glove, clip, clip_slowfast, clip_slowfast_pann, i3d_clip, clap].'
