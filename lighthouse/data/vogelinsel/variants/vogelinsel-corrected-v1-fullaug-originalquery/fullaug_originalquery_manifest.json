@@ -1,0 +1,54 @@
+{
+  "summary": {
+    "fullaug_originalquery_version": "v1",
+    "corrected_source_variant": "vogelinsel-corrected-v1-llmexp",
+    "plain_source_variant": "vogelinsel-corrected-v1-plain",
+    "output_variant": "vogelinsel-corrected-v1-fullaug-originalquery",
+    "audio_feature_variant": "vogelinsel-aug-normLglb",
+    "text_feature_variant": "vogelinsel-corrected-v1-fullaug-originalquery",
+    "train_variant_counts": {
+      "original": 3914,
+      "pitch_down": 3914,
+      "pitch_up": 3914,
+      "snr15": 3914
+    },
+    "train_multi_window_samples": 1838,
+    "val_multi_window_samples": 188,
+    "train_samples": 15656,
+    "train_effective_samples_per_epoch": 15656,
+    "augmentation_groups": 3914,
+    "variants_per_group": 4,
+    "val_samples": 1253,
+    "test_samples": 0,
+    "required_audio_features": 16909,
+    "missing_audio_features": 0,
+    "required_text_features": 16909,
+    "missing_text_features": 0,
+    "missing_text_feature_examples": []
+  },
+  "policies": {
+    "train_audio": "use_all_four_offline_audio_variants_each_epoch",
+    "train_query": "original_clap_prompt_all_variants",
+    "eval": "preserve_plain_baseline_active_fields",
+    "multi_window_saliency": "disabled_baseline_behavior",
+    "snapshot": "immutable_output_variant"
+  },
+  "source_release_sha256": {
+    "corrected_train": "0254e7a0a03b29795ca59d58ea2579b3c25b024aa2bd89c31407321fb52d8431",
+    "plain": {
+      "train": "d54f06666fdf57713bb639a1f2f9fc03e1c52138c31a1bc3916313ba8ee604c6",
+      "val": "68bb4b6d55c4a1bf09b0c879f463bb04ce7fcf0fd4c39bb4542e74a23de7f840",
+      "test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "output_release_sha256": {
+    "train": "28e618bc5e3d327eb680ee437c78f4e419f487eca9cf7bcf373ab9399649c4db",
+    "val": "334cc7c162dfff5f8b8d55a8c408d562c132cc0853f9e20bdb49851ff4644d69",
+    "test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "text_feature_materialization": {
+    "copied": 16909,
+    "skipped": 0,
+    "failed": 0
+  }
+}

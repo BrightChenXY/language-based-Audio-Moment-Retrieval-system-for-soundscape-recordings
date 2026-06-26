@@ -361,6 +361,7 @@ def check_valid_combination(dataset, feature, domain):
         'vogelinsel_corrected_plain_querymix': ['clap'],
         'vogelinsel_corrected_plain_randomaug': ['clap'],
         'vogelinsel_corrected_plain_llmonly': ['clap'],
+        'vogelinsel_corrected_fullaug_originalquery': ['clap'],
     }
 
     domain_map = {
@@ -380,8 +381,8 @@ if __name__ == '__main__':
                         choices=['moment_detr', 'qd_detr', 'qd_detr_film', 'eatr', 'cg_detr', 'uvcom', 'tr_detr', 'taskweave_hd2mr', 'taskweave_mr2hd'],
                         help='model name. select from [moment_detr, qd_detr, qd_detr_film, eatr, cg_detr, uvcom, tr_detr, taskweave_hd2mr, taskweave_mr2hd]')
     parser.add_argument('--dataset', '-d', type=str, required=True,
-                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel', 'vogelinsel_llmexp', 'vogelinsel_corrected', 'vogelinsel_corrected_plain', 'vogelinsel_corrected_plain_mwsal', 'vogelinsel_corrected_plain_querymix', 'vogelinsel_corrected_plain_randomaug', 'vogelinsel_corrected_plain_llmonly'],
-                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel, vogelinsel_llmexp, vogelinsel_corrected, vogelinsel_corrected_plain, vogelinsel_corrected_plain_mwsal, vogelinsel_corrected_plain_querymix, vogelinsel_corrected_plain_randomaug, vogelinsel_corrected_plain_llmonly]')
+                        choices=['activitynet', 'charades', 'qvhighlight', 'qvhighlight_pretrain', 'tacos', 'tvsum', 'youtube_highlight', 'clotho-moment', 'castella', 'vogelinsel', 'vogelinsel_llmexp', 'vogelinsel_corrected', 'vogelinsel_corrected_plain', 'vogelinsel_corrected_plain_mwsal', 'vogelinsel_corrected_plain_querymix', 'vogelinsel_corrected_plain_randomaug', 'vogelinsel_corrected_plain_llmonly', 'vogelinsel_corrected_fullaug_originalquery'],
+                        help='dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, castella, vogelinsel, vogelinsel_llmexp, vogelinsel_corrected, vogelinsel_corrected_plain, vogelinsel_corrected_plain_mwsal, vogelinsel_corrected_plain_querymix, vogelinsel_corrected_plain_randomaug, vogelinsel_corrected_plain_llmonly, vogelinsel_corrected_fullaug_originalquery]')
     parser.add_argument('--feature', '-f', type=str, required=True,
                         choices=['resnet_glove', 'clip', 'clip_slowfast', 'clip_slowfast_pann', 'i3d_clip', 'clap'],
                         help='feature name. select from [resnet_glove, clip, clip_slowfast, clip_slowfast_pann, i3d_clip, clap].'
