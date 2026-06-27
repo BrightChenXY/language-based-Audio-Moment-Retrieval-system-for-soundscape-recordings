@@ -22,5 +22,7 @@ uv.lock
 *.flac
 *.wav
 Preprocess/local_dataset_pp_output/audio_chunks
+Preprocess/clap_caption_cache.jsonl
+Preprocess/.clap_caption_segments/
 
 

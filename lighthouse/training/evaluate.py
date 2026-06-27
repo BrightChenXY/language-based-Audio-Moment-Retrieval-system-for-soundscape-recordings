@@ -549,6 +549,7 @@ def check_valid_combination(dataset, feature, domain):
         "vogelinsel_corrected_plain_randomaug": ["clap"],
         "vogelinsel_corrected_plain_llmonly": ["clap"],
         "vogelinsel_corrected_fullaug_originalquery": ["clap"],
+        "vogelinsel_corrected_clapcap": ["clap"],
     }
 
     domain_map = {
@@ -615,8 +616,9 @@ if __name__ == "__main__":
             "vogelinsel_corrected_plain_randomaug",
             "vogelinsel_corrected_plain_llmonly",
             "vogelinsel_corrected_fullaug_originalquery",
+            "vogelinsel_corrected_clapcap",
         ],
-        help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella, vogelinsel, vogelinsel_llmexp]",
+        help="dataset name. select from [activitynet, charades, qvhighlight, qvhighlight_pretrain, tacos, tvsum, youtube_highlight, clotho-moment, unav100-subset, tut2017, castella, vogelinsel, vogelinsel_llmexp, vogelinsel_corrected_clapcap]",
     )
     parser.add_argument(
         "--feature",

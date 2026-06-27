@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "corrected_dataset_version": "v1",
+    "source_variant": "vogelinsel-aug-clapcap",
+    "output_variant": "vogelinsel-corrected-v1-clapcap",
+    "audio_feature_variant": "vogelinsel-aug-normLglb",
+    "text_feature_variant": "vogelinsel-aug-clapcap",
+    "split_stats": {
+      "train": {
+        "source_samples": 15656,
+        "output_samples": 15656,
+        "removed_augmented_samples": 0,
+        "expanded_multi_window_samples": 1838,
+        "additional_relevant_windows": 2508
+      },
+      "val": {
+        "source_samples": 5012,
+        "output_samples": 1253,
+        "removed_augmented_samples": 3759,
+        "expanded_multi_window_samples": 188,
+        "additional_relevant_windows": 219
+      },
+      "test": {
+        "source_samples": 0,
+        "output_samples": 0,
+        "removed_augmented_samples": 0,
+        "expanded_multi_window_samples": 0,
+        "additional_relevant_windows": 0
+      }
+    },
+    "recordings_by_split": {
+      "train": [
+        "Vogelinsel-2017_10_18.W-channel.flac",
+        "Vogelinsel-2017_11_23.W-channel.flac",
+        "Vogelinsel-2017_12_14.W-channel.flac",
+        "Vogelinsel-2018_08_19.W-channel.flac",
+        "Vogelinsel-2018_09_16.W-channel.flac",
+        "Vogelinsel-2018_10_15.W-channel.flac",
+        "Vogelinsel-2018_11_29.W-channel.flac",
+        "Vogelinsel-2018_12_28.W-channel.flac",
+        "Vogelinsel-2019_01_29.W-channel.flac",
+        "Vogelinsel-2019_02_26.W-channel.flac",
+        "Vogelinsel-2019_03_28.W-channel.flac",
+        "Vogelinsel-2019_04_28.W-channel.flac",
+        "Vogelinsel-2019_05_27.W-channel.flac",
+        "Vogelinsel-2019_06_30.W-channel.flac",
+        "Vogelinsel-2019_07_25.W-channel.flac",
+        "Vogelinsel-2019_08_16.W-channel.flac",
+        "Vogelinsel-2019_09_30.W-channel.flac",
+        "Vogelinsel-2019_12_18.W-channel.flac",
+        "Vogelinsel-2020_03_28.W-channel.flac",
+        "Vogelinsel-2020_04_21.W-channel.flac",
+        "Vogelinsel-2021_06_27.W-channel.flac"
+      ],
+      "val": [
+        "Vogelinsel-2020_09_23.W-channel.flac",
+        "Vogelinsel-2020_10_31.W-channel.flac",
+        "Vogelinsel-2021_09_27.W-channel.flac"
+      ],
+      "test": []
+    },
+    "event_counts_by_split": {
+      "train": 3776,
+      "val": 1171,
+      "test": 0
+    },
+    "max_relevant_windows": 5,
+    "samples_over_training_max_windows": 0,
+    "training_max_windows": 5,
+    "required_audio_features": 16909,
+    "required_text_features": 16909,
+    "missing_audio_features": 0,
+    "missing_text_features": 0
+  },
+  "source_release_sha256": {
+    "train": "2bfe3aa7b2ce713df2018f91b3d7f61398333e22f7af88bf5b88eb984cec586a",
+    "val": "93450d2d68b21e038e3b86bfa65a5f1f7ddf876a177291a0534059c2f4bdc2d8",
+    "test": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "label_aliases": {},
+  "merge_gap_seconds": 0.0,
+  "policies": {
+    "split": "preserve_source_recording_level_split",
+    "train_augmentation": "preserve_source_train_samples",
+    "val_test_augmentation": "original_audio_only",
+    "ground_truth": "all_same_canonical_label_events_intersecting_chunk",
+    "snapshot": "immutable_unless_overwrite_true"
+  }
+}

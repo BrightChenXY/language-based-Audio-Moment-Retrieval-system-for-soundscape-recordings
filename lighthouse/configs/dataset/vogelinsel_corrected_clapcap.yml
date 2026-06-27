@@ -1,0 +1,30 @@
+# Corrected Vogelinsel CLAPCap-caption query preset.
+# - source query variant: ClapCaptionedName
+# - corrected multi-window ground truth
+# - train keeps offline augmentation; validation/test use original audio only
+dset_name: vogelinsel
+clip_length: 1
+train_path: data/vogelinsel/variants/vogelinsel-corrected-v1-clapcap/vogelinsel_train_release.jsonl
+eval_path: data/vogelinsel/variants/vogelinsel-corrected-v1-clapcap/vogelinsel_val_release.jsonl
+
+feature_root: features/vogelinsel/variants/vogelinsel-aug-clapcap/
+audio_feature_root: features/vogelinsel/variants/vogelinsel-aug-normLglb/
+text_feature_root: features/vogelinsel/variants/vogelinsel-aug-clapcap/
+
+max_a_l: 300
+max_v_l: 300
+max_windows: 5
+
+lr: 0.00001
+min_lr: 0.000001
+lr_scheduler: cosine
+n_epoch: 50
+bsz: 16
+eval_bsz: 64
+eval_epoch_interval: 1
+early_stopping_patience: null
+early_stopping_min_delta: 0.0
+full_model_finetune: true
+
+audio_on_the_fly:
+  enabled: false
