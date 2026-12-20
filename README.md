@@ -19,11 +19,11 @@ Validation on 1,253 queries from the corrected split. All values are percentages
 
 | Model | R1@0.5 | R1@0.7 | mAP | mAP@0.5 | mAP@0.75 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Baseline | 54.59 | 34.40 | 29.14 | 53.38 | 29.28 |
+| Fine-tuned baseline (original queries, no audio augmentation) | 45.89 | 29.13 | 25.98 | 44.77 | 25.86 |
 | Pitch/SNR | **58.02** | **35.59** | 30.87 | **56.26** | 29.52 |
 | Tiny-IR | 56.74 | 34.88 | **31.15** | 55.46 | **30.95** |
 
-**Pitch/SNR** improves top-1 recall at 0.5 by 3.43 percentage points over the baseline. **Tiny-IR** leads on mAP. R1@0.5 counts queries whose top prediction overlaps a ground-truth interval with temporal IoU ≥ 0.5. mAP averages precision across queries and IoU thresholds from 0.50 to 0.95 in steps of 0.05.
+**Pitch/SNR** and **Tiny-IR** improve R1@0.5 over the baseline by 12.13 and 10.85 percentage points, respectively. Tiny-IR leads on mAP. R1@0.5 counts queries whose top prediction overlaps a ground-truth interval with temporal IoU ≥ 0.5. mAP averages precision across queries and IoU thresholds from 0.50 to 0.95 in steps of 0.05.
 
 ## Clotho-Moment results
 
