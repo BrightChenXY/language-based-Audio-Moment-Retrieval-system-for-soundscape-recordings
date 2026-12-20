@@ -25,6 +25,17 @@ Validation on 1,253 queries from the corrected split. All values are percentages
 
 **Pitch/SNR** improves top-1 recall at 0.5 by 3.43 percentage points over the baseline. **Tiny-IR** leads on mAP. R1@0.5 counts queries whose top prediction overlaps a ground-truth interval with temporal IoU ≥ 0.5. mAP averages precision across queries and IoU thresholds from 0.50 to 0.95 in steps of 0.05.
 
+## Clotho-Moment results
+
+Both models were evaluated on the Clotho-Moment validation set. Scores are percentages and should be compared only within this table.
+
+| Model | R1@0.5 | R1@0.7 | mAP | mAP@0.5 | mAP@0.75 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| QD-DETR baseline | 72.08 | 58.46 | 54.86 | 81.64 | 59.15 |
+| Fine-tuned QD-DETR | **85.99** | **79.22** | **75.16** | **90.86** | **80.06** |
+
+Fine-tuning improved R1@0.7 by **20.76 percentage points**. To reproduce the model selection, use `qd-detr-clap-clotho-moment-finetuned.ckpt` (epoch 20).
+
 ## Run locally
 
 Suggested CPU setup for Linux or WSL with Git, Python 3.10 (including venv), FFmpeg and wget. The first run needs internet access. Run from `lighthouse/` so model paths resolve.
