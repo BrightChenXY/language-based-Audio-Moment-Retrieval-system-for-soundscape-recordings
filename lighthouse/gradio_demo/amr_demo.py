@@ -14,16 +14,19 @@ License for the specific language governing permissions and limitations
 under the License.
 """
 
+import argparse
 import os
 import torch
 import subprocess
 import gradio as gr
 import librosa
 from tqdm import tqdm
-from lighthouse.models import *
-import os
-import shutil
-import gradio as gr
+import sys
+from pathlib import Path
+
+# Direct script execution should use the predictor from this checkout.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from lighthouse.models import QDDETRPredictor
 
 
 # use GPU if available
@@ -65,12 +68,8 @@ def flatten(array2d):
 """
 Model initialization
 """
-load_pretrained_weights()
-model = QDDETRPredictor(
-    "gradio_demo/weights/clap_qd_detr_clotho-moment.ckpt",
-    device=device,
-    feature_name="clap",
-)
+model_path = "gradio_demo/weights/clap_qd_detr_clotho-moment.ckpt"
+model = None
 loaded_audio = None
 
 """
@@ -106,14 +105,14 @@ def model_load(radio):
             raise gr.Error("Select from the models")
 
         model = model_class(
-            "gradio_demo/weights/{}_{}_clotho-moment.ckpt".format(feature, model_name),
+            model_path,
             device=device,
             feature_name="{}".format(feature),
         )
         yield gr.update(value="Model loaded: {}".format(radio), visible=True)
 
 
-def predict(textbox, line, gallery):
+def predict(textbox):
     global loaded_audio
     if loaded_audio is None:
         raise gr.Error("Upload the audio before pushing the `Retrieve moment` button.")
@@ -147,6 +146,24 @@ def show_trimmed_audio(audio, button):
 
 
 def main():
+    global model, model_path, device
+    parser = argparse.ArgumentParser(description="Audio Moment Retrieval demo")
+    parser.add_argument(
+        "--model_path",
+        help="Path to a trained QD-DETR + CLAP Lighthouse checkpoint (.ckpt)",
+    )
+    parser.add_argument("--device", choices=["cuda", "cpu"], default=device)
+    args = parser.parse_args()
+    device = args.device
+    if args.model_path is None:
+        load_pretrained_weights()
+    else:
+        model_path = os.path.abspath(args.model_path)
+    if not os.path.isfile(model_path):
+        parser.error("Checkpoint not found: {}".format(model_path))
+    model = QDDETRPredictor(model_path, device=device, feature_name="clap")
+    print("Loaded checkpoint: {}".format(os.path.abspath(model_path)))
+
     title = """# Audio Moment Retrieval Demo"""
 
     with gr.Blocks(theme=gr.themes.Soft()) as demo:
@@ -172,7 +189,8 @@ def main():
                         info="Which model do you want to use?",
                     )
                     load_status_text = gr.Textbox(
-                        label="Model load status", value="Model loaded: clap + qd_detr"
+                        label="Model load status",
+                        value="Model loaded: clap + qd_detr | {}".format(model_path),
                     )
 
                 with gr.Group():

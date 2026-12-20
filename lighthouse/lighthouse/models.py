@@ -1,3 +1,5 @@
+from argparse import Namespace
+
 import torch
 import torch.nn.functional as F
 
@@ -67,6 +69,8 @@ class BasePredictor:
 
         ckpt = torch.load(ckpt_path, map_location="cpu")
         args = ckpt["opt"]  # args include training params like clip_length, etc.
+        if isinstance(args, dict):
+            args = Namespace(**args)
         self._clip_len: float = args.clip_length  # clip length in seconds
         self._device: str = device
         args.device = device
